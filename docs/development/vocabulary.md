@@ -32,9 +32,10 @@ its precision, its person and its verbal forms.
 
 ## practice
 
-A set of numbered requirements, with any recommendations, that igata
-defines for projects, together with the reasons for its requirements and
-the means of determining conformance. Its image is the 型 _kata_ of the
+A stated way of developing a project: requirements, with any
+recommendations, the reasons for the requirements, and the means of
+determining conformance. igata defines practices for projects to adopt,
+and a project may state practices of its own. Its image is the 型 _kata_ of the
 Japanese arts: a form, handed down and practised, that holds what
 earlier practitioners learned. 鋳型 _igata_ is written with the same
 character.
@@ -63,14 +64,15 @@ To not conform to a practice, giving the reason.
 
 A version of igata, identified by a Git tag.
 
-## adoption record
+## statement of practices
 
-The document in which a project records the practices that it adopts,
-adapts and declines, its departures from their recommendations, and the
-release of igata that it conforms to.
+The document in which a project lists the practices that it follows, records whether it adopts, adapts or declines each practice of
+igata, and identifies the release of igata that it conforms to.
 
 ## Deprecated terms
 
 - "principle", for what igata defines: [practice](#practice).
 - "reason", for the part of a practice that states why:
   [rationale](#rationale).
+- "adoption record", for the document that lists a project's practices:
+  [statement of practices](#statement-of-practices).
