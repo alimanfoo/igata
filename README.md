@@ -9,7 +9,8 @@ project to draw on.
 Its spirit is こだわり _kodawari_: care for every detail that matters, and
 a refusal to let small things slide.
 
-igata's [vocabulary](docs/vocabulary.md) says what its words mean.
+igata's [vocabulary](docs/development/vocabulary.md) says what its words
+mean.
 
 ## Why
 
@@ -45,4 +46,5 @@ first.
 
 ## Practices
 
-- [Vocabulary](practices/vocabulary.md)
+- [Vocabulary](docs/vocabulary.md)
+- [Documentation layout](docs/documentation-layout.md)
