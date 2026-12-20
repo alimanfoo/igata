@@ -1,6 +1,7 @@
 # Statement of practices
 
-A project states, in one document, the practices that it follows. The statement is the entry point to the project's development
+A project states, in one document, the practices that it follows. The
+statement is the entry point to the project's development
 documentation.
 
 ## Requirements
@@ -8,9 +9,10 @@ documentation.
 1. The project shall maintain one statement of practices, which lists
    each practice that the project follows.
 2. For each practice of igata, the statement shall state whether the
-   project adopts, adapts or declines it. For an adapted practice, it
-   shall state each requirement that the project modifies or omits,
-   with the reason. For a declined practice, it shall state the reason.
+   project adopts it, conforming to it as stated, adapts it, or declines
+   it. For an adapted practice, it shall state each requirement that the
+   project modifies or omits, with the reason. For a declined practice,
+   it shall state the reason.
 3. The statement shall identify the release of igata that the project
    conforms to.
 4. The statement shall state each practice particular to the project,
@@ -20,6 +22,12 @@ documentation.
 6. The project's development documentation shall direct anyone who
    develops the project to read the statement, and the documents that
    it links to, before working on the project.
+7. The project's other documents shall refer to the practices of igata,
+   and shall not reproduce them.
+
+A departure from a recommendation of a practice is not an adaptation
+of the practice. The project may move to a later release of igata at
+any time, by revising the statement.
 
 ## Recommendations
 
@@ -37,13 +45,20 @@ which practices apply to it. When the practices are stated in one place,
 and every document they require is linked from it, nothing that applies
 is missed, and nothing that does not apply is followed. A practice that
 a project adapts or declines is recorded with the reason, so that the
-decision can be reviewed.
+decision can be reviewed. A project that refers to igata's practices,
+rather than reproducing them, cannot hold a copy that has diverged from
+them.
+
+Adopting a practice, then adapting it, follows the stages of mastery in
+the Japanese arts, 守破離 _shuhari_: keep the form, then adapt it, then
+make it one's own.
 
 ## Conformance
 
 Conformance is determined by review of the statement against each
-igata practice and each practice particular to the project, and of the
-development documentation against requirement 6.
+igata practice and each practice particular to the project, of the
+development documentation against requirement 6, and of the project's
+other documents against requirement 7.
 
 ## Sources
 

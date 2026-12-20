@@ -33,21 +33,9 @@ on. A practice cites no project that adopts igata.
 
 ## Adoption
 
-A project adopts a practice by conforming to it as stated, adapts it by
-modifying or omitting requirements, with the reason for each, or
-declines it, with the reason. A departure from a recommendation is not
-an adaptation.
-
-A project records its choices in its statement of practices, as the
-[statement of practices](docs/statement.md) practice requires. The
-statement identifies the release of igata that the project conforms to,
-and is the entry point to the project's development documentation. The project's other documents refer to igata
-and do not reproduce it. A project moves to a later release when it
-chooses.
-
-Adopting, then adapting, follows the stages of mastery in the Japanese
-arts, 守破離 _shuhari_: keep the form, then adapt it, then make it your
-own.
+A project adopts, adapts or declines each practice, and records its
+choices in its statement of practices, as the
+[statement of practices](docs/statement.md) practice requires.
 
 ## Development
 
