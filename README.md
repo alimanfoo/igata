@@ -29,8 +29,7 @@ determined, and the established standards and practices that it draws
 on. A practice cites no project that adopts igata.
 
 - [Vocabulary](docs/vocabulary.md)
-- [Product and development documentation](docs/documentation.md)
-- [Register](docs/register.md)
+- [Documentation](docs/documentation.md)
 
 ## Adoption
 

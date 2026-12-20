@@ -1,7 +1,8 @@
-# Product and development documentation
+# Documentation
 
 A project separates the documentation of its product from the
-documentation of its development.
+documentation of its development, and specifies the register in which
+each is written.
 
 ## Requirements
 
@@ -9,23 +10,45 @@ documentation of its development.
    location, as product documentation or development documentation.
 2. A documentation site, if the project has one, shall separate the two
    in its navigation.
+3. The project shall specify the register of its product documentation,
+   of its development documentation, and of its instructions for coding
+   agents.
+4. Each document shall be written in the register specified for its
+   kind.
+5. The project's instructions for coding agents shall identify where the
+   registers are specified.
+
+Instructions for coding agents may be kept where the program that runs
+a coding agent reads them, and are development documentation.
 
 ## Recommendations
 
 1. Product documentation should be kept in `docs/`, development
    documentation in `docs/development/`, and the repository's README
    should state what the product is and link to both.
+2. A document that states requirements should use the verbal forms of
+   the ISO/IEC Directives, Part 2: _shall_ for a requirement, _should_
+   for a recommendation, _may_ for a permission and _can_ for a
+   possibility.
+3. Development documentation should be written in a precise, accurate
+   and impersonal technical register.
 
 ## Rationale
 
 A reader, human or agent, can determine from a document's location
 whether it concerns the use of the product or its development, and
-therefore whether it is relevant.
+therefore whether it is relevant. A coding agent writes in whichever
+register its context suggests, and the register of one document
+carries into the next. A register that is specified is one that a
+document can be reviewed against, and the verbal forms of a
+requirements document let a reader distinguish a requirement from a
+recommendation, a permission or a possibility.
 
 ## Conformance
 
 Conformance is determined by review of the location of each document,
-and of the documentation site's navigation, against each requirement.
+of the documentation site's navigation, and of each document's register,
+against each requirement.
 
 ## Sources
 
@@ -40,3 +63,14 @@ and of the documentation site's navigation, against each requirement.
   documentation, and the `CONTRIBUTING` file that GitHub recognizes:
   established practice of documenting a project's development apart from
   its use.
+- ISO/IEC Directives, Part 2, _Principles and rules for the structure
+  and drafting of ISO and IEC documents_: the verbal forms of
+  recommendation 2.
+- IETF BCP 14 (RFC 2119 and RFC 8174), _Key words for use in RFCs to
+  Indicate Requirement Levels_: the same distinction, as practised in
+  internet standards.
+- ASD-STE100, _Simplified Technical English_: a register specified for
+  a kind of documentation, and documents reviewed against it.
+- The Google developer documentation style guide and the Microsoft
+  Writing Style Guide: the register of documentation specified, as
+  established practice in software.

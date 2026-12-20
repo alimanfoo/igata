@@ -14,7 +14,7 @@ of a technical standard: precise, accurate and impersonal. A practice
 states requirements with _shall_, recommendations with _should_,
 permissions with _may_ and possibilities with _can_, as in the ISO/IEC
 Directives, Part 2. This specifies igata's registers, as its
-[register practice](docs/register.md) requires.
+[documentation practice](docs/documentation.md) requires.
 
 ## Sources
 
