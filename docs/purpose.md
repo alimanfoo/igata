@@ -6,11 +6,17 @@ project's development choices are judged.
 
 ## Requirements
 
-1. The project shall state its purpose in one document.
+1. The project shall state its purpose in one document, which is
+   authoritative.
 2. The purpose shall state the problem that the project addresses, and
    what the project is to achieve.
 3. A change shall not conflict with the purpose. A change that would
    conflict with it shall revise the purpose first, and say so.
+4. Any other document that communicates the purpose shall agree with
+   the authoritative statement.
+
+Other documents, such as the README or the product documentation, may
+communicate the purpose to their readers.
 
 ## Recommendations
 
@@ -19,7 +25,10 @@ project's development choices are judged.
    between alternative solutions.
 3. The purpose should be brief enough to be read before every piece of
    work.
-4. The purpose should be kept at `docs/development/purpose.md`.
+4. The authoritative statement should be kept at
+   `docs/development/purpose.md`.
+5. A document that communicates the purpose should link to the
+   authoritative statement.
 
 ## Rationale
 
@@ -33,7 +42,8 @@ true.
 ## Conformance
 
 Conformance is determined by review of the purpose against requirement
-2, and of each change against requirement 3.
+2, of each change against requirement 3, and of each document that
+communicates the purpose against requirement 4.
 
 ## Sources
 

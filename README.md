@@ -12,8 +12,12 @@ igata's [vocabulary](docs/development/vocabulary.md) defines its terms.
 
 ## Purpose
 
-igata's [purpose](docs/development/purpose.md) states the problem that
-it addresses.
+Coding agents introduce inconsistencies into a project faster than
+instruction alone can prevent. A project remains consistent only when
+its practices are documented, followed and verified. igata documents
+those practices once, so that every project whose code coding agents
+write can adopt what others have learned. igata's
+[purpose](docs/development/purpose.md) is the authoritative statement.
 
 ## Practices
 
