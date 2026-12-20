@@ -1,36 +1,33 @@
 # Product and development documentation
 
-A project keeps its product documentation apart from its development
-documentation, so that a reader can always tell which a document is.
+A project separates the documentation of its product from the
+documentation of its development.
 
-## What it asks
+## Requirements
 
-- Each of the project's documents is either product documentation or
-  development documentation, and where it is kept says which.
-- A documentation site, if the project has one, keeps the two apart in
-  the same way.
+1. Each of the project's documents shall be identifiable, from its
+   location, as product documentation or development documentation.
+2. A documentation site, if the project has one, shall separate the two
+   in its navigation.
 
-## Recommended layout
+## Recommendations
 
-Product documentation in `docs/`, development documentation in
-`docs/development/`, and a README at the repository's root that says
-what the product is and links to both. A project that lays them out
-otherwise adapts this practice, and its adoption record says where each
-kind is kept.
+1. Product documentation should be kept in `docs/`, development
+   documentation in `docs/development/`, and the repository's README
+   should state what the product is and link to both.
 
-## Reason
+## Rationale
 
-A reader, person or agent, can tell from where a document is kept
-whether it is about using the product or building it, and so whether it
-is for them.
+A reader, human or agent, can determine from a document's location
+whether it concerns the use of the product or its development, and
+therefore whether it is relevant.
 
-## How to tell
+## Conformance
 
-- Every document is kept where its kind is kept.
-- The documentation site's navigation, if there is a site, keeps the two
-  kinds apart.
+Conformance is determined by review of the location of each document,
+and of the documentation site's navigation, against each requirement.
 
 ## Sources
 
-- Scena's documentation site, which divides its pages into a user guide
-  and development.
+- Scena's documentation site, whose navigation separates a user guide
+  from development.

@@ -1,66 +1,77 @@
 # Vocabulary
 
-A project keeps one vocabulary: a document that says what the project's
-words mean. Its code, its documents, its agents' instructions and its
-issues use those words in those senses, and no others.
+A project maintains a controlled vocabulary: one document that defines
+the project's terms.
 
-## What it asks
+## Requirements
 
-- **Scope.** The vocabulary has an entry for each term whose meaning is
-  particular to the project, and for each term that one of the
-  project's could be mistaken for.
-- **One term, one concept.** Each concept has one term, and each term
-  names one concept. Where a field has an established term, the
-  vocabulary uses it.
-- **One entry for each term**, under its own heading, so that anything
-  can link to it. The entry's first sentence defines the term, or links
-  to its definition in another of the project's documents, which is then
-  authoritative. Any later sentences are notes.
-- **Definitions.** A definition says what kind of thing the term names
-  and what distinguishes it, can replace the term in a sentence, uses
-  only terms whose entries come before it, and names its source when it
-  is taken from elsewhere.
-- **Two senses.** A word with two senses has one entry, which numbers
-  them.
-- **Deprecated terms.** The vocabulary ends with the words that are not
-  to be used for a concept, each with the term to use instead.
-- **Local terms.** A term that only one file uses may be defined in
-  that file alone.
-- **Change.** A change that needs a new term, or a new meaning for one,
-  updates the vocabulary in the same change.
+1. The project shall maintain one vocabulary.
+2. The vocabulary shall have an entry for each term whose meaning is
+   specific to the project, and for each term with which such a term
+   could be confused.
+3. Each concept shall be designated by one term, and each term shall
+   designate one concept. Where a subject field has an established term
+   for a concept, the vocabulary shall use that term.
+4. Each definition shall state the broader concept and the
+   characteristics that distinguish the concept from it, shall be
+   substitutable for the term, and shall not be circular.
+5. The vocabulary shall list the deprecated terms, each with the term to
+   be used instead.
+6. The project's code, documentation, instructions for coding agents and
+   issues shall use the vocabulary's terms in the senses that it
+   defines, and shall not use its deprecated terms in the senses that
+   they are deprecated for.
+7. The project's instructions for coding agents shall identify the
+   vocabulary and require its use.
+8. A change that introduces a term, or a new sense of a term, shall add
+   it to the vocabulary in the same change.
 
-## Reason
+An entry may refer to a definition in another of the project's
+documents, which is then authoritative. A term that only one document
+uses may be defined in that document alone.
 
-A coding agent picks up whatever word is nearest. Over a project's life
-one thing gains several names, and one word gains several meanings, and
-each reader, person or agent, takes them differently. A reviewer can
-find the wrong word only when the right one is written down.
+## Recommendations
 
-## How to tell
+1. Each term should have its own heading, so that it can be referred to
+   by a link.
+2. The first sentence of an entry should be the definition, or a
+   reference to it. Any further sentences should be notes.
+3. Each definition should use only terms whose entries precede it.
+4. A definition taken from another source should cite that source.
+5. A term with two senses should have one entry, with the senses
+   numbered.
+6. The deprecated terms should be listed together at the end of the
+   vocabulary.
+7. A term's plural, verb forms and possessive should be treated as the
+   term itself, with no other admitted terms.
 
-- The project's instructions for agents name the vocabulary, and tell
-  every session to read it and to use its words.
-- The project's standard measures the things named by more than one
-  term, and the uses of deprecated terms, against the vocabulary.
-- Every change that introduces a term adds it to the vocabulary, or
-  says where it is already defined.
+## Rationale
+
+A coding agent uses whichever word is at hand. Over the life of a
+project, one concept acquires several terms and one term acquires
+several meanings, and each reader, human or agent, interprets them
+differently. A reviewer can identify an incorrect term only if the
+correct one is recorded.
+
+## Conformance
+
+Conformance is determined by review of the vocabulary, the project's
+instructions for coding agents, and the project's changes, against each
+requirement. Conformance to requirement 6 can also be checked by
+searching the project for each deprecated term.
 
 ## Sources
 
-- ISO 704:2022, _Terminology work — Principles and methods_: one term
-  for each concept, and definitions that give a broader kind and what
-  distinguishes the term, that can replace the term, that are not
-  circular, and that use only terms defined before them.
+- ISO 704:2022, _Terminology work — Principles and methods_:
+  requirements 3 and 4, and recommendation 3.
 - ISO 10241-1:2011, _Terminological entries in standards — Part 1:
-  General requirements and examples of presentation_: an entry's
-  definition, notes and source, and a term's status as preferred or
-  deprecated.
+  General requirements and examples of presentation_: the parts of an
+  entry, and the status of a term as preferred, admitted or deprecated.
 - ISO 1087:2019, _Terminology work and terminology science —
-  Vocabulary_: the terms for this practice itself.
-- ASD-STE100, _Simplified Technical English_: one meaning for each word,
-  and the words not to use, each with the word to use instead.
-- Eric Evans, _Domain-Driven Design_, Addison-Wesley, 2003: a ubiquitous
-  language that the code shares with the documents and the
-  conversations about them.
+  Vocabulary_: the terms of this practice.
+- ASD-STE100, _Simplified Technical English_: requirement 5, and the
+  search for deprecated terms.
+- Eric Evans, _Domain-Driven Design_, Addison-Wesley, 2003: requirement
+  6, a language that the code shares with the documentation.
 - Scena's vocabulary, `docs/vocabulary.md` in alimanfoo/scena, where
-  these rules were first worked out.
+  these requirements were first applied.
