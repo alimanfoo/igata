@@ -30,7 +30,7 @@ on. A practice cites no project that adopts igata.
 
 - [Vocabulary](docs/vocabulary.md)
 - [Documentation](docs/documentation.md)
-- [Statement of practices](docs/statement-of-practices.md)
+- [Statement of practices](docs/statement.md)
 
 ## Adoption
 
@@ -40,7 +40,7 @@ declines it, with the reason. A departure from a recommendation is not
 an adaptation.
 
 A project records its choices in its statement of practices, as the
-[statement of practices](docs/statement-of-practices.md) practice
+[statement of practices](docs/statement.md) practice
 requires. The statement identifies the release of igata that the
 project conforms to, and is the entry point to the project's
 development documentation. The project's other documents refer to igata

@@ -1,7 +1,7 @@
 # Practices
 
 igata's statement of practices, as its
-[statement of practices](../statement-of-practices.md) practice
+[statement of practices](../statement.md) practice
 requires. igata conforms to its own practices as they stand in the same
 revision as this statement.
 
@@ -13,7 +13,7 @@ revision as this statement.
 - [Documentation](../documentation.md): adopted, with each of its
   recommendations. The registers are specified under
   [Registers](#registers).
-- [Statement of practices](../statement-of-practices.md): adopted, with
+- [Statement of practices](../statement.md): adopted, with
   each of its recommendations. This document is the statement.
 
 ## Practices particular to igata
