@@ -26,10 +26,10 @@ requirements, any recommendations, its rationale, how conformance is
 determined, and the established standards and practices that it draws
 on. A practice cites no project that adopts igata.
 
-- [Vocabulary](docs/vocabulary.md)
-- [Documentation](docs/documentation.md)
 - [Statement of practices](docs/statement.md)
+- [Documentation](docs/documentation.md)
 - [Purpose](docs/purpose.md)
+- [Vocabulary](docs/vocabulary.md)
 
 ## Adoption
 
@@ -39,10 +39,9 @@ declines it, with the reason. A departure from a recommendation is not
 an adaptation.
 
 A project records its choices in its statement of practices, as the
-[statement of practices](docs/statement.md) practice
-requires. The statement identifies the release of igata that the
-project conforms to, and is the entry point to the project's
-development documentation. The project's other documents refer to igata
+[statement of practices](docs/statement.md) practice requires. The
+statement identifies the release of igata that the project conforms to,
+and is the entry point to the project's development documentation. The project's other documents refer to igata
 and do not reproduce it. A project moves to a later release when it
 chooses.
 

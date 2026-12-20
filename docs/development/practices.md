@@ -7,16 +7,16 @@ revision as this statement.
 
 ## Practices of igata
 
-- [Vocabulary](../vocabulary.md): adopted. igata's vocabulary,
-  [vocabulary.md](vocabulary.md), is the source of igata's terms, and
-  everything in igata uses them in the senses that it defines.
+- [Statement of practices](../statement.md): adopted, with
+  each of its recommendations. This document is the statement.
 - [Documentation](../documentation.md): adopted, with each of its
   recommendations. The registers are specified under
   [Registers](#registers).
-- [Statement of practices](../statement.md): adopted, with
-  each of its recommendations. This document is the statement.
 - [Purpose](../purpose.md): adopted, with each of its recommendations.
   igata's purpose is [purpose.md](purpose.md).
+- [Vocabulary](../vocabulary.md): adopted. igata's vocabulary,
+  [vocabulary.md](vocabulary.md), is the source of igata's terms, and
+  everything in igata uses them in the senses that it defines.
 
 ## Practices particular to igata
 
