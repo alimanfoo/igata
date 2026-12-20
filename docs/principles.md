@@ -1,12 +1,11 @@
 # Principles
 
-A project states the principles that guide its development choices.
+A project states the principles that guide its choices.
 
 ## Requirements
 
 1. The project shall state its principles in one document.
-2. A change that departs from a principle shall say so, with the
-   reason.
+2. A change that departs from a principle shall say so, and why.
 
 ## Recommendations
 
@@ -18,16 +17,9 @@ A project states the principles that guide its development choices.
 A coding agent makes many choices that no practice decides. Without the
 project's principles, it applies a taste that is not the project's.
 
-## Conformance
-
-Conformance is determined by review of the principles, and of each
-change against requirement 2.
-
 ## Sources
 
-- The TOGAF Standard, The Open Group: architecture principles.
+- The TOGAF Standard: architecture principles.
 - The Manifesto for Agile Software Development, 2001.
-- Tim Peters, PEP 20, _The Zen of Python_.
-- M. D. McIlroy, E. N. Pinson and B. A. Tague, "Unix Time-Sharing
-  System: Foreword", _The Bell System Technical Journal_, 1978: the Unix
-  philosophy.
+- PEP 20, _The Zen of Python_.
+- The Unix philosophy.

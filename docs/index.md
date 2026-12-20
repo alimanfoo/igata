@@ -8,10 +8,8 @@ defines its terms.
 
 ## Practices
 
-Each practice has a name and a stable link. It states its numbered
-requirements, any recommendations, its rationale, how conformance is
-determined, and the established standards and practices that it draws
-on.
+Each practice states its requirements, its recommendations, its
+rationale and its sources.
 
 - [Statement of practices](statement.md)
 - [Documentation](documentation.md)
@@ -19,8 +17,5 @@ on.
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
 
-## Adoption
-
 A project adopts, adapts or declines each practice, and records its
-choices in its statement of practices, as the
-[statement of practices](statement.md) practice requires.
+choices in its [statement of practices](statement.md).

@@ -1,75 +1,63 @@
 # Vocabulary
 
-igata's vocabulary, maintained as igata's
-[vocabulary practice](../vocabulary.md) requires. Requirement,
-recommendation and permission have the meanings given in the ISO/IEC
+Requirement and recommendation have their meanings in the ISO/IEC
 Directives, Part 2.
 
 ## coding agent
 
-A language model and the program that runs it, which together write and
-modify code, such as Claude Code or Codex.
+A language model and the program that runs it, which together write
+code, such as Claude Code or Codex.
 
 ## project
 
-A piece of software, with the repository that holds it, whose code
-coding agents write.
+A piece of software, with its repository, whose code coding agents
+write.
 
 ## purpose
 
-The problem that a project addresses, and what the project is to
-achieve, against which its development choices are judged.
+The problem that a project addresses, and what it is to achieve.
 
 ## user documentation
 
-Documentation of what a project's software does and how it is used, for
-those who use it.
+Documentation for those who use a project's software.
 
 ## developer documentation
 
-Documentation of how a project's software is built and maintained, for
-those who develop it.
+Documentation for those who develop a project's software.
 
 ## register
 
-The variety of language in which a document is written: its formality,
-its precision, its person and its verbal forms.
+The variety of language in which a document is written.
 
 ## practice
 
-A stated way of developing a project: requirements, with any
-recommendations, the reasons for the requirements, and the means of
-determining conformance. igata defines practices for projects to adopt,
-and a project may state practices of its own. Its image is the 型 _kata_ of the
-Japanese arts: a form, handed down and practised, that holds what
-earlier practitioners learned. 鋳型 _igata_ is written with the same
-character.
+A stated way of developing a project: requirements, recommendations,
+rationale and sources. Its image is 型 _kata_: a form, handed down and
+practised. 鋳型 _igata_ is written with the same character.
 
 ## rationale
 
-The part of a practice that states why it has its requirements. Its
-image is 理合 _riai_, the reason within a kata's movement.
+The reason for a practice's requirements. Its image is 理合 _riai_, the
+reason within a kata's movement.
 
 ## principle
 
-A precept that guides a project's development choices. Its image
-is 心得 _kokoroe_: the precepts that a practitioner keeps in mind while
-working.
+A precept that guides a project's choices. Its image is 心得 _kokoroe_,
+what a practitioner keeps in mind.
 
 ## adopt
 
-To conform to a practice as igata states it. In 守破離 _shuhari_, this is
-_shu_, keeping the form.
+To follow a practice as stated: _shu_, in 守破離 _shuhari_, keeping the
+form.
 
 ## adapt
 
-To conform to a practice with stated modifications or omissions of its
-requirements, giving the reason for each. In _shuhari_, this is _ha_,
+To follow a practice with stated changes, each with its reason: _ha_,
 breaking the form.
 
 ## decline
 
-To not conform to a practice, giving the reason.
+To not follow a practice, giving the reason.
 
 ## release
 
@@ -77,15 +65,10 @@ A version of igata, identified by a Git tag.
 
 ## statement of practices
 
-The document in which a project lists the practices that it follows, records whether it adopts, adapts or declines each practice of
-igata, and identifies the release of igata that it conforms to.
+The document that lists the practices a project follows, says whether
+it adopts, adapts or declines each of igata's, and identifies the
+release that it follows.
 
 ## Deprecated terms
 
-- "principle", for what igata defines: [practice](#practice).
-- "reason", for the part of a practice that states why:
-  [rationale](#rationale).
-- "goal" and "problem statement", for what a project addresses and is
-  to achieve: [purpose](#purpose).
-- "adoption record", for the document that lists a project's practices:
-  [statement of practices](#statement-of-practices).
+- "goal" and "problem statement": [purpose](#purpose).
