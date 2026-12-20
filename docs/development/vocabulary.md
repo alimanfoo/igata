@@ -52,8 +52,7 @@ image is 理合 _riai_, the reason within a kata's movement.
 
 ## principle
 
-A stated preference between two things of value, which guides a
-project's development choices where no practice decides them. Its image
+A precept that guides a project's development choices. Its image
 is 心得 _kokoroe_: the precepts that a practitioner keeps in mind while
 working.
 
