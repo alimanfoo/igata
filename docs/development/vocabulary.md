@@ -17,8 +17,8 @@ coding agents write.
 
 ## instructions for coding agents
 
-The files that a coding agent's harness gives it as instructions for a
-project, such as `AGENTS.md` or `CLAUDE.md`.
+The files that the program running a coding agent gives it as
+instructions for a project, such as `AGENTS.md` or `CLAUDE.md`.
 
 ## product documentation
 
@@ -33,10 +33,11 @@ those who develop it.
 ## practice
 
 A set of numbered requirements, with any recommendations, that igata
-defines for projects, together with the reasons for its requirements
-and the means of determining conformance. Its image is the 型 _kata_ of the Japanese
-arts: a form, handed down and practised, that holds what earlier
-practitioners learned. 鋳型 _igata_ is written with the same character.
+defines for projects, together with the reasons for its requirements and
+the means of determining conformance. Its image is the 型 _kata_ of the
+Japanese arts: a form, handed down and practised, that holds what
+earlier practitioners learned. 鋳型 _igata_ is written with the same
+character.
 
 ## rationale
 
