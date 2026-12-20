@@ -17,12 +17,11 @@ the project's terms.
    substitutable for the term, and shall not be circular.
 5. The vocabulary shall list the deprecated terms, each with the term to
    be used instead.
-6. The project's code, documentation, instructions for coding agents and
-   issues shall use the vocabulary's terms in the senses that it
+6. The project's code, documentation and issues shall use the vocabulary's terms in the senses that it
    defines, and shall not use its deprecated terms in the senses that
    they are deprecated for.
-7. The project's instructions for coding agents shall identify the
-   vocabulary and require its use.
+7. The project's development documentation shall identify the
+   vocabulary as the source of the project's terms, and require its use.
 8. A change that introduces a term, or a new sense of a term, shall add
    it to the vocabulary in the same change.
 
@@ -56,7 +55,7 @@ correct one is recorded.
 ## Conformance
 
 Conformance is determined by review of the vocabulary, the project's
-instructions for coding agents, and the project's changes, against each
+development documentation, and the project's changes, against each
 requirement. Conformance to requirement 6 can also be checked by
 searching the project for each deprecated term.
 

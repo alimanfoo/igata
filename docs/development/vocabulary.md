@@ -15,11 +15,6 @@ modify code, such as Claude Code or Codex.
 A piece of software, with the repository that holds it, whose code
 coding agents write.
 
-## instructions for coding agents
-
-The files that the program running a coding agent gives it as
-instructions for a project, such as `AGENTS.md` or `CLAUDE.md`.
-
 ## product documentation
 
 Documentation of what a project's software does and how it is used, for

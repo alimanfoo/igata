@@ -10,16 +10,14 @@ each is written.
    location, as product documentation or development documentation.
 2. A documentation site, if the project has one, shall separate the two
    in its navigation.
-3. The project shall specify the register of its product documentation,
-   of its development documentation, and of its instructions for coding
-   agents.
+3. The project's development documentation shall specify the register
+   of its product documentation and of its development documentation.
 4. Each document shall be written in the register specified for its
    kind.
-5. The project's instructions for coding agents shall identify where the
-   registers are specified.
 
-Instructions for coding agents may be kept where the program that runs
-a coding agent reads them, and are development documentation.
+A file that the program running a coding agent reads from a fixed
+location, such as `AGENTS.md`, may be kept in that location, and is
+development documentation.
 
 ## Recommendations
 
