@@ -13,19 +13,19 @@ documentation, and specifies the register in which each is written.
    of its user documentation and of its developer documentation.
 4. Each document shall be written in the register specified for its
    kind.
+5. The repository's README shall make clear where the user
+   documentation and the developer documentation begin.
 
 A file that the program running a coding agent reads from a fixed
 location, such as `AGENTS.md`, may be kept in that location, and is
-developer documentation. The repository's README may name the product
-and link to the entry points of the user documentation and of the
-developer documentation, and is then of neither kind.
+developer documentation. The repository's README may be kept at the
+root of the repository, whatever it contains, and requirement 1 does
+not apply to it.
 
 ## Recommendations
 
 1. User documentation should be kept in `docs/`, with its entry point at
-   `docs/index.md`, developer documentation should be kept in
-   `docs/development/`, and the repository's README should name the
-   product and link to both entry points.
+   `docs/index.md`, and developer documentation in `docs/development/`.
 2. A document that states requirements should use the verbal forms of
    the ISO/IEC Directives, Part 2: _shall_ for a requirement, _should_
    for a recommendation, _may_ for a permission and _can_ for a
@@ -47,8 +47,8 @@ recommendation, a permission or a possibility.
 ## Conformance
 
 Conformance is determined by review of the location of each document,
-of the documentation site's navigation, and of each document's register,
-against each requirement.
+of the documentation site's navigation, of each document's register,
+and of the README, against each requirement.
 
 ## Sources
 
