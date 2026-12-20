@@ -73,5 +73,3 @@ searching the project for each deprecated term.
   search for deprecated terms.
 - Eric Evans, _Domain-Driven Design_, Addison-Wesley, 2003: requirement
   6, a language that the code shares with the documentation.
-- Scena's vocabulary, `docs/vocabulary.md` in alimanfoo/scena, where
-  these requirements were first applied.

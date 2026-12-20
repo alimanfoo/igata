@@ -30,6 +30,11 @@ those who use it.
 Documentation of how a project's software is built and maintained, for
 those who develop it.
 
+## register
+
+The variety of language in which a document is written: its formality,
+its precision, its person and its verbal forms.
+
 ## practice
 
 A set of numbered requirements, with any recommendations, that igata

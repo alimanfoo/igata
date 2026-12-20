@@ -29,5 +29,14 @@ and of the documentation site's navigation, against each requirement.
 
 ## Sources
 
-- Scena's documentation site, whose navigation separates a user guide
-  from development.
+- ISO/IEC/IEEE 15289:2019, _Systems and software engineering — Content
+  of life-cycle information items (documentation)_: information for
+  users as a kind of information item distinct from the descriptions of
+  a system's design and development.
+- ISO/IEC/IEEE 26514:2022, _Systems and software engineering — Design
+  and development of information for users_: information for users as a
+  body of documentation in its own right.
+- The Python Developer's Guide, kept apart from the Python
+  documentation, and the `CONTRIBUTING` file that GitHub recognizes:
+  established practice of documenting a project's development apart from
+  its use.

@@ -23,14 +23,14 @@ is assessed against the same reference.
 
 ## Practices
 
-Each practice has a name and a stable link. It states its requirements,
-any recommendations, its rationale, and how conformance is determined.
-Its requirements are numbered. Requirements use _shall_,
-recommendations _should_, and permissions _may_, as in the ISO/IEC
-Directives, Part 2.
+Each practice has a name and a stable link. It states its numbered
+requirements, any recommendations, its rationale, how conformance is
+determined, and the established standards and practices that it draws
+on. A practice cites no project that adopts igata.
 
 - [Vocabulary](docs/vocabulary.md)
 - [Product and development documentation](docs/documentation.md)
+- [Register](docs/register.md)
 
 ## Adoption
 
