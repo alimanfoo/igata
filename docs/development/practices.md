@@ -15,6 +15,8 @@ revision as this statement.
   [Registers](#registers).
 - [Statement of practices](../statement.md): adopted, with
   each of its recommendations. This document is the statement.
+- [Purpose](../purpose.md): adopted, with each of its recommendations.
+  igata's purpose is [purpose.md](purpose.md).
 
 ## Practices particular to igata
 

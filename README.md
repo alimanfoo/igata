@@ -12,14 +12,8 @@ igata's [vocabulary](docs/development/vocabulary.md) defines its terms.
 
 ## Purpose
 
-Coding agents produce plausible work quickly, and introduce
-inconsistencies without detecting them: a term acquires a second
-meaning, a document ceases to match the code, a convention is applied in
-one place and not another. Instructing an agent to take care does not
-prevent this. A project remains consistent only when its practices are
-documented, followed and verified. igata documents those practices once,
-so that every project can share what each has learned, and every project
-is assessed against the same reference.
+igata's [purpose](docs/development/purpose.md) states the problem that
+it addresses.
 
 ## Practices
 
@@ -31,6 +25,7 @@ on. A practice cites no project that adopts igata.
 - [Vocabulary](docs/vocabulary.md)
 - [Documentation](docs/documentation.md)
 - [Statement of practices](docs/statement.md)
+- [Purpose](docs/purpose.md)
 
 ## Adoption
 

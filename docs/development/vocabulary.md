@@ -15,6 +15,11 @@ modify code, such as Claude Code or Codex.
 A piece of software, with the repository that holds it, whose code
 coding agents write.
 
+## purpose
+
+The problem that a project addresses, and what the project is to
+achieve, against which its development choices are judged.
+
 ## product documentation
 
 Documentation of what a project's software does and how it is used, for
@@ -74,5 +79,7 @@ igata, and identifies the release of igata that it conforms to.
 - "principle", for what igata defines: [practice](#practice).
 - "reason", for the part of a practice that states why:
   [rationale](#rationale).
+- "goal" and "problem statement", for what a project addresses and is
+  to achieve: [purpose](#purpose).
 - "adoption record", for the document that lists a project's practices:
   [statement of practices](#statement-of-practices).
