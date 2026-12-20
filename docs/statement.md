@@ -1,7 +1,7 @@
 # Statement of practices
 
 A project states, in one document, the practices that it follows. The
-statement is the entry point to the project's development
+statement is the entry point to the project's developer
 documentation.
 
 ## Requirements
@@ -19,7 +19,7 @@ documentation.
    or link to the document that states it.
 5. The statement shall link to each practice that it lists, and to each
    document that those practices require.
-6. The project's development documentation shall direct anyone who
+6. The project's developer documentation shall direct anyone who
    develops the project to read the statement, and the documents that
    it links to, before working on the project.
 7. The project's other documents shall refer to the practices of igata,
@@ -57,7 +57,7 @@ make it one's own.
 
 Conformance is determined by review of the statement against each
 igata practice and each practice particular to the project, of the
-development documentation against requirement 6, and of the project's
+developer documentation against requirement 6, and of the project's
 other documents against requirement 7.
 
 ## Sources

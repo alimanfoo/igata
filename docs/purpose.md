@@ -15,7 +15,7 @@ project's development choices are judged.
 4. Any other document that communicates the purpose shall agree with
    the authoritative statement.
 
-Other documents, such as the README or the product documentation, may
+Other documents, such as the user documentation, may
 communicate the purpose to their readers.
 
 ## Recommendations

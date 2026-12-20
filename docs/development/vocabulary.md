@@ -20,12 +20,12 @@ coding agents write.
 The problem that a project addresses, and what the project is to
 achieve, against which its development choices are judged.
 
-## product documentation
+## user documentation
 
 Documentation of what a project's software does and how it is used, for
 those who use it.
 
-## development documentation
+## developer documentation
 
 Documentation of how a project's software is built and maintained, for
 those who develop it.

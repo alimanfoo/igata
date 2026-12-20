@@ -23,16 +23,26 @@ revision as this statement.
 
 ### Registers
 
-igata's product documentation and development documentation are
-written in the register of a technical standard: precise, accurate and
-impersonal. A practice states requirements with _shall_,
+igata's user documentation and developer documentation are written in
+the register of a technical standard: precise, accurate and impersonal. A practice states requirements with _shall_,
 recommendations with _should_, permissions with _may_ and possibilities
 with _can_, as in the ISO/IEC Directives, Part 2.
+
+### Form of a practice
+
+Each practice has the form that [igata's user documentation](../index.md)
+describes.
 
 ### Sources
 
 A practice cites, as its sources, only established standards and
 practices, and no project that adopts igata.
+
+### Growth
+
+igata adds practices one at a time, each when experience in a project
+shows that it is needed. An adaptation that proves better than the
+practice that it adapts can be proposed as a revision of that practice.
 
 ### Changes
 
