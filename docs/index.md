@@ -16,6 +16,7 @@ on.
 - [Statement of practices](statement.md)
 - [Documentation](documentation.md)
 - [Purpose](purpose.md)
+- [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
 
 ## Adoption

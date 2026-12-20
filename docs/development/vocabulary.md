@@ -50,6 +50,13 @@ character.
 The part of a practice that states why it has its requirements. Its
 image is 理合 _riai_, the reason within a kata's movement.
 
+## principle
+
+A stated preference between two things of value, which guides a
+project's development choices where no practice decides them. Its image
+is 心得 _kokoroe_: the precepts that a practitioner keeps in mind while
+working.
+
 ## adopt
 
 To conform to a practice as igata states it. In 守破離 _shuhari_, this is

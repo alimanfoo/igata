@@ -14,6 +14,8 @@ revision as this statement.
   [Registers](#registers).
 - [Purpose](../purpose.md): adopted, with each of its recommendations.
   igata's purpose is [purpose.md](purpose.md).
+- [Principles](../principles.md): adopted, with each of its
+  recommendations. igata's principles are [principles.md](principles.md).
 - [Vocabulary](../vocabulary.md): adopted, with each of its
   recommendations. igata's vocabulary,
   [vocabulary.md](vocabulary.md), is the source of igata's terms, and
