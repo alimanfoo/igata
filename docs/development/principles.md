@@ -11,12 +11,11 @@ that serves no use is removed, however well it reads. This decides, for
 example, that a practice has no section that its requirements do not
 need.
 
-## Less, said clearly, over more
+## Kanso
 
-簡素 _kanso_, simplicity by omission. What is inessential is left out,
-and what remains is stated plainly. This decides, for example, that a
-fact is stated in one place and referred to elsewhere, since a copy adds
-nothing but the risk of divergence.
+簡素 _kanso_: simplicity over completeness. What is inessential is left
+out, because it obscures what matters. This decides, for example, that
+a fact is stated once and referred to elsewhere.
 
 ## The established over the invented
 
