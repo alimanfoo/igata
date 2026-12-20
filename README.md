@@ -47,4 +47,4 @@ first.
 ## Practices
 
 - [Vocabulary](docs/vocabulary.md)
-- [Documentation layout](docs/documentation-layout.md)
+- [Product and development documentation](docs/documentation.md)
