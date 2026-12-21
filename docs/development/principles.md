@@ -4,4 +4,7 @@
   Unknown Craftsman_, 1972.
 - 簡素 _kanso_: simplicity. Source: Hisamatsu Shin'ichi, _Zen and the
   Fine Arts_, 1971.
+- 和 _wa_: harmony, each part fitting the others. Its image is 木組み
+  _kigumi_, timbers held by their joints alone. Source: 和敬清寂 _wa kei
+  sei jaku_, attributed to Sen no Rikyū.
 - The established over the invented.
