@@ -12,8 +12,8 @@ A project states, in one document, the practices that it follows.
    adaptation, and give the reason for each adaptation and each decline.
 3. The statement shall identify the release of igata that the project
    follows.
-4. The developer documentation shall direct its readers to the
-   statement first.
+4. The developer documentation shall direct its readers to the statement
+   first.
 5. The project shall refer to igata's practices, and not reproduce them.
 
 ## Recommendations

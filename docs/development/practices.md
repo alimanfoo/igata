@@ -21,13 +21,21 @@ All are adopted, with each of their recommendations.
 All of igata's documentation is written in the register of a technical
 standard: precise, accurate and impersonal.
 
-### Practices
+### Form of a practice
 
 Each practice has the form that [the user documentation](../index.md)
 describes, and cites only established standards and practices, never a
 project that adopts igata.
 
+### Checks
+
+The hooks in `.pre-commit-config.yaml` run on every commit, and
+continuous integration runs them on every pull request and every push to
+main. They are never bypassed. They are installed with
+`uvx pre-commit install`, and run on every file with
+`uvx pre-commit run --all-files`.
+
 ### Growth
 
-A practice is added when a project's experience shows that it is
-needed. A better adaptation can be proposed as a revision.
+A practice is added when a project's experience shows that it is needed.
+A better adaptation can be proposed as a revision.
