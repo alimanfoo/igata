@@ -42,5 +42,9 @@ main. They are never bypassed. They are installed with
 
 ## Growth
 
-A practice is added or revised when a project's experience shows that it
-is needed.
+igata grows from use. A project that adapts a practice records each
+change and its reason in its statement of practices. An adaptation that
+would serve other projects is proposed to igata as an issue, and so is a
+practice that several projects keep on their own. A practice is added or
+revised when that experience shows that it is needed; until then, it
+waits as an issue.
