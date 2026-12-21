@@ -16,8 +16,6 @@ for them.
    replacement.
 5. The project's code, documents and issues shall use the vocabulary's
    terms, and not its deprecated ones.
-6. A change that introduces a concept or a term, or changes a meaning,
-   shall amend the vocabulary.
 
 The vocabulary may state the relations between its concepts and the
 rules that hold of them. An entry may refer to a definition elsewhere in

@@ -6,7 +6,6 @@ that it addresses, and what it is to achieve.
 ## Requirements
 
 1. The project shall state its purpose in one document.
-2. A change that would conflict with the purpose shall first revise it.
 
 ## Recommendations
 
