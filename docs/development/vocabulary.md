@@ -100,8 +100,8 @@ project takes a practice.
 
 ## release
 
-A version of a project's product, made available to its users and
-identified by a tag.
+A state of a project's product, made available to its users under a
+version.
 
 ## statement of practices
 
