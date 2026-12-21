@@ -15,7 +15,9 @@ write.
 
 ## purpose
 
-The problem that a project addresses, and what it is to achieve.
+The problem that a project addresses, and what it is to achieve. Its
+image is 本 _moto_, the root: in a poem attributed to Sen no Rikyū, what
+is never forgotten, though the forms are kept, broken and left.
 
 ## user documentation
 
@@ -42,8 +44,8 @@ reason within a kata's movement.
 
 ## principle
 
-A precept that guides a project's choices. Its image is 心得 _kokoroe_,
-what a practitioner keeps in mind.
+A position from which a project's choices are reasoned. Its image is 理
+_ri_, the grain of jade, along which the stone is worked.
 
 ## adopt
 
@@ -67,7 +69,8 @@ A version of igata, identified by a Git tag.
 
 The document that lists the practices a project follows, says whether
 it adopts, adapts or declines each of igata's, and identifies the
-release that it follows.
+release that it follows. A practice of the project's own is _ri_, in
+_shuhari_, leaving the form.
 
 ## Deprecated terms
 
