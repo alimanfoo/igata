@@ -6,20 +6,15 @@ follows.
 ## Requirements
 
 1. The project shall keep one statement of practices, which lists each
-   practice that it follows.
+   practice that it follows, and links to each document that a practice
+   requires.
 2. For each practice taken from a reference, the statement shall link to
    it, identify the reference and its version, and say whether the
-   project adopts or adapts it.
-3. For each other practice, the statement shall state it, or link to the
-   document of the project that states it.
-4. For each practice, the statement shall link to each document that it
-   requires.
-5. For each adaptation, the statement shall state each change and its
-   reason.
-6. For each reference, the statement shall list each of its practices
+   project adopts it, or adapts it, with each change and its reason.
+3. For each other practice, the statement shall state it, or link to
+   where the project states it.
+4. For each reference, the statement shall list each of its practices
    that the project declines, with the reason.
-7. The statement shall refer to the practices of its references, and not
-   reproduce them.
 
 ## Recommendations
 
