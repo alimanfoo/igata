@@ -9,11 +9,11 @@ written and kept.
    and its location shall show which.
 2. Each kind of documentation shall have one register, in which each of
    its documents shall be written.
-3. A change that makes a maintained document inaccurate or incomplete
-   shall correct it, in the same change.
-4. The project shall keep a documentation guide, which states where each
+3. The project shall keep a documentation guide, which states where each
    kind is kept, the register of each kind, and which documents are
    maintained.
+4. A change that makes a maintained document inaccurate or incomplete
+   shall correct it, in the same change.
 
 The README and `AGENTS.md`, or its equivalent, are entry points, and may
 be kept where their readers look for them. Requirements 1 and 2 do not
