@@ -13,8 +13,6 @@ follows.
    project adopts it, or adapts it, with each change and its reason.
 3. For each other practice, the statement shall state it, or link to
    where the project states it.
-4. For each reference, the statement shall list each of its practices
-   that the project declines, with the reason.
 
 ## Recommendations
 

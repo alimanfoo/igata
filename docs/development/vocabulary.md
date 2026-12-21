@@ -86,10 +86,6 @@ stage of 守破離 _shuhari_.
 To break a practice's form where the project requires, stating each
 change and its reason. Its image is 破 _ha_, the second stage.
 
-## decline
-
-To not follow a practice, giving the reason.
-
 ## reference
 
 A published body of practices, such as igata or a standard, from which a
@@ -101,11 +97,8 @@ A version of igata, identified by a Git tag.
 
 ## statement of practices
 
-The document that lists the practices that a project follows. For each
-taken from a reference, it links to the practice, identifies the
-reference and its version, and says whether the project adopts or adapts
-it; each other practice it states, or links to. It also lists each
-practice of its references that the project declines.
+The document that lists the practices that a project follows, and how it
+follows each.
 
 ## Deprecated terms
 
