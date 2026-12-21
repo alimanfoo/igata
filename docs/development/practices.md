@@ -26,10 +26,9 @@ igata defines its concepts and the terms for them in
 
 ## Documentation
 
-igata's [documentation guide](documentation.md) states where each kind
-of documentation is kept, the register of each kind, which documents are
-maintained, and igata's own conventions for its documentation, following
-the [Documentation](../documentation.md) practice.
+igata guides the writing of its documentation in its
+[documentation guide](documentation.md), following the
+[Documentation](../documentation.md) practice.
 
 ## Checks
 

@@ -35,8 +35,7 @@ Documentation for those who develop a project's software.
 
 ## documentation guide
 
-The document that states where each kind of a project's documentation is
-kept, the register of each kind, and which documents are maintained.
+The document that guides those who write a project's documentation.
 
 ## vocabulary
 
