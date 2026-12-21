@@ -20,9 +20,9 @@ unit, such as a pull request.
 
 ## purpose
 
-The root of a project: the problem that it addresses, and what it is to
-achieve. Its image is 本 _moto_: in a poem attributed to Sen no Rikyū,
-what is never forgotten, though the forms are kept, broken and left.
+The problem that a project addresses, and what it is to achieve. Its
+image is 方針 _hōshin_, the compass needle: it gives the direction, not
+the route.
 
 ## user documentation
 
