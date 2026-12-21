@@ -8,14 +8,19 @@ ISO/IEC Directives, Part 2.
 A language model and the program that runs it, which together do a
 project's work, such as Claude Code or Codex.
 
+## session
+
+One run of a coding agent, from its start to its end, with the context
+that it holds.
+
 ## product
 
 A thing made for use, such as a piece of software or a set of practices.
 
 ## project
 
-The development of a product by coding agents, and the repository in
-which it is kept.
+The development of a product by coding agents, together with the
+product's repository.
 
 ## change
 
