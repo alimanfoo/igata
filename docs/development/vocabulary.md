@@ -13,6 +13,11 @@ code, such as Claude Code or Codex.
 A piece of software, with its repository, whose code coding agents
 write.
 
+## change
+
+A modification of a project's repository, reviewed and merged as one
+unit, such as a pull request.
+
 ## purpose
 
 The root of a project: the problem that it addresses, and what it is to

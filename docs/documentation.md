@@ -1,45 +1,46 @@
 # Documentation
 
 A project keeps its user documentation apart from its developer
-documentation, states where each is kept and the register in which it is
-written, and keeps its maintained documents current.
+documentation, writes each in a stated register, and keeps each document
+current, or as a record.
 
 ## Requirements
 
-1. Each document's location shall show whether it is user documentation
-   or developer documentation.
-2. The README shall show where each begins.
-3. The developer documentation shall state, in one document, where each
+1. Each document shall be user documentation or developer documentation,
+   and its location shall show which.
+2. Each kind of documentation shall have one register, in which each of
+   its documents shall be written.
+3. Each document shall be maintained, or shall be a record.
+4. A change that makes a maintained document inaccurate or incomplete
+   shall correct it, in the same change.
+5. A record shall not be edited.
+6. The developer documentation shall state, in one document, where each
    kind is kept, the register of each kind, and which documents are
-   maintained.
-4. Each document shall be written in the register of its kind.
-5. A change shall update each maintained document that it affects, in
-   the same change.
-6. The maintained documents shall agree with the project's code and with
-   one another.
+   records.
 
 The README and `AGENTS.md`, or its equivalent, are entry points, and may
-be kept where their readers look for them. Requirement 1 does not apply
-to them.
+be kept where their readers look for them. Requirements 1 and 2 do not
+apply to them.
 
 ## Recommendations
 
 1. User documentation should be kept in `docs/`, outside
    `docs/development/`, and developer documentation in
    `docs/development/`.
-2. The locations, registers and maintained documents should be stated in
+2. A document that states requirements should use _shall_, _should_ and
+   _may_.
+3. A record should be dated.
+4. The document of requirement 6 should be kept at
    `docs/development/documentation.md`, with the project's own
    conventions for its documentation.
-3. A document that states requirements should use _shall_, _should_ and
-   _may_.
-4. A record should be dated, and should not be edited once it is made.
+5. The README should link to the beginning of each kind.
 
 ## Rationale
 
 A reader, person or agent, knows at once whether a document is meant for
-them, and how to read it, and can trust a maintained document to
-describe the project as it is. A writer knows where a new document
-belongs, and how to write it.
+them, how to read it, and whether it describes the project as it is. A
+writer knows where a new document belongs, how to write it, and what a
+change must correct.
 
 ## Sources
 

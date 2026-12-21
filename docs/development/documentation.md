@@ -10,8 +10,8 @@ developer documentation. `CLAUDE.md` imports `AGENTS.md`.
 
 ## Maintained documents
 
-Every document of igata, the entry points included, is maintained. igata
-keeps no records.
+igata keeps no records. Every document of igata, the entry points
+included, is maintained.
 
 ## Registers
 
