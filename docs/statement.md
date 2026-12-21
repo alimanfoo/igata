@@ -22,7 +22,8 @@ where they are stated.
 ## Recommendations
 
 1. The statement should record departures from recommendations.
-2. The statement should be kept at `docs/development/practices.md`.
+2. The statement should be kept at `docs/development/index.md`, the
+   first page of the developer documentation.
 3. `AGENTS.md`, or its equivalent, should only direct to the statement.
 
 ## Rationale
