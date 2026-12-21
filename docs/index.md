@@ -1,10 +1,10 @@
 # igata
 
-igata defines practices for software projects whose code is written by
-coding agents.
+igata defines practices for projects developed with coding agents.
 
 - [Practices](practices.md)
 - [Documentation](documentation.md)
 - [Purpose](purpose.md)
+- [Product](product.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)

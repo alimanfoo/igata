@@ -11,6 +11,11 @@ igata states the problem that it addresses, and what it is to achieve,
 in [purpose.md](purpose.md), following the [Purpose](../purpose.md)
 practice.
 
+## Product
+
+igata states what its product is in [product.md](product.md), following
+the [Product](../product.md) practice.
+
 ## Principles
 
 igata states the principles that guide its choices in
