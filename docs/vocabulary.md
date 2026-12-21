@@ -6,8 +6,8 @@ and the terms for them.
 ## Requirements
 
 1. The project shall keep one vocabulary, which defines each concept
-   particular to the project, including each common word that the
-   project gives a special meaning.
+   particular to the project, including each that it names with a
+   common word.
 2. Each concept shall have one term, and each term one concept. An
    established concept shall have its field's established term.
 3. Each definition shall be able to replace its term, and shall not be
@@ -35,8 +35,8 @@ A project forms concepts of its own, and names many of them with common
 words. A coding agent reads each word in its common meaning, and has no
 shared understanding to correct it except what is written. The
 vocabulary writes that understanding down: it is the written part of the
-project's 場 _ba_, from which each session begins. Without it, one thing
-gathers many names, and one name many meanings.
+project's 場 _ba_. Without a vocabulary, one thing gathers many names,
+and one name many meanings.
 
 ## Sources
 
