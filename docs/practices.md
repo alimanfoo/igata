@@ -17,8 +17,7 @@ follows.
 ## Recommendations
 
 1. The statement should be kept at `docs/development/practices.md`.
-2. The statement should record departures from recommendations.
-3. The developer documentation should direct its readers to the
+2. The developer documentation should direct its readers to the
    statement first.
 
 ## Rationale
