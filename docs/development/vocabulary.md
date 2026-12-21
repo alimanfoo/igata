@@ -15,9 +15,9 @@ write.
 
 ## purpose
 
-The problem that a project addresses, and what it is to achieve. Its
-image is 本 _moto_, the root: in a poem attributed to Sen no Rikyū, what
-is never forgotten, though the forms are kept, broken and left.
+The root of a project: the problem that it addresses, and what it is to
+achieve. Its image is 本 _moto_: in a poem attributed to Sen no Rikyū,
+what is never forgotten, though the forms are kept, broken and left.
 
 ## user documentation
 
@@ -33,29 +33,30 @@ The variety of language in which a document is written.
 
 ## practice
 
-A stated way of developing a project: requirements, recommendations,
-rationale and sources. Its image is 型 _kata_: a form, handed down and
-practised. 鋳型 _igata_ is written with the same character.
-
-## rationale
-
-The reason for a practice's requirements. Its image is 理合 _riai_, the
-reason within a kata's movement.
+A stated form of work, which holds what earlier projects have learned.
+Its image is 型 _kata_: a form, handed down, and practised until it is
+second nature. 鋳型 _igata_ is written with the same character.
 
 ## principle
 
-A position from which a project's choices are reasoned. Its image is
-理 _ri_, the grain of jade, along which the stone is worked.
+A position, found in good work rather than imposed on it, from which a
+project's choices are reasoned. Its image is 理 _ri_, the grain of jade,
+along which the stone is worked.
+
+## rationale
+
+Why a practice's form is as it is. Its image is 理合 _riai_, the fitting
+of a form to its principle.
 
 ## adopt
 
-To follow a practice as stated: _shu_, in 守破離 _shuhari_, keeping the
-form.
+To keep a practice's form as stated. Its image is 守 _shu_, the first
+stage of 守破離 _shuhari_.
 
 ## adapt
 
-To follow a practice with stated changes, each with its reason: _ha_,
-breaking the form.
+To break a practice's form where the project requires, stating each
+change and its reason. Its image is 破 _ha_, the second stage.
 
 ## decline
 
@@ -69,8 +70,8 @@ A version of igata, identified by a Git tag.
 
 The document that lists the practices a project follows, says whether
 it adopts, adapts or declines each of igata's, and identifies the
-release that it follows. A practice of the project's own is _ri_, in
-_shuhari_, leaving the form.
+release that it follows. A practice of the project's own is 離 _ri_,
+the third stage of _shuhari_: a form left behind, and made one's own.
 
 ## Deprecated terms
 
