@@ -1,7 +1,7 @@
 # Purpose
 
-A project states its purpose: the problem that it addresses, and what
-it is to achieve.
+A project states its purpose: the problem that it addresses, and what it
+is to achieve.
 
 ## Requirements
 

@@ -6,8 +6,8 @@ and the terms for them.
 ## Requirements
 
 1. The project shall keep one vocabulary, which defines each concept
-   particular to the project, including each that it names with a
-   common word.
+   particular to the project, including each that it names with a common
+   word.
 2. Each concept shall have one term, and each term one concept. An
    established concept shall have its field's established term.
 3. Each definition shall be able to replace its term, and shall not be

@@ -23,8 +23,8 @@ kept where it is read from. Requirement 1 does not apply to the README.
 
 ## Rationale
 
-A reader, person or agent, knows at once whether a document is meant
-for them, and how to read it.
+A reader, person or agent, knows at once whether a document is meant for
+them, and how to read it.
 
 ## Sources
 
