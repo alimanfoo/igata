@@ -1,7 +1,7 @@
 # Vocabulary
 
-A project keeps one vocabulary, which defines the concepts of its domain
-and the terms for them.
+This practice concerns the concepts of a project's domain, and the terms
+for them.
 
 ## Requirements
 

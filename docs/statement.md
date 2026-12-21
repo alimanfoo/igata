@@ -1,7 +1,7 @@
 # Statement of practices
 
-A project states, in one document, the practices that it follows, or
-where they are stated.
+This practice concerns how a project states the practices that it
+follows.
 
 ## Requirements
 

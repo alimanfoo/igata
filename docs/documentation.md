@@ -1,8 +1,7 @@
 # Documentation
 
-A project keeps its user documentation apart from its developer
-documentation, writes each in a stated register, and keeps each document
-current, or as a record.
+This practice concerns how a project's documentation is organised,
+written and kept.
 
 ## Requirements
 

@@ -21,11 +21,12 @@ accurate and impersonal.
 ## Form of a practice
 
 Each practice is one document of the user documentation, titled with the
-practice's name. It opens with one sentence that states the practice,
-and has four sections, in this order:
+practice's name. It opens with one sentence that states its scope: what
+the practice concerns, without requirements. It then has four sections,
+in this order:
 
 1. Requirements: numbered, each with _shall_. Permissions, with _may_,
-   and limits of scope follow the list.
+   and exceptions follow the list.
 2. Recommendations: numbered, each with _should_.
 3. Rationale: why the practice's form is as it is.
 4. Sources: the established standards and practices on which the

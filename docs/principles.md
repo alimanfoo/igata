@@ -1,6 +1,6 @@
 # Principles
 
-A project states the principles that guide its choices.
+This practice concerns the principles that guide a project's choices.
 
 ## Requirements
 
