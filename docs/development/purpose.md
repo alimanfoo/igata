@@ -4,7 +4,7 @@
 
 People and coding agents, working together, pass each other without
 meeting: each sincere, each understanding something different. This
-isすれ違い _surechigai_.
+is すれ違い _surechigai_.
 
 They miss each other in meaning. A coding agent reads each word in its
 common sense, and a project's words lose what they mean there. A person
