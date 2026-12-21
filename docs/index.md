@@ -10,6 +10,3 @@ coding agents.
 - [Purpose](purpose.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
-
-A project adopts, adapts or declines each practice, and records its
-choices in its [statement of practices](statement.md).
