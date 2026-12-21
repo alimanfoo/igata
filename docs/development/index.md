@@ -1,8 +1,8 @@
 # Developer documentation
 
-Begin with the statement of practices.
+Begin with the development practices.
 
-- [Statement of practices](practices.md)
+- [Development practices](practices.md)
 - [Purpose](purpose.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
