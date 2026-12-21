@@ -6,3 +6,4 @@
 - [Product](product.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
+- [Release](release.md)

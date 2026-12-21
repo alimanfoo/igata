@@ -98,6 +98,11 @@ change and its reason. Its image is 破 _ha_, the second stage.
 A published body of practices, such as Igata or a standard, from which a
 project takes a practice.
 
+## release
+
+A state of a project's product, made available to its users under a
+version.
+
 ## statement of practices
 
 The document that lists the practices that a project follows, and how it
