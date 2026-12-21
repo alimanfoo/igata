@@ -24,13 +24,11 @@ apply to them.
 1. User documentation should be kept in `docs/`, outside
    `docs/development/`, and developer documentation in
    `docs/development/`.
-2. A document that states requirements should use _shall_, _should_ and
-   _may_.
-3. The document of requirement 4 should be kept at
+2. The document of requirement 4 should be kept at
    `docs/development/documentation.md`, with the project's own
    conventions for its documentation.
-4. The README should link to the beginning of each kind.
-5. `AGENTS.md`, or its equivalent, should direct coding agents to read
+3. The README should link to the beginning of each kind.
+4. `AGENTS.md`, or its equivalent, should direct coding agents to read
    the developer documentation in full before they start work.
 
 ## Rationale
@@ -46,5 +44,3 @@ to write it, and what a change must correct.
 - ISO/IEC/IEEE 26514:2022, _Design and development of information for
   users_.
 - ISO 9001:2015, clause 7.5: maintained documented information.
-- ISO/IEC Directives, Part 2: the verbal forms.
-- IETF BCP 14 (RFC 2119, RFC 8174): the same, in internet standards.
