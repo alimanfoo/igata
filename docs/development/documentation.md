@@ -10,7 +10,7 @@ developer documentation. `CLAUDE.md` imports `AGENTS.md`.
 
 ## Maintained documents
 
-Every document of igata, the entry points included, is maintained.
+Every document of Igata, the entry points included, is maintained.
 
 ## Registers
 
@@ -35,4 +35,4 @@ in this order:
 2. Recommendations: numbered, each with _should_.
 3. Rationale: why the practice's form is as it is.
 4. Sources: the established standards and practices on which the
-   practice draws, never a project that adopts igata.
+   practice draws, never a project that adopts Igata.

@@ -1,35 +1,35 @@
 # Development practices
 
-Every change to igata follows these practices. This document is igata's
-[statement of practices](../practices.md). It takes igata's practices as
+Every change to Igata follows these practices. This document is Igata's
+[statement of practices](../practices.md). It takes Igata's practices as
 they stand at the same commit, and adopts each with each of its
 recommendations.
 
 ## Documentation
 
 The [documentation guide](documentation.md) guides those who write
-igata's documentation. It follows the
+Igata's documentation. It follows the
 [Documentation](../documentation.md) practice.
 
 ## Purpose
 
-[purpose.md](purpose.md) states the problem that igata addresses, and
+[purpose.md](purpose.md) states the problem that Igata addresses, and
 what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 
 ## Product
 
-[product.md](product.md) states what igata makes, for whom, and which
+[product.md](product.md) states what Igata makes, for whom, and which
 parts of the repository make it. It follows the [Product](../product.md)
 practice.
 
 ## Principles
 
-[principles.md](principles.md) states the principles that guide igata's
+[principles.md](principles.md) states the principles that guide Igata's
 choices. It follows the [Principles](../principles.md) practice.
 
 ## Vocabulary
 
-[vocabulary.md](vocabulary.md) defines igata's concepts and the terms
+[vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
 for them. It follows the [Vocabulary](../vocabulary.md) practice.
 
 ## Checks
@@ -42,9 +42,9 @@ main. They are never bypassed. They are installed with
 
 ## Growth
 
-igata grows from use. A project that adapts a practice records each
+Igata grows from use. A project that adapts a practice records each
 change and its reason in its statement of practices. An adaptation that
-would serve other projects is proposed to igata as an issue, and so is a
+would serve other projects is proposed to Igata as an issue, and so is a
 practice that several projects keep on their own. A practice is added or
 revised when that experience shows that it is needed; until then, it
 waits as an issue.

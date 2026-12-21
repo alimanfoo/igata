@@ -1,6 +1,6 @@
-# igata
+# Igata
 
-igata defines practices for projects developed with coding agents.
+Igata defines practices for projects developed with coding agents.
 
 - [Practices](practices.md)
 - [Documentation](documentation.md)

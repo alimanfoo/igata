@@ -10,5 +10,5 @@ writes its practices down does so alone.
 
 ## Aim
 
-igata is to state such practices once, for every project developed with
+Igata is to state such practices once, for every project developed with
 coding agents.

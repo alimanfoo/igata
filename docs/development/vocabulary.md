@@ -90,7 +90,7 @@ change and its reason. Its image is 破 _ha_, the second stage.
 
 ## reference
 
-A published body of practices, such as igata or a standard, from which a
+A published body of practices, such as Igata or a standard, from which a
 project takes a practice.
 
 ## statement of practices
