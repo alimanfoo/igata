@@ -25,9 +25,10 @@ the project, which is then authoritative.
 
 ## Recommendations
 
-1. Each term should have its own heading.
-2. A definition taken from elsewhere should cite its source.
-3. Deprecated terms should be listed last.
+1. The vocabulary should be kept at `docs/development/vocabulary.md`.
+2. Each term should have its own heading.
+3. A definition taken from elsewhere should cite its source.
+4. Deprecated terms should be listed last.
 
 ## Rationale
 

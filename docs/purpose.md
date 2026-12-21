@@ -12,8 +12,8 @@ that it addresses, and what it is to achieve.
 
 ## Recommendations
 
-1. The purpose should be brief, and should not prescribe a solution.
-2. The purpose should be kept at `docs/development/purpose.md`.
+1. The purpose should be kept at `docs/development/purpose.md`.
+2. The purpose should be brief, and should not prescribe a solution.
 
 ## Rationale
 

@@ -21,12 +21,12 @@ apply to them.
 
 ## Recommendations
 
-1. User documentation should be kept in `docs/`, outside
-   `docs/development/`, and developer documentation in
-   `docs/development/`.
-2. The documentation guide should be kept at
+1. The documentation guide should be kept at
    `docs/development/documentation.md`, and should also state the
    project's own conventions for its documentation.
+2. User documentation should be kept in `docs/`, outside
+   `docs/development/`, and developer documentation in
+   `docs/development/`.
 3. The README should link to the beginning of each kind.
 4. `AGENTS.md`, or its equivalent, should direct coding agents to read
    the developer documentation in full before they start work.
