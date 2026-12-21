@@ -5,6 +5,12 @@ Every change to igata follows these practices. This document is igata's
 they stand at the same commit, and adopts each with each of its
 recommendations.
 
+## Documentation
+
+The [documentation guide](documentation.md) guides those who write
+igata's documentation. It follows the
+[Documentation](../documentation.md) practice.
+
 ## Purpose
 
 [purpose.md](purpose.md) states the problem that igata addresses, and
@@ -25,12 +31,6 @@ choices. It follows the [Principles](../principles.md) practice.
 
 [vocabulary.md](vocabulary.md) defines igata's concepts and the terms
 for them. It follows the [Vocabulary](../vocabulary.md) practice.
-
-## Documentation
-
-The [documentation guide](documentation.md) guides those who write
-igata's documentation. It follows the
-[Documentation](../documentation.md) practice.
 
 ## Checks
 
