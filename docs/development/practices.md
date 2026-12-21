@@ -16,10 +16,6 @@ All are adopted, with each of their recommendations.
 
 ## Practices particular to igata
 
-- [Form of a practice](documentation.md#form-of-a-practice).
-- [Checks](#checks).
-- [Growth](#growth).
-
 ### Checks
 
 The hooks in `.pre-commit-config.yaml` run on every commit, and

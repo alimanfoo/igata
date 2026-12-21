@@ -1,20 +1,23 @@
 # Statement of practices
 
-A project states, in one document, the practices that it follows.
+A project states, in one document, the practices that it follows, or
+where they are stated.
 
 ## Requirements
 
 1. The project shall keep one statement of practices, which lists each
-   practice that it follows, igata's and its own, and links to each, and
-   to each document that they require.
-2. For each practice of igata, the statement shall say whether the
+   practice of igata that it follows, and links to each, and to each
+   document that it requires.
+2. The statement shall state each practice of the project's own, or link
+   to a document that states it.
+3. For each practice of igata, the statement shall say whether the
    project adopts, adapts or declines it, state the changes of each
    adaptation, and give the reason for each adaptation and each decline.
-3. The statement shall identify the release of igata that the project
+4. The statement shall identify the release of igata that the project
    follows.
-4. The developer documentation shall direct its readers to the statement
+5. The developer documentation shall direct its readers to the statement
    first.
-5. The project shall refer to igata's practices, and not reproduce them.
+6. The project shall refer to igata's practices, and not reproduce them.
 
 ## Recommendations
 
@@ -24,8 +27,8 @@ A project states, in one document, the practices that it follows.
 
 ## Rationale
 
-Whoever develops the project learns, in one place, everything that
-applies to it, and why.
+Whoever develops the project begins in one place, and finds from it
+everything that applies to the project, and why.
 
 ## Sources
 

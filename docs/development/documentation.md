@@ -9,8 +9,8 @@ it. The README shows where each kind begins.
 
 ## Registers
 
-Both kinds are written in the register of a technical standard:
-precise, accurate and impersonal.
+Both kinds are written in the register of a technical standard: precise,
+accurate and impersonal.
 
 ## Form of a practice
 

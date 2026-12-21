@@ -74,10 +74,11 @@ A version of igata, identified by a Git tag.
 
 ## statement of practices
 
-The document that lists the practices a project follows, says whether it
-adopts, adapts or declines each of igata's, and identifies the release
-that it follows. A practice of the project's own is 離 _ri_, the third
-stage of _shuhari_: a form left behind, and made one's own.
+The document that says whether a project adopts, adapts or declines each
+of igata's practices, states or links to the project's own, and
+identifies the release that it follows. A practice of the project's own
+is 離 _ri_, the third stage of _shuhari_: a form left behind, and made
+one's own.
 
 ## Deprecated terms
 
