@@ -8,3 +8,4 @@ Igata defines practices for projects developed with coding agents.
 - [Product](product.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
+- [Release](release.md)

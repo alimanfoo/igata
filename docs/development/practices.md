@@ -32,6 +32,11 @@ choices. It follows the [Principles](../principles.md) practice.
 [vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
 for them. It follows the [Vocabulary](../vocabulary.md) practice.
 
+## Release
+
+[release.md](release.md) states how a release of Igata is made. It
+follows the [Release](../release.md) practice.
+
 ## Checks
 
 The hooks in `.pre-commit-config.yaml` run on every commit, and
