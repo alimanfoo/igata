@@ -6,25 +6,27 @@ follows.
 ## Requirements
 
 1. The project shall keep one statement of practices, which lists each
-   practice of igata that it follows, and links to each, and to each
-   document that it requires.
-2. The statement shall state each practice of the project's own, or link
-   to a document that states it.
-3. For each practice of igata, the statement shall say whether the
-   project adopts, adapts or declines it, state the changes of each
-   adaptation, and give the reason for each adaptation and each decline.
-4. The statement shall identify the release of igata that the project
-   follows.
-5. The developer documentation shall direct its readers to the statement
-   first.
-6. The project shall refer to igata's practices, and not reproduce them.
+   practice that it follows.
+2. For each practice, the statement shall state it, or link to where it
+   is stated.
+3. For each practice, the statement shall link to each document that it
+   requires.
+4. For each practice taken from a reference, the statement shall
+   identify the reference and its version, and say whether the project
+   adopts or adapts the practice.
+5. For each adaptation, the statement shall state each change and its
+   reason.
+6. For each reference, the statement shall list each of its practices
+   that the project declines, with the reason.
+7. The statement shall refer to the practices of its references, and not
+   reproduce them.
 
 ## Recommendations
 
 1. The statement should record departures from recommendations.
 2. The statement should be kept at `docs/development/practices.md`.
-3. `AGENTS.md`, or its equivalent, should only direct to the developer
-   documentation.
+3. The developer documentation should direct its readers to the
+   statement first.
 
 ## Rationale
 

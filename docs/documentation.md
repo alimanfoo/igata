@@ -33,6 +33,8 @@ apply to them.
    `docs/development/documentation.md`, with the project's own
    conventions for its documentation.
 5. The README should link to the beginning of each kind.
+6. `AGENTS.md`, or its equivalent, should only direct to the developer
+   documentation.
 
 ## Rationale
 

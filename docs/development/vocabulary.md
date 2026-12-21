@@ -92,15 +92,22 @@ change and its reason. Its image is 破 _ha_, the second stage.
 
 To not follow a practice, giving the reason.
 
+## reference
+
+A published body of practices, such as igata or a standard, from which a
+project takes a practice.
+
 ## release
 
 A version of igata, identified by a Git tag.
 
 ## statement of practices
 
-The document that says whether a project adopts, adapts or declines each
-of igata's practices, states or links to the project's own, and
-identifies the release that it follows.
+The document that lists the practices that a project follows, states
+each or links to where it is stated and, for each taken from a
+reference, identifies the reference and its version and says whether the
+project adopts or adapts it. It also lists each practice of its
+references that the project declines.
 
 ## Deprecated terms
 

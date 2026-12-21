@@ -1,10 +1,10 @@
 # Development practices
 
-Every change to igata follows these practices, and updates each document
-that it affects. This document is igata's
-[statement of practices](../statement.md). igata adopts each of its own
-practices with each of its recommendations, as they stand in the same
-revision. Checks and Growth are practices particular to igata.
+Every change to igata follows these practices, and corrects each
+document that it makes inaccurate or incomplete. This document is
+igata's [statement of practices](../statement.md). It takes igata's
+practices as they stand in the same revision, and adopts each with each
+of its recommendations.
 
 ## Purpose
 
