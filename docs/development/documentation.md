@@ -3,9 +3,10 @@
 ## Locations
 
 User documentation is kept in `docs/`, and developer documentation in
-`docs/development/`. `AGENTS.md` is developer documentation, kept at the
-root of the repository, where coding agents read it; `CLAUDE.md` imports
-it. The README shows where each kind begins.
+`docs/development/`. The entry points are kept at the root of the
+repository: the README, which shows where each kind begins, and
+`AGENTS.md`, which directs coding agents to the developer documentation.
+`CLAUDE.md` imports `AGENTS.md`.
 
 ## Registers
 

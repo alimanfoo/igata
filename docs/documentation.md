@@ -13,8 +13,9 @@ it is written.
    kind is kept and the register of each kind.
 4. Each document shall be written in the register of its kind.
 
-`AGENTS.md`, or its equivalent, is developer documentation, and may be
-kept where it is read from. Requirement 1 does not apply to the README.
+The README and `AGENTS.md`, or its equivalent, are entry points, and may
+be kept where their readers look for them. Requirement 1 does not apply
+to them.
 
 ## Recommendations
 

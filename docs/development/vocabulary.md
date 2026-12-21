@@ -33,6 +33,13 @@ Documentation for those who develop a project's software.
 The document that defines the concepts of a project's domain and the
 terms for them.
 
+## entry point
+
+A document that a reader opens first, and that directs them to the
+documentation: the README, for whoever comes to a project's repository,
+and `AGENTS.md`, or its equivalent, for the coding agents that work on
+it.
+
 ## register
 
 The variety of language in which a document is written.
