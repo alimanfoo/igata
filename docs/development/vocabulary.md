@@ -44,8 +44,8 @@ reason within a kata's movement.
 
 ## principle
 
-A position from which a project's choices are reasoned. Its image is 理
-_ri_, the grain of jade, along which the stone is worked.
+A position from which a project's choices are reasoned. Its image is
+理 _ri_, the grain of jade, along which the stone is worked.
 
 ## adopt
 
