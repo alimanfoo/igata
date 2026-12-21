@@ -1,19 +1,17 @@
 # Purpose
 
-A project states its purpose: the problem that it addresses, and what it
-is to achieve.
+This practice concerns the statement of a project's purpose: the problem
+that it addresses, and what it is to achieve.
 
 ## Requirements
 
 1. The project shall state its purpose in one document.
-2. No change shall conflict with the purpose, unless it revises the
-   purpose first.
-3. Any other statement of the purpose shall agree with it.
 
 ## Recommendations
 
-1. The purpose should be brief, and should not prescribe a solution.
-2. The purpose should be kept at `docs/development/purpose.md`.
+1. The document should be kept at `docs/development/purpose.md`.
+2. The purpose should be as brief as the problem allows, and should not
+   prescribe a solution.
 
 ## Rationale
 

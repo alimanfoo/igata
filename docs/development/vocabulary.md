@@ -5,33 +5,62 @@ ISO/IEC Directives, Part 2.
 
 ## coding agent
 
-A language model and the program that runs it, which together write
-code, such as Claude Code or Codex.
+A language model and the program that runs it, which together do a
+project's work, such as Claude Code or Codex.
+
+## session
+
+One run of a coding agent, from its start to its end, with the context
+that it holds.
+
+## product
+
+A thing made for use, such as a piece of software or a set of practices.
 
 ## project
 
-A piece of software, with its repository, whose code coding agents
-write.
+The development of a product by coding agents, together with the
+product's repository.
+
+## change
+
+A modification of a project's repository, reviewed and merged as one
+unit, such as a pull request.
 
 ## purpose
 
-The root of a project: the problem that it addresses, and what it is to
-achieve. Its image is 本 _moto_: in a poem attributed to Sen no Rikyū,
-what is never forgotten, though the forms are kept, broken and left.
+The problem that a project addresses, and what it is to achieve. Its
+image is 方針 _hōshin_, the compass needle: it gives the direction, not
+the route.
 
 ## user documentation
 
-Documentation for those who use a project's software. Source: IEEE Std
+Documentation for those who use a project's product. Source: IEEE Std
 1063-2001, _Software User Documentation_.
 
 ## developer documentation
 
-Documentation for those who develop a project's software.
+Documentation for those who develop a project's product.
+
+## documentation guide
+
+The document that guides those who write a project's documentation.
 
 ## vocabulary
 
 The document that defines the concepts of a project's domain and the
 terms for them.
+
+## entry point
+
+A document that a reader opens first, and that directs them to the
+documentation.
+
+## maintained document
+
+A document that describes a project as it is, and changes with it for as
+long as the project lasts. Source: ISO 9001:2015, clause 7.5, maintained
+documented information.
 
 ## register
 
@@ -64,20 +93,15 @@ stage of 守破離 _shuhari_.
 To break a practice's form where the project requires, stating each
 change and its reason. Its image is 破 _ha_, the second stage.
 
-## decline
+## reference
 
-To not follow a practice, giving the reason.
-
-## release
-
-A version of igata, identified by a Git tag.
+A published body of practices, such as Igata or a standard, from which a
+project takes a practice.
 
 ## statement of practices
 
-The document that lists the practices a project follows, says whether it
-adopts, adapts or declines each of igata's, and identifies the release
-that it follows. A practice of the project's own is 離 _ri_, the third
-stage of _shuhari_: a form left behind, and made one's own.
+The document that lists the practices that a project follows, and how it
+follows each.
 
 ## Deprecated terms
 

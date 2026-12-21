@@ -1,33 +1,38 @@
-# Practices
+# Development practices
 
-igata's statement of practices. igata follows its practices as they
-stand in the same revision.
+Every change to Igata follows these practices. This document is Igata's
+[statement of practices](../practices.md). It takes Igata's practices as
+they stand at the same commit, and adopts each with each of its
+recommendations.
 
-## Practices of igata
+## Documentation
 
-All are adopted, with each of their recommendations.
+The [documentation guide](documentation.md) guides those who write
+Igata's documentation. It follows the
+[Documentation](../documentation.md) practice.
 
-- [Statement of practices](../statement.md): this document.
-- [Documentation](../documentation.md): registers under
-  [Registers](#registers).
-- [Purpose](../purpose.md): [purpose.md](purpose.md).
-- [Principles](../principles.md): [principles.md](principles.md).
-- [Vocabulary](../vocabulary.md): [vocabulary.md](vocabulary.md).
+## Purpose
 
-## Practices particular to igata
+[purpose.md](purpose.md) states the problem that Igata addresses, and
+what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 
-### Registers
+## Product
 
-All of igata's documentation is written in the register of a technical
-standard: precise, accurate and impersonal.
+[product.md](product.md) states what Igata makes, for whom, and which
+parts of the repository make it. It follows the [Product](../product.md)
+practice.
 
-### Form of a practice
+## Principles
 
-Each practice has the form that [the user documentation](../index.md)
-describes, and cites only established standards and practices, never a
-project that adopts igata.
+[principles.md](principles.md) states the principles that guide Igata's
+choices. It follows the [Principles](../principles.md) practice.
 
-### Checks
+## Vocabulary
+
+[vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
+for them. It follows the [Vocabulary](../vocabulary.md) practice.
+
+## Checks
 
 The hooks in `.pre-commit-config.yaml` run on every commit, and
 continuous integration runs them on every pull request and every push to
@@ -35,7 +40,11 @@ main. They are never bypassed. They are installed with
 `uvx pre-commit install`, and run on every file with
 `uvx pre-commit run --all-files`.
 
-### Growth
+## Growth
 
-A practice is added when a project's experience shows that it is needed.
-A better adaptation can be proposed as a revision.
+Igata grows from use. A project that adapts a practice records each
+change and its reason in its statement of practices. An adaptation that
+would serve other projects is proposed to Igata as an issue, and so is a
+practice that several projects keep on their own. A practice is added or
+revised when that experience shows that it is needed; until then, it
+waits as an issue.

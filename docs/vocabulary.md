@@ -1,7 +1,7 @@
 # Vocabulary
 
-A project keeps one vocabulary, which defines the concepts of its domain
-and the terms for them.
+This practice concerns the concepts of a project's domain, and the terms
+for them.
 
 ## Requirements
 
@@ -16,8 +16,6 @@ and the terms for them.
    replacement.
 5. The project's code, documents and issues shall use the vocabulary's
    terms, and not its deprecated ones.
-6. A change that introduces a concept or a term, or changes a meaning,
-   shall amend the vocabulary.
 
 The vocabulary may state the relations between its concepts and the
 rules that hold of them. An entry may refer to a definition elsewhere in
@@ -25,9 +23,10 @@ the project, which is then authoritative.
 
 ## Recommendations
 
-1. Each term should have its own heading.
-2. A definition taken from elsewhere should cite its source.
-3. Deprecated terms should be listed last.
+1. The vocabulary should be kept at `docs/development/vocabulary.md`.
+2. Each term should have its own heading.
+3. A definition taken from elsewhere should cite its source.
+4. Deprecated terms should be listed last.
 
 ## Rationale
 
