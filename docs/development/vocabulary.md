@@ -47,14 +47,8 @@ it.
 
 ## maintained document
 
-A document that is kept current: it is changed whenever what it
-describes changes. Source: ISO 9001:2015, clause 7.5, maintained
-documented information.
-
-## record
-
-A document that is kept as evidence of what was decided or done at a
-time, and is not edited. Source: ISO 9001:2015, clause 7.5, retained
+A document that describes a project as it is, and changes with it for as
+long as the project lasts. Source: ISO 9001:2015, clause 7.5, maintained
 documented information.
 
 ## register

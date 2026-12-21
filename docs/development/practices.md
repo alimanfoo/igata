@@ -27,8 +27,8 @@ igata defines its concepts and the terms for them in
 ## Documentation
 
 igata states where each kind of documentation is kept, the register of
-each kind, which documents are records, and its own conventions for its
-documentation in [documentation.md](documentation.md), following the
+each kind, which documents are maintained, and its own conventions for
+its documentation in [documentation.md](documentation.md), following the
 [Documentation](../documentation.md) practice.
 
 ## Checks
