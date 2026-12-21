@@ -4,7 +4,7 @@ igata defines practices for software projects whose code is written by
 coding agents. Its spirit is こだわり _kodawari_: care for every detail
 that matters. Its [purpose](development/purpose.md) states the problem
 that it addresses, and its [vocabulary](development/vocabulary.md)
-defines its terms.
+defines its concepts and the terms for them.
 
 ## Practices
 

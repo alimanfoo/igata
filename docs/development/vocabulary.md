@@ -28,6 +28,11 @@ Documentation for those who use a project's software. Source: IEEE Std
 
 Documentation for those who develop a project's software.
 
+## vocabulary
+
+The document that defines the concepts of a project's domain and the
+terms for them.
+
 ## register
 
 The variety of language in which a document is written.
