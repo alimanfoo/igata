@@ -5,8 +5,8 @@ ISO/IEC Directives, Part 2.
 
 ## coding agent
 
-A language model and the program that runs it, which together write
-code, such as Claude Code or Codex.
+A language model and the program that runs it, which together do a
+project's work, such as Claude Code or Codex.
 
 ## product
 
