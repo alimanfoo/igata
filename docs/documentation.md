@@ -23,8 +23,8 @@ to them.
    `docs/development/`, and developer documentation in
    `docs/development/`.
 2. The locations and registers should be stated in
-   `docs/development/documentation.md`, with the project's own practices
-   for its documentation.
+   `docs/development/documentation.md`, with the project's own
+   conventions for its documentation.
 3. A document that states requirements should use _shall_, _should_ and
    _may_.
 
