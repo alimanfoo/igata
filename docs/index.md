@@ -8,9 +8,6 @@ defines its concepts and the terms for them.
 
 ## Practices
 
-Each practice states its requirements, its recommendations, its
-rationale and its sources.
-
 - [Statement of practices](statement.md)
 - [Documentation](documentation.md)
 - [Purpose](purpose.md)

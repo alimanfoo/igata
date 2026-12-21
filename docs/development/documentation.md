@@ -20,6 +20,13 @@ accurate and impersonal.
 
 ## Form of a practice
 
-Each practice has the form that [the user documentation](../index.md)
-describes, and cites only established standards and practices, never a
-project that adopts igata.
+Each practice is one document of the user documentation, titled with the
+practice's name. It opens with one sentence that states the practice,
+and has four sections, in this order:
+
+1. Requirements: numbered, each with _shall_. Permissions, with _may_,
+   and limits of scope follow the list.
+2. Recommendations: numbered, each with _should_.
+3. Rationale: why the practice's form is as it is.
+4. Sources: the established standards and practices on which the
+   practice draws, never a project that adopts igata.
