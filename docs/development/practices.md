@@ -7,31 +7,29 @@ recommendations.
 
 ## Purpose
 
-igata states the problem that it addresses, and what it is to achieve,
-in [purpose.md](purpose.md), following the [Purpose](../purpose.md)
-practice.
+[purpose.md](purpose.md) states the problem that igata addresses, and
+what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 
 ## Product
 
-igata states what its product is in [product.md](product.md), following
-the [Product](../product.md) practice.
+[product.md](product.md) states what igata makes, for whom, and which
+parts of the repository make it. It follows the [Product](../product.md)
+practice.
 
 ## Principles
 
-igata states the principles that guide its choices in
-[principles.md](principles.md), following the
-[Principles](../principles.md) practice.
+[principles.md](principles.md) states the principles that guide igata's
+choices. It follows the [Principles](../principles.md) practice.
 
 ## Vocabulary
 
-igata defines its concepts and the terms for them in
-[vocabulary.md](vocabulary.md), following the
-[Vocabulary](../vocabulary.md) practice.
+[vocabulary.md](vocabulary.md) defines igata's concepts and the terms
+for them. It follows the [Vocabulary](../vocabulary.md) practice.
 
 ## Documentation
 
-igata guides the writing of its documentation in its
-[documentation guide](documentation.md), following the
+The [documentation guide](documentation.md) guides those who write
+igata's documentation. It follows the
 [Documentation](../documentation.md) practice.
 
 ## Checks
