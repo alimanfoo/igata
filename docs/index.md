@@ -5,7 +5,7 @@ coding agents.
 
 ## Practices
 
-- [Statement of practices](statement.md)
+- [Practices](practices.md)
 - [Documentation](documentation.md)
 - [Purpose](purpose.md)
 - [Principles](principles.md)

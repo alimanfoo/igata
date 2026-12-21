@@ -2,7 +2,7 @@
 
 Every change to igata follows these practices, and corrects each
 document that it makes inaccurate or incomplete. This document is
-igata's [statement of practices](../statement.md). It takes igata's
+igata's [statement of practices](../practices.md). It takes igata's
 practices as they stand in the same revision, and adopts each with each
 of its recommendations.
 
