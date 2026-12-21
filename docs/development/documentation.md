@@ -14,8 +14,14 @@ Every document of igata, the entry points included, is maintained.
 
 ## Registers
 
-Both kinds are written in the register of a technical standard: precise,
-accurate and impersonal.
+User documentation is written in the register of a technical standard:
+precise, accurate and impersonal.
+
+Developer documentation is written in the register of 静寂 _seijaku_,
+tranquillity: quiet and calm, exact without emphasis. Where an image
+from Japanese craft guides a concept, it follows the definition,
+briefly, with its source where it has one. Its aim is 渋い _shibui_:
+quiet beauty, which shows its depth slowly.
 
 ## Form of a practice
 
