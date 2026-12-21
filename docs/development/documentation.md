@@ -8,6 +8,11 @@ kept at the root of the repository: the README, which shows where each
 kind begins, and `AGENTS.md`, which directs coding agents to the
 developer documentation. `CLAUDE.md` imports `AGENTS.md`.
 
+## Maintained documents
+
+Every document of igata, the entry points included, is maintained. igata
+keeps no records.
+
 ## Registers
 
 Both kinds are written in the register of a technical standard: precise,

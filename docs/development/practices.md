@@ -1,40 +1,35 @@
 # Development practices
 
-Every change to igata follows these practices. This document is igata's
+Every change to igata follows these practices, and updates each document
+that it affects. This document is igata's
 [statement of practices](../statement.md). igata adopts each of its own
 practices with each of its recommendations, as they stand in the same
 revision. Checks and Growth are practices particular to igata.
 
 ## Purpose
 
-[purpose.md](purpose.md) states the problem that igata addresses, and
-what it is to achieve. A change that would conflict with it revises it
-first.
-
-Practice: [Purpose](../purpose.md).
+igata states the problem that it addresses, and what it is to achieve,
+in [purpose.md](purpose.md), following the [Purpose](../purpose.md)
+practice.
 
 ## Principles
 
-[principles.md](principles.md) states the principles that guide igata's
-choices. A change that departs from one says so, and why.
-
-Practice: [Principles](../principles.md).
+igata states the principles that guide its choices in
+[principles.md](principles.md), following the
+[Principles](../principles.md) practice.
 
 ## Vocabulary
 
-[vocabulary.md](vocabulary.md) defines igata's concepts and the terms
-for them. Code, documents and issues use its terms, and a change that
-introduces a concept or a term, or changes a meaning, amends it.
-
-Practice: [Vocabulary](../vocabulary.md).
+igata defines its concepts and the terms for them in
+[vocabulary.md](vocabulary.md), following the
+[Vocabulary](../vocabulary.md) practice.
 
 ## Documentation
 
-[documentation.md](documentation.md) states where each kind of
-documentation is kept, the register in which it is written, and igata's
-conventions for its documentation.
-
-Practice: [Documentation](../documentation.md).
+igata states where each kind of documentation is kept, which documents
+are maintained, the register of each kind and its own conventions for
+its documentation in [documentation.md](documentation.md), following the
+[Documentation](../documentation.md) practice.
 
 ## Checks
 
