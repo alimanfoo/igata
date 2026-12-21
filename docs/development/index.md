@@ -1,7 +1,5 @@
 # Developer documentation
 
-Begin with the development practices.
-
 - [Development practices](practices.md)
 - [Documentation guide](documentation.md)
 - [Purpose](purpose.md)
