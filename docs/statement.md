@@ -8,8 +8,8 @@ A project states, in one document, the practices that it follows.
    practice that it follows, igata's and its own, and links to each, and
    to each document that they require.
 2. For each practice of igata, the statement shall say whether the
-   project adopts, adapts or declines it, and give the reason for each
-   adaptation and each decline.
+   project adopts, adapts or declines it, state the changes of each
+   adaptation, and give the reason for each adaptation and each decline.
 3. The statement shall identify the release of igata that the project
    follows.
 4. The developer documentation shall direct its readers to the

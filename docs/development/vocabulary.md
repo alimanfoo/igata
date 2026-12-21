@@ -1,7 +1,7 @@
 # Vocabulary
 
-Requirement and recommendation have their meanings in the ISO/IEC
-Directives, Part 2.
+Requirement, recommendation and permission have their meanings in the
+ISO/IEC Directives, Part 2.
 
 ## coding agent
 
@@ -21,7 +21,8 @@ what is never forgotten, though the forms are kept, broken and left.
 
 ## user documentation
 
-Documentation for those who use a project's software.
+Documentation for those who use a project's software. Source: IEEE Std
+1063-2001, _Software User Documentation_.
 
 ## developer documentation
 
