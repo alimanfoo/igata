@@ -8,10 +8,14 @@ ISO/IEC Directives, Part 2.
 A language model and the program that runs it, which together write
 code, such as Claude Code or Codex.
 
+## product
+
+A thing made for use, such as a piece of software or a set of practices.
+
 ## project
 
-A piece of software, with its repository, whose code coding agents
-write.
+The development of a product by coding agents, and the repository in
+which it is kept.
 
 ## change
 
@@ -26,12 +30,12 @@ the route.
 
 ## user documentation
 
-Documentation for those who use a project's software. Source: IEEE Std
+Documentation for those who use a project's product. Source: IEEE Std
 1063-2001, _Software User Documentation_.
 
 ## developer documentation
 
-Documentation for those who develop a project's software.
+Documentation for those who develop a project's product.
 
 ## documentation guide
 
