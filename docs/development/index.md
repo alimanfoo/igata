@@ -1,6 +1,6 @@
 # Developer documentation
 
-## Developer practices
+## Development practices
 
 igata's statement of practices. igata follows its practices as they
 stand in the same revision.
