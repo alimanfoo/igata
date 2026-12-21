@@ -6,4 +6,4 @@ Begin with the development practices.
 - [Purpose](purpose.md)
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
-- [Documentation](documentation.md)
+- [Documentation guide](documentation.md)

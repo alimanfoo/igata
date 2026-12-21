@@ -33,6 +33,11 @@ Documentation for those who use a project's software. Source: IEEE Std
 
 Documentation for those who develop a project's software.
 
+## documentation guide
+
+The document that states where each kind of a project's documentation is
+kept, the register of each kind, and which documents are maintained.
+
 ## vocabulary
 
 The document that defines the concepts of a project's domain and the

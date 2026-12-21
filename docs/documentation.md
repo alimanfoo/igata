@@ -11,7 +11,7 @@ written and kept.
    its documents shall be written.
 3. A change that makes a maintained document inaccurate or incomplete
    shall correct it, in the same change.
-4. The developer documentation shall state, in one document, where each
+4. The project shall keep a documentation guide, which states where each
    kind is kept, the register of each kind, and which documents are
    maintained.
 
@@ -24,9 +24,9 @@ apply to them.
 1. User documentation should be kept in `docs/`, outside
    `docs/development/`, and developer documentation in
    `docs/development/`.
-2. The document of requirement 4 should be kept at
-   `docs/development/documentation.md`, with the project's own
-   conventions for its documentation.
+2. The documentation guide should be kept at
+   `docs/development/documentation.md`, and should also state the
+   project's own conventions for its documentation.
 3. The README should link to the beginning of each kind.
 4. `AGENTS.md`, or its equivalent, should direct coding agents to read
    the developer documentation in full before they start work.

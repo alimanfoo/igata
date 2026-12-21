@@ -1,4 +1,4 @@
-# Documentation
+# Documentation guide
 
 ## Locations
 
