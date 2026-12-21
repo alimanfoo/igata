@@ -1,10 +1,9 @@
 # Development practices
 
-Every change to igata follows these practices, and corrects each
-document that it makes inaccurate or incomplete. This document is
-igata's [statement of practices](../practices.md). It takes igata's
-practices as they stand in the same revision, and adopts each with each
-of its recommendations.
+Every change to igata follows these practices. This document is igata's
+[statement of practices](../practices.md). It takes igata's practices as
+they stand at the same commit, and adopts each with each of its
+recommendations.
 
 ## Purpose
 
@@ -40,5 +39,5 @@ main. They are never bypassed. They are installed with
 
 ## Growth
 
-A practice is added when a project's experience shows that it is needed.
-A better adaptation can be proposed as a revision.
+A practice is added or revised when a project's experience shows that it
+is needed.

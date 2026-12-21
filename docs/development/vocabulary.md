@@ -45,9 +45,7 @@ terms for them.
 ## entry point
 
 A document that a reader opens first, and that directs them to the
-documentation: the README, for whoever comes to a project's repository,
-and `AGENTS.md`, or its equivalent, for the coding agents that work on
-it.
+documentation.
 
 ## maintained document
 
@@ -90,10 +88,6 @@ change and its reason. Its image is 破 _ha_, the second stage.
 
 A published body of practices, such as igata or a standard, from which a
 project takes a practice.
-
-## release
-
-A version of igata, identified by a Git tag.
 
 ## statement of practices
 
