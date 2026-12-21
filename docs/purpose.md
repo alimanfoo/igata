@@ -9,7 +9,7 @@ that it addresses, and what it is to achieve.
 
 ## Recommendations
 
-1. The purpose should be kept at `docs/development/purpose.md`.
+1. The document should be kept at `docs/development/purpose.md`.
 2. The purpose should be as brief as the problem allows, and should not
    prescribe a solution.
 

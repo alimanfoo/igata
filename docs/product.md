@@ -9,13 +9,13 @@ This practice concerns the statement of what a project's product is.
 
 ## Recommendations
 
-1. The product should be stated in `docs/development/product.md`.
-2. The statement should be brief.
+1. The document should be kept at `docs/development/product.md`.
+2. The document should be brief.
 
 ## Rationale
 
 A coding agent sees the whole repository, and cannot tell from it what
-is made for use and what supports the making. Without the statement, it
+is made for use and what supports the making. Without it, a coding agent
 treats scaffolding as product, or product as scaffolding.
 
 ## Sources

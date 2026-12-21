@@ -9,7 +9,7 @@ This practice concerns the principles that guide a project's choices.
 
 ## Recommendations
 
-1. The principles should be kept at `docs/development/principles.md`.
+1. The document should be kept at `docs/development/principles.md`.
 2. The principles should be few, and brief.
 
 ## Rationale
