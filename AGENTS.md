@@ -1,4 +1,4 @@
 # Working on igata
 
-Read [docs/development/practices.md](docs/development/practices.md) and
-every document that it links to, and follow them.
+Read all of the [developer documentation](docs/development/index.md),
+and follow it.
