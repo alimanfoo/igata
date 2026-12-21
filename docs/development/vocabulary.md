@@ -103,11 +103,11 @@ A version of igata, identified by a Git tag.
 
 ## statement of practices
 
-The document that lists the practices that a project follows, states
-each or links to where it is stated and, for each taken from a
-reference, identifies the reference and its version and says whether the
-project adopts or adapts it. It also lists each practice of its
-references that the project declines.
+The document that lists the practices that a project follows. For each
+taken from a reference, it links to the practice, identifies the
+reference and its version, and says whether the project adopts or adapts
+it; each other practice it states, or links to. It also lists each
+practice of its references that the project declines.
 
 ## Deprecated terms
 

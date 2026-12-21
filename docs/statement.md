@@ -7,13 +7,13 @@ follows.
 
 1. The project shall keep one statement of practices, which lists each
    practice that it follows.
-2. For each practice, the statement shall state it, or link to where it
-   is stated.
-3. For each practice, the statement shall link to each document that it
+2. For each practice taken from a reference, the statement shall link to
+   it, identify the reference and its version, and say whether the
+   project adopts or adapts it.
+3. For each other practice, the statement shall state it, or link to the
+   document of the project that states it.
+4. For each practice, the statement shall link to each document that it
    requires.
-4. For each practice taken from a reference, the statement shall
-   identify the reference and its version, and say whether the project
-   adopts or adapts the practice.
 5. For each adaptation, the statement shall state each change and its
    reason.
 6. For each reference, the statement shall list each of its practices
