@@ -19,8 +19,9 @@ to them.
 
 ## Recommendations
 
-1. User documentation should be kept in `docs/`, and developer
-   documentation in `docs/development/`.
+1. User documentation should be kept in `docs/`, outside
+   `docs/development/`, and developer documentation in
+   `docs/development/`.
 2. The locations and registers should be stated in
    `docs/development/documentation.md`, with the project's own practices
    for its documentation.
