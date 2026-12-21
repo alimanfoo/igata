@@ -1,15 +1,17 @@
 # Documentation
 
 A project keeps its user documentation apart from its developer
-documentation, and writes each in a stated register.
+documentation, and states where each is kept and the register in which
+it is written.
 
 ## Requirements
 
 1. Each document's location shall show whether it is user documentation
    or developer documentation.
 2. The README shall show where each begins.
-3. The developer documentation shall state the register of each kind,
-   and each document shall be written in the register of its kind.
+3. The developer documentation shall state, in one document, where each
+   kind is kept and the register of each kind.
+4. Each document shall be written in the register of its kind.
 
 `AGENTS.md`, or its equivalent, is developer documentation, and may be
 kept where it is read from. Requirement 1 does not apply to the README.
@@ -18,13 +20,17 @@ kept where it is read from. Requirement 1 does not apply to the README.
 
 1. User documentation should be kept in `docs/`, and developer
    documentation in `docs/development/`.
-2. A document that states requirements should use _shall_, _should_ and
+2. The locations and registers should be stated in
+   `docs/development/documentation.md`, with the project's own practices
+   for its documentation.
+3. A document that states requirements should use _shall_, _should_ and
    _may_.
 
 ## Rationale
 
 A reader, person or agent, knows at once whether a document is meant for
-them, and how to read it.
+them, and how to read it. A writer knows where a new document belongs,
+and how to write it.
 
 ## Sources
 

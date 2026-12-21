@@ -8,24 +8,17 @@ stand in the same revision.
 All are adopted, with each of their recommendations.
 
 - [Statement of practices](../statement.md): this document.
-- [Documentation](../documentation.md): registers under
-  [Registers](#registers).
+- [Documentation](../documentation.md):
+  [documentation.md](documentation.md).
 - [Purpose](../purpose.md): [purpose.md](purpose.md).
 - [Principles](../principles.md): [principles.md](principles.md).
 - [Vocabulary](../vocabulary.md): [vocabulary.md](vocabulary.md).
 
 ## Practices particular to igata
 
-### Registers
-
-All of igata's documentation is written in the register of a technical
-standard: precise, accurate and impersonal.
-
-### Form of a practice
-
-Each practice has the form that [the user documentation](../index.md)
-describes, and cites only established standards and practices, never a
-project that adopts igata.
+- [Form of a practice](documentation.md#form-of-a-practice).
+- [Checks](#checks).
+- [Growth](#growth).
 
 ### Checks
 
