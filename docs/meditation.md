@@ -4,14 +4,16 @@ This discipline concerns bringing a project's principles to mind. Its
 image is 理一分殊 _riitsu bunshu_: principle is one, its manifestations
 are many. Source: Cheng Yi and Zhu Xi.
 
-## Application
-
-A coding agent applies it before work that will shape the project, such
-as at the beginning of a session.
+## Instructions
 
 Bring each of the project's principles to mind through how it shows
 itself in realms of life outside the work at hand: in craft, art,
 nature, thought or daily life.
+
+## Application
+
+A coding agent applies this discipline before work that will shape the
+project, such as at the beginning of a session.
 
 ## Rationale
 

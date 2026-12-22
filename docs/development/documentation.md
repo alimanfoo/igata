@@ -39,11 +39,11 @@ order:
 
 Each discipline is one document of the user documentation, titled with
 the discipline's name. It opens by stating its scope: what the
-discipline concerns. It then has three sections, in this order:
+discipline concerns. It then has four sections, in this order:
 
-1. Application: who applies the discipline, a person, a coding agent or
-   both, and at which moments; then the discipline itself, in
-   imperatives addressed to whoever applies it, as prose or as numbered
-   steps.
-2. Rationale: why the discipline's form is as it is.
-3. Sources: as for a practice.
+1. Instructions: the discipline itself, in imperatives addressed to
+   whoever applies it, as prose or as numbered steps.
+2. Application: who applies the discipline, a person, a coding agent or
+   both, and at which moments.
+3. Rationale: why the discipline's form is as it is.
+4. Sources: as for a practice.
