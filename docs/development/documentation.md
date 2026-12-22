@@ -3,10 +3,13 @@
 ## Locations
 
 User documentation is kept in `docs/`, outside `docs/development/`, and
-developer documentation in `docs/development/`. The entry points are
-kept at the root of the repository: the README, which shows where each
-kind begins, and `AGENTS.md`, which directs coding agents to the
-developer documentation. `CLAUDE.md` imports `AGENTS.md`.
+developer documentation in `docs/development/`. Within the user
+documentation, each practice is kept in `docs/practices/` and each
+discipline in `docs/disciplines/`, so that Igata's own documents have
+names of their own. The entry points are kept at the root of the
+repository: the README, which shows where each kind begins, and
+`AGENTS.md`, which directs coding agents to the developer documentation.
+`CLAUDE.md` imports `AGENTS.md`.
 
 ## Maintained documents
 
