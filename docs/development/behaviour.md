@@ -64,15 +64,15 @@ would serve other projects.
 
 Other projects can take what one project learned.
 
-## Someone applies a discipline
+## A person asks a coding agent to meditate
 
-Someone doing a project's work comes to a moment that one of Igata's
-disciplines serves, such as the beginning of work that will shape the
-project.
+A person is about to begin work with a coding agent that will shape
+their project, such as a new practice or a design.
 
-1. They read the discipline, or a person asks a coding agent to apply
-   it.
-2. They apply it as it is stated, from their understanding of it.
-   Nothing checks that they did.
+1. The person asks the agent to meditate on the project's principles.
+2. The agent brings each principle to mind through how it shows itself
+   in realms of life outside the work: in craft, art, nature, thought or
+   daily life. It does not yet turn to the work.
 
-The work that follows is shaped by what the discipline brought to it.
+The agent begins the work with the project's principles in mind, met
+apart from it.
