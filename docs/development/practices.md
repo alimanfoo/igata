@@ -1,9 +1,9 @@
 # Development practices
 
 Every change to Igata follows these practices. This document is Igata's
-[statement of practices](../practices.md). It takes Igata's practices as
-they stand at the same commit, and adopts each with each of its
-recommendations.
+[statement of practices](../practices.md). It takes each practice that
+it lists as the practice stands at the same commit, and adopts it with
+each of its recommendations.
 
 ## Documentation
 
@@ -21,11 +21,6 @@ what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 [product.md](product.md) states what Igata makes, for whom, and which
 parts of the repository make it. It follows the [Product](../product.md)
 practice.
-
-## Behaviour
-
-[behaviour.md](behaviour.md) describes what Igata is meant to do for its
-users. It follows the [Behaviour](../behaviour.md) practice.
 
 ## Principles
 
