@@ -1,0 +1,64 @@
+# Behaviour
+
+This document describes what Igata is meant to do for its users: the
+people and coding agents who develop projects with its practices. Each
+story says what one of them does and finds, in the order it happens, and
+what they have at the end. Igata's product is a set of documents, which
+responds to nothing, so there are no user errors or expected faults to
+describe.
+
+## A project adopts Igata
+
+A project wants its people and coding agents to work from stated
+practices, rather than from each session's own sense of what is right.
+
+1. They read Igata's user documentation, and choose a release of Igata
+   and the practices that the project will take.
+2. They write the project's statement of practices. It names the
+   release, links to each practice that the project takes, and says
+   whether the project adopts it or adapts it.
+3. They write the documents that the practices require, or move the
+   project's existing documents to where the practices recommend.
+4. They direct readers of the developer documentation, and coding agents
+   through `AGENTS.md`, to the statement first.
+
+The project has one place where every session begins, and from it, each
+document that its practices require.
+
+## A project adapts a practice
+
+A practice, as stated, does not fit the project.
+
+1. In the statement, they cite each requirement or recommendation that
+   the project changes, by its practice and its number in the release
+   that the statement names.
+2. They state each change, and its reason.
+
+The project follows the practice as changed, and any reader of the
+statement can see where it differs from Igata, and why.
+
+## A project follows a new release
+
+Igata has made a release since the one that the project's statement
+names.
+
+1. They read the notes of each release since the one named.
+2. They read each practice that the project takes, as the new release
+   states it, and revise the statement and the project's documents where
+   a requirement or recommendation has changed.
+3. They name the new release in the statement.
+
+The project follows the new release, and its statement says so.
+
+## A project offers back what it learned
+
+A project finds that one of its adaptations, or a practice of its own,
+would serve other projects.
+
+1. They open an issue on Igata, with the project's experience and the
+   problem that the practice addresses.
+2. The proposal waits as an issue until experience shows that the
+   practice is needed, and an established source is found for it.
+3. Igata adds or revises the practice, and a later release carries it.
+
+Other projects can take what one project learned.
