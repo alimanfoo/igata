@@ -64,7 +64,7 @@ would serve other projects.
 
 Other projects can take what one project learned.
 
-## A person asks a coding agent to meditate
+## A person asks a coding agent to meditate on the principles
 
 A person is about to begin work with a coding agent that will shape
 their project, such as a new practice or a design.

@@ -1,4 +1,4 @@
-# Meditation
+# Meditation on principles
 
 This discipline concerns bringing a project's principles to mind. Its
 image is 理一分殊 _riitsu bunshu_: principle is one, its manifestations
@@ -13,7 +13,9 @@ nature, thought or daily life.
 ## Application
 
 A coding agent applies this discipline before work that will shape the
-project, such as at the beginning of a session.
+project, such as at the beginning of a session. The moment's image
+is 黙想 _mokusō_, the silent thought with which practice in a dojo
+begins.
 
 ## Rationale
 
