@@ -7,8 +7,9 @@ This practice concerns how a project makes a release of its product.
 1. State, in one document, how a release is made.
 2. Give each release a version, and mark it in the repository with a tag
    that names its version.
-3. When the project keeps a changelog, put the changes that the release
-   includes under the release's version and date.
+3. When the project keeps a changelog, complete its record of the
+   changes that the release includes, then put them under the release's
+   version and date.
 
 ## Recommendations
 
