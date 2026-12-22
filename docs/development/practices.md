@@ -45,6 +45,12 @@ practice.
 [release.md](release.md) states how a release of Igata is made. It
 follows the [Release](../practices/release.md) practice.
 
+## Changelog
+
+[changelog.md](../changelog.md) records each change to Igata that its
+users would notice. It follows the
+[Changelog](../practices/changelog.md) practice.
+
 ## Checks
 
 The hooks in `.pre-commit-config.yaml` run on every commit, and
@@ -52,13 +58,6 @@ continuous integration runs them on every pull request and every push to
 main. They are never bypassed. They are installed with
 `uvx pre-commit install`, and run on every file with
 `uvx pre-commit run --all-files`.
-
-## Pull requests
-
-Title each pull request with what it changes, and name in the title each
-practice that it changes. A release's notes are made from these titles,
-and projects that follow Igata read them to learn which practices
-changed.
 
 ## Growth
 

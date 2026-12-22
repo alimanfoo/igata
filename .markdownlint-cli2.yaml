@@ -1,6 +1,10 @@
 config:
   # Prettier owns prose wrapping.
   MD013: false
+  # A changelog repeats its kinds of change, such as Added, under each
+  # release.
+  MD024:
+    siblings_only: true
 ignores:
   # CLAUDE.md is a one-line import of AGENTS.md, not a document.
   - "CLAUDE.md"
