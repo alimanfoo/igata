@@ -1,9 +1,9 @@
 # Development practices
 
 Every change to Igata follows these practices. This document is Igata's
-[statement of practices](../practices.md). It takes Igata's practices as
-they stand at the same commit, and adopts each with each of its
-recommendations.
+[statement of practices](../practices.md). It takes each practice that
+it lists as the practice stands at the same commit, and adopts it with
+each of its recommendations.
 
 ## Documentation
 

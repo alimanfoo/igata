@@ -17,6 +17,15 @@ that it holds.
 
 A thing made for use, such as a piece of software or a set of practices.
 
+## behaviour
+
+What a product does, as its users see it.
+
+## defect
+
+A flaw in a product, by which it does not do what is stated of it.
+Source: ISO/IEC/IEEE 24765:2017, defect.
+
 ## project
 
 The development of a product by coding agents, together with the
