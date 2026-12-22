@@ -119,6 +119,11 @@ project takes a practice.
 A state of a project's product, made available to its users under a
 version.
 
+## changelog
+
+The document that records, for each release, each change that a
+project's users would notice.
+
 ## statement of practices
 
 The document that lists the practices that a project follows, and how it
