@@ -11,3 +11,9 @@
   who read and use it, people and coding agents alike. Its image is the
   carpenter's rule to use each tree as it grew. Source: Hisamatsu
   Shin'ichi, _Zen and the Fine Arts_, 1971.
+- 呼吸 _kokyū_: breath, a rhythm in which person and coding agent each
+  take part. Its image is 阿吽の呼吸 _a-un no kokyū_, two who breathe as
+  one.
+- 一個流し _ikko nagashi_: one-piece flow, one thing at a time, each
+  finished before the next begins. Source: Taiichi Ohno, _Toyota
+  Production System_, 1988.
