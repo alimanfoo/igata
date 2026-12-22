@@ -16,6 +16,6 @@ coding agents.
 
 ## Disciplines
 
-- [Meditation](meditation.md)
+- [Meditation on principles](meditation-on-principles.md)
 - [One-piece flow](one-piece-flow.md)
 - [Refinement](refinement.md)
