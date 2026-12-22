@@ -50,6 +50,13 @@ main. They are never bypassed. They are installed with
 `uvx pre-commit install`, and run on every file with
 `uvx pre-commit run --all-files`.
 
+## Pull requests
+
+Title each pull request with what it changes, and name in the title each
+practice that it changes. A release's notes are made from these titles,
+and projects that follow Igata read them to learn which practices
+changed.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
