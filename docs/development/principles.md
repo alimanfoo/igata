@@ -7,4 +7,7 @@
 - 和 _wa_: harmony, each part fitting the others. Its image is 木組み
   _kigumi_, timbers held by their joints alone. Source: 和敬清寂 _wa kei
   sei jaku_, attributed to Sen no Rikyū.
-- The established over the invented.
+- 自然 _shizen_: naturalness, each form going with the nature of those
+  who read and use it, people and coding agents alike. Its image is the
+  carpenter's rule to use each tree as it grew. Source: Hisamatsu
+  Shin'ichi, _Zen and the Fine Arts_, 1971.
