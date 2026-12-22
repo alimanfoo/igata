@@ -1,6 +1,9 @@
 # Igata
 
-Igata defines practices for projects developed with coding agents.
+Igata defines practices and disciplines for projects developed with
+coding agents.
+
+## Practices
 
 - [Practices](practices.md)
 - [Documentation](documentation.md)
@@ -10,3 +13,7 @@ Igata defines practices for projects developed with coding agents.
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
 - [Release](release.md)
+
+## Disciplines
+
+- [Meditation](meditation.md)

@@ -63,3 +63,16 @@ would serve other projects.
 3. Igata adds or revises the practice, and a later release carries it.
 
 Other projects can take what one project learned.
+
+## A person asks a coding agent to meditate
+
+A person is about to begin work with a coding agent that will shape
+their project, such as a new practice or a design.
+
+1. The person asks the agent to meditate on the project's principles.
+2. The agent brings each principle to mind through how it shows itself
+   in realms of life outside the work: in craft, art, nature, thought or
+   daily life. It does not yet turn to the work.
+
+The agent begins the work with the project's principles in mind, met
+apart from it.

@@ -24,9 +24,9 @@ definition, briefly, with its source where it has one.
 ## Form of a practice
 
 Each practice is one document of the user documentation, titled with the
-practice's name. It opens with one sentence that states its scope: what
-the practice concerns, without requirements. It then has four sections,
-in this order:
+practice's name. It opens by stating its scope: what the practice
+concerns, without requirements. It then has four sections, in this
+order:
 
 1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
@@ -34,3 +34,16 @@ in this order:
 3. Rationale: why the practice's form is as it is.
 4. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.
+
+## Form of a discipline
+
+Each discipline is one document of the user documentation, titled with
+the discipline's name. It opens by stating its scope: what the
+discipline concerns. It then has four sections, in this order:
+
+1. Instructions: the discipline itself, in imperatives addressed to
+   whoever applies it, as prose or as numbered steps.
+2. Application: who applies the discipline, a person, a coding agent or
+   both, and at which moments.
+3. Rationale: why the discipline's form is as it is.
+4. Sources: as for a practice.

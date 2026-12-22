@@ -77,9 +77,16 @@ The variety of language in which a document is written.
 
 ## practice
 
-A stated form of work, which holds what earlier projects have learned.
-Its image is 型 _kata_: a form, handed down, and practised until it is
-second nature. 鋳型 _igata_ is written with the same character.
+A stated form of work that a project adopts or adapts, which holds what
+earlier projects have learned. Its image is 型 _kata_: a form, handed
+down, and practised until it is second nature. 鋳型 _igata_ is written
+with the same character.
+
+## discipline
+
+A stated form of work, applied by whoever does a project's work at the
+moments it serves, from understanding rather than by check. Its image
+is 心得 _kokoroe_, what the heart has grasped.
 
 ## principle
 
