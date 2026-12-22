@@ -15,6 +15,15 @@ repository: the README, which shows where each kind begins, and
 
 Every document of Igata, the entry points included, is maintained.
 
+## Accuracy
+
+Each statement in Igata's documentation says what is true and what is
+meant, no more and no less. Register and brevity serve what a document
+says. A change made for their sake keeps its meaning, and a change of
+meaning says so. Its image is 信達雅 _shin tatsu ga_: faithfulness, then
+clarity, then elegance, in that order. Source: Yan Fu, preface to
+_Tianyanlun_, 1898.
+
 ## Register
 
 All of Igata's documentation, user and developer alike, is written in
