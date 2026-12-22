@@ -1,6 +1,6 @@
 # One-piece flow
 
-This discipline concerns the order in which work is done. Its image
+This discipline concerns how much work is taken up at once. Its image
 is 一個流し _ikko nagashi_: on Toyota's line, each piece passes to the
 next station as soon as it is done, rather than waiting in a batch.
 Source: Taiichi Ohno.
@@ -17,10 +17,10 @@ work holds more than one thing.
 
 ## Rationale
 
-Work done in batches hides its problems until they are large. Done one
-piece at a time, each problem shows while it is small, and a person can
-follow each piece as it passes. A coding agent tends to take up
-everything it is asked at once.
+A coding agent tends to take up everything it is asked at once. Work
+done in batches hides its problems until they are large. Done one piece
+at a time, each problem shows while it is small, and a person can follow
+each piece as it passes.
 
 ## Sources
 
