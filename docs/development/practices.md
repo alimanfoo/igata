@@ -49,8 +49,7 @@ follows the [Release](../practices/release.md) practice.
 
 [changelog.md](../changelog.md) records each change to Igata that its
 users would notice. It follows the
-[Changelog](../practices/changelog.md) practice, recording each change
-as part of the change itself.
+[Changelog](../practices/changelog.md) practice.
 
 ## Checks
 
