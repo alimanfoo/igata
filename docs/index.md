@@ -13,6 +13,7 @@ coding agents.
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
 - [Release](release.md)
+- [Changelog](changelog.md)
 
 ## Disciplines
 
