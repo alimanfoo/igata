@@ -17,12 +17,19 @@ Every document of Igata, the entry points included, is maintained.
 
 ## Accuracy
 
-Each statement in Igata's documentation says what is true and what is
-meant, no more and no less. Register and brevity serve what a document
-says. A change made for their sake keeps its meaning, and a change of
-meaning says so. Its image is 信達雅 _shin tatsu ga_: faithfulness, then
-clarity, then elegance, in that order. Source: Yan Fu, preface to
-_Tianyanlun_, 1898.
+Each statement in Igata's documentation says what is true, and says all
+that is meant and nothing more. This comes before every other quality of
+a document: its register, and the simplicity that kanso asks for, serve
+what it says and are never gained at its cost.
+
+A change to a document's form alone, such as its wording, order or
+layout, keeps what it means. When a change alters what a document means,
+its description names that change of meaning, so that whoever reviews it
+can see it.
+
+Its image is 信達雅 _shin tatsu ga_, Yan Fu's three demands of a
+translation: faithfulness, then clarity, then elegance, in that order.
+Source: Yan Fu, preface to _Tianyanlun_, 1898.
 
 ## Register
 
