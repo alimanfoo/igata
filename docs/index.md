@@ -17,3 +17,4 @@ coding agents.
 ## Disciplines
 
 - [Meditation](meditation.md)
+- [One-piece flow](one-piece-flow.md)

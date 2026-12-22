@@ -76,3 +76,15 @@ their project, such as a new practice or a design.
 
 The agent begins the work with the project's principles in mind, met
 apart from it.
+
+## A person and a coding agent take one thing at a time
+
+A person asks a coding agent for work that holds several things.
+
+1. The agent separates the things, and the person and the agent agree
+   the order.
+2. They take up each thing in turn, and finish it before beginning the
+   next.
+
+Each thing is finished, and the person has followed each one as it
+passed.
