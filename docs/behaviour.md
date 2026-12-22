@@ -28,10 +28,11 @@ Behaviour that the document does not describe may change without notice.
 ## Rationale
 
 A coding agent sees what a product does, not what it is meant to do, and
-cannot tell an intended behaviour from an accident of the code. A story
-tells it what is meant, in the form that people and agents both read
-most easily. Told which errors and faults are expected, it handles
-those, and does not guard against every failure it can imagine.
+cannot tell an intended behaviour from an accident of the code. The
+document tells it what is meant, and a story tells it in the form that
+people and agents both read most easily. Told which errors and faults
+are expected, it handles those, and does not guard against every failure
+it can imagine.
 
 ## Sources
 
