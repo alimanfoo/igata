@@ -38,9 +38,9 @@ in this order:
 ## Form of a discipline
 
 Each discipline is one document of the user documentation, titled with
-the discipline's name. It opens with one sentence that states its scope:
-what the discipline concerns. A second sentence says who applies it, a
-person, a coding agent or both, and at which moments. Then comes the
-discipline itself, without a heading: a sentence, or a few numbered
-steps, each an imperative addressed to whoever applies it. It then has
-two sections, Rationale and Sources, as a practice has.
+the discipline's name. It opens by stating its scope: what the
+discipline concerns. It then says who applies it, a person, a coding
+agent or both, and at which moments. Then comes the discipline itself,
+without a heading: a sentence, or a few numbered steps, each an
+imperative addressed to whoever applies it. It then has two sections,
+Rationale and Sources, as a practice has.
