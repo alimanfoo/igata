@@ -1,7 +1,9 @@
 # Meditation
 
-This discipline concerns bringing a project's principles to mind before
-work that will shape the project, such as at the beginning of a session.
+This discipline concerns bringing a project's principles to mind.
+
+A coding agent applies it before work that will shape the project, such
+as at the beginning of a session.
 
 Bring each of the project's principles to mind through how it shows
 itself in realms of life outside the work at hand: in craft, art,
