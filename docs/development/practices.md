@@ -22,6 +22,11 @@ what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 parts of the repository make it. It follows the [Product](../product.md)
 practice.
 
+## Behaviour
+
+[behaviour.md](behaviour.md) describes what Igata is meant to do for its
+users. It follows the [Behaviour](../behaviour.md) practice.
+
 ## Principles
 
 [principles.md](principles.md) states the principles that guide Igata's
@@ -44,6 +49,13 @@ continuous integration runs them on every pull request and every push to
 main. They are never bypassed. They are installed with
 `uvx pre-commit install`, and run on every file with
 `uvx pre-commit run --all-files`.
+
+## Pull requests
+
+Title each pull request with what it changes, and name in the title each
+practice that it changes. A release's notes are made from these titles,
+and projects that follow Igata read them to learn which practices
+changed.
 
 ## Growth
 
