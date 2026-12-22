@@ -18,3 +18,4 @@ coding agents.
 
 - [Meditation](meditation.md)
 - [One-piece flow](one-piece-flow.md)
+- [Refinement](refinement.md)
