@@ -4,13 +4,13 @@ This practice concerns the statement of what a project's product is.
 
 ## Requirements
 
-1. The project shall state, in one document, what its product is, who
-   uses it, and which parts of the repository make it.
+1. State, in one document, what the project's product is, who uses it,
+   and which parts of the repository make it.
 
 ## Recommendations
 
-1. The document should be kept at `docs/development/product.md`.
-2. The document should be brief.
+1. Keep the document at `docs/development/product.md`.
+2. Keep the document brief.
 
 ## Rationale
 

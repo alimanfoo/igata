@@ -4,13 +4,14 @@ This practice concerns the principles that guide a project's choices.
 
 ## Requirements
 
-1. The project shall state its principles in one document.
-2. A change that departs from a principle shall say so, and why.
+1. State the project's principles in one document.
+2. When a change departs from a principle, say so in the change, and
+   why.
 
 ## Recommendations
 
-1. The document should be kept at `docs/development/principles.md`.
-2. The principles should be few, and brief.
+1. Keep the document at `docs/development/principles.md`.
+2. Keep the principles few, and brief.
 
 ## Rationale
 

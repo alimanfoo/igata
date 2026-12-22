@@ -5,17 +5,15 @@ for them.
 
 ## Requirements
 
-1. The project shall keep one vocabulary, which defines each concept
-   particular to the project, including each that it names with a common
-   word.
-2. Each concept shall have one term, and each term one concept. An
-   established concept shall have its field's established term.
-3. Each definition shall be able to replace its term, and shall not be
+1. Keep one vocabulary, which defines each concept particular to the
+   project, including each that it names with a common word.
+2. Give each concept one term, and each term one concept. Give an
+   established concept its field's established term.
+3. Write each definition so that it can replace its term, and is not
    circular.
-4. The vocabulary shall list deprecated terms, each with its
-   replacement.
-5. The project's code, documents and issues shall use the vocabulary's
-   terms, and not its deprecated ones.
+4. List deprecated terms in the vocabulary, each with its replacement.
+5. Use the vocabulary's terms in the project's code, documents and
+   issues, and not its deprecated ones.
 
 The vocabulary may state the relations between its concepts and the
 rules that hold of them. An entry may refer to a definition elsewhere in
@@ -23,10 +21,10 @@ the project, which is then authoritative.
 
 ## Recommendations
 
-1. The vocabulary should be kept at `docs/development/vocabulary.md`.
-2. Each term should have its own heading.
-3. A definition taken from elsewhere should cite its source.
-4. Deprecated terms should be listed last.
+1. Keep the vocabulary at `docs/development/vocabulary.md`.
+2. Give each term its own heading.
+3. Cite the source of a definition taken from elsewhere.
+4. List deprecated terms last.
 
 ## Rationale
 

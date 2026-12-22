@@ -5,20 +5,19 @@ follows.
 
 ## Requirements
 
-1. The project shall keep one statement of practices, which lists each
-   practice that it follows, and links to each document that a practice
-   requires.
-2. For each practice taken from a reference, the statement shall link to
+1. Keep one statement of practices, which lists each practice that the
+   project follows, and links to each document that a practice requires.
+2. In the statement, for each practice taken from a reference, link to
    it, identify the reference and its version, and say whether the
    project adopts it, or adapts it, with each change and its reason.
-3. For each other practice, the statement shall state it, or link to
-   where the project states it.
+3. In the statement, state each other practice, or link to where the
+   project states it.
 
 ## Recommendations
 
-1. The statement should be kept at `docs/development/practices.md`.
-2. The developer documentation should direct its readers to the
-   statement first.
+1. Keep the statement at `docs/development/practices.md`.
+2. Direct the readers of the developer documentation to the statement
+   first.
 
 ## Rationale
 
