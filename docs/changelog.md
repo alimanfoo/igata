@@ -6,26 +6,25 @@ What has changed in each release of Igata.
 
 ### Added
 
-- The Behaviour practice: describe, in one maintained document, the
-  behaviour that the project intends its product to have, from the point
-  of view of its users, and treat behaviour that contradicts it as a
-  defect.
-- The Changelog practice: keep one changelog, which records, for each
-  release, each change that the project's users would notice, recorded
-  by the release that includes it.
-- Disciplines, a second kind of guidance: forms of work applied at the
-  moments they serve, from understanding rather than by check. The first
-  three are Meditation on principles, One-piece flow and Refinement.
+- The [Behaviour](practices/behaviour.md) practice, for the behaviour
+  that a project intends its product to have.
+- The [Changelog](practices/changelog.md) practice, for the record of
+  changes that a project's users would notice.
+- Disciplines, a second kind of guidance, applied at the moments they
+  serve rather than adopted:
+  [Meditation on principles](disciplines/meditation-on-principles.md),
+  [One-piece flow](disciplines/one-piece-flow.md) and
+  [Refinement](disciplines/refinement.md).
 
 ### Changed
 
 - Requirements and recommendations are written as imperatives. No
   requirement changes in meaning or number.
-- The Release practice gains requirement 3: when the project keeps a
-  changelog, complete its record of the changes that the release
-  includes, then put them under the release's version and date.
-- Practices are kept in `docs/practices/`, and disciplines in
-  `docs/disciplines/`.
+- The [Release](practices/release.md) practice gains requirement 3, for
+  projects that keep a changelog.
+- Practices have moved to `docs/practices/`, and disciplines to
+  `docs/disciplines/`. Links to them on main have changed; links at a
+  release tag still work.
 
 ## 0.1.0 - 2026-12-21
 
