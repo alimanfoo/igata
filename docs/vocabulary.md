@@ -11,7 +11,7 @@ for them.
    established concept its field's established term.
 3. Write each definition so that it can replace its term, and is not
    circular.
-4. List deprecated terms, each with its replacement.
+4. List deprecated terms in the vocabulary, each with its replacement.
 5. Use the vocabulary's terms in the project's code, documents and
    issues, and not its deprecated ones.
 
