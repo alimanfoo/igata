@@ -42,8 +42,8 @@ statement can see where it differs from Igata, and why.
 Igata has made a release since the one that the project's statement
 names.
 
-1. They read the notes of each release since the one named, which say
-   which practices changed.
+1. They read the changelog's record of each release since the one named,
+   which says which practices changed.
 2. They read each changed practice that the project takes, and revise
    the statement and the project's documents where a requirement or
    recommendation has changed.
