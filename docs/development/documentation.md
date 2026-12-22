@@ -34,3 +34,13 @@ in this order:
 3. Rationale: why the practice's form is as it is.
 4. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.
+
+## Form of a discipline
+
+Each discipline is one document of the user documentation, titled with
+the discipline's name. It opens with one sentence that states its scope,
+including the moments that it serves. Then comes the discipline itself,
+in imperatives, as a sentence or a few numbered steps, which are not
+requirements: a discipline is applied from understanding, and nothing
+checks it. It then has two sections, Rationale and Sources, as a
+practice has.

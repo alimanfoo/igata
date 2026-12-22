@@ -44,5 +44,5 @@ alone.
 
 ## Aim
 
-Igata is to state such practices once, for every project developed with
-coding agents.
+Igata is to state such practices and disciplines once, for every project
+developed with coding agents.

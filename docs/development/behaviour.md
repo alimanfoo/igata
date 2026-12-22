@@ -63,3 +63,16 @@ would serve other projects.
 3. Igata adds or revises the practice, and a later release carries it.
 
 Other projects can take what one project learned.
+
+## Someone applies a discipline
+
+Someone doing a project's work comes to a moment that one of Igata's
+disciplines serves, such as the beginning of work that will shape the
+project.
+
+1. They read the discipline, or a person asks a coding agent to apply
+   it.
+2. They apply it as it is stated, from their understanding of it.
+   Nothing checks that they did.
+
+The work that follows is shaped by what the discipline brought to it.
