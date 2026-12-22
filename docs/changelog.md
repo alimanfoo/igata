@@ -9,8 +9,6 @@ would notice.
    the project's users would notice.
 2. Record each such change in the changelog by the release that includes
    it.
-3. At each release, give the changes that it includes the release's
-   version and date.
 
 ## Recommendations
 

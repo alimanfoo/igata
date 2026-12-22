@@ -7,6 +7,8 @@ This practice concerns how a project makes a release of its product.
 1. State, in one document, how a release is made.
 2. Give each release a version, and mark it in the repository with a tag
    that names its version.
+3. When the project keeps a changelog, give the changes that it records
+   for the release the release's version and date.
 
 ## Recommendations
 
@@ -25,3 +27,4 @@ and the projects that follow it, say which release they mean.
 
 - Semantic Versioning 2.0.0.
 - ISO/IEC/IEEE 12207:2017: configuration management.
+- Keep a Changelog 1.1.0.
