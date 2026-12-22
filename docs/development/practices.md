@@ -22,6 +22,11 @@ what it is to achieve. It follows the [Purpose](../purpose.md) practice.
 parts of the repository make it. It follows the [Product](../product.md)
 practice.
 
+## Behaviour
+
+[behaviour.md](behaviour.md) describes what Igata is meant to do for its
+users. It follows the [Behaviour](../behaviour.md) practice.
+
 ## Principles
 
 [principles.md](principles.md) states the principles that guide Igata's
