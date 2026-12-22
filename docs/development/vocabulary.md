@@ -84,9 +84,9 @@ with the same character.
 
 ## discipline
 
-A stated form of work, applied by whoever does a project's work at the
-moments it serves, from understanding rather than by check. Its image
-is 心得 _kokoroe_, what the heart has grasped.
+A stated form of work, chosen and applied by whoever does a project's
+work at the moments it serves, from understanding rather than by check.
+Its image is 心得 _kokoroe_, what the heart has grasped.
 
 ## principle
 
