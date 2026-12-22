@@ -6,6 +6,7 @@ What has changed in each release of Igata.
 
 ### Added
 
+- This changelog.
 - The Behaviour practice, for the behaviour that a project intends its
   product to have.
 - The Changelog practice, for the record of changes that a project's
