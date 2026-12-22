@@ -8,9 +8,10 @@ A release of Igata is a GitHub release, which creates its tag.
 2. In a change merged to main, complete the changelog's record of the
    changes since the last release, then put them under the release's
    version and date.
-3. Create the release from main, with the release's section of the
-   changelog, saved as `notes.md`, as its notes:
+3. Create the release from main. Its notes are the release's section of
+   the changelog, saved as `notes.md`, followed by the list of pull
+   requests that GitHub generates:
 
    ```sh
-   gh release create vX.Y.Z --target main --title "Igata X.Y.Z" --notes-file notes.md
+   gh release create vX.Y.Z --target main --title "Igata X.Y.Z" --notes-file notes.md --generate-notes
    ```
