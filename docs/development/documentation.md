@@ -12,16 +12,14 @@ developer documentation. `CLAUDE.md` imports `AGENTS.md`.
 
 Every document of Igata, the entry points included, is maintained.
 
-## Registers
+## Register
 
-User documentation is written in a plain register: direct, precise and
-accurate, and addressed to whoever develops the project.
-
-Developer documentation is written in the register of 静寂 _seijaku_,
-tranquillity: quiet and calm, exact without emphasis. Where an image
-from Japanese tradition guides a concept, it follows the definition,
-briefly, with its source where it has one. Its aim is 渋い _shibui_:
-quiet beauty, which shows its depth slowly.
+All of Igata's documentation, user and developer alike, is written in
+one register: 静寂 _seijaku_, tranquillity. It is quiet and calm, plain
+and exact, without emphasis, and speaks directly to its reader. Its aim
+is 渋い _shibui_: quiet beauty, which shows its depth slowly. Where an
+image from Japanese tradition guides a concept, it follows the
+definition, briefly, with its source where it has one.
 
 ## Form of a practice
 
