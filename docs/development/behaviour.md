@@ -88,3 +88,18 @@ A person asks a coding agent for work that holds several things.
 
 Each thing is finished, and the person has followed each one as it
 passed.
+
+## A coding agent refines its work
+
+A coding agent has made a piece of work, such as a draft or a change, or
+a person asks it to refine one.
+
+1. The agent looks back at the work against its intent, and names where
+   its shape does not yet match.
+2. It decides whether the next change would give more than it takes
+   away. If it would not, it stops.
+3. Otherwise it makes one considered change, and looks back again.
+4. It tells the person what it found, what it changed, and what it left.
+
+The person has work closer to its intent, and knows what was found and
+what was left.
