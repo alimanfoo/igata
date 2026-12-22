@@ -1,46 +1,49 @@
 # Development practices
 
 Every change to Igata follows these practices. This document is Igata's
-[statement of practices](../practices.md). It takes each practice that
-it lists as the practice stands at the same commit, and adopts it with
-each of its recommendations.
+[statement of practices](../practices/practices.md). It takes each
+practice that it lists as the practice stands at the same commit, and
+adopts it with each of its recommendations.
 
 ## Documentation
 
 The [documentation guide](documentation.md) guides those who write
 Igata's documentation. It follows the
-[Documentation](../documentation.md) practice.
+[Documentation](../practices/documentation.md) practice.
 
 ## Purpose
 
 [purpose.md](purpose.md) states the problem that Igata addresses, and
-what it is to achieve. It follows the [Purpose](../purpose.md) practice.
+what it is to achieve. It follows the [Purpose](../practices/purpose.md)
+practice.
 
 ## Product
 
 [product.md](product.md) states what Igata makes, for whom, and which
-parts of the repository make it. It follows the [Product](../product.md)
-practice.
+parts of the repository make it. It follows the
+[Product](../practices/product.md) practice.
 
 ## Behaviour
 
 [behaviour.md](behaviour.md) describes what Igata is meant to do for its
-users. It follows the [Behaviour](../behaviour.md) practice.
+users. It follows the [Behaviour](../practices/behaviour.md) practice.
 
 ## Principles
 
 [principles.md](principles.md) states the principles that guide Igata's
-choices. It follows the [Principles](../principles.md) practice.
+choices. It follows the [Principles](../practices/principles.md)
+practice.
 
 ## Vocabulary
 
 [vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
-for them. It follows the [Vocabulary](../vocabulary.md) practice.
+for them. It follows the [Vocabulary](../practices/vocabulary.md)
+practice.
 
 ## Release
 
 [release.md](release.md) states how a release of Igata is made. It
-follows the [Release](../release.md) practice.
+follows the [Release](../practices/release.md) practice.
 
 ## Checks
 
