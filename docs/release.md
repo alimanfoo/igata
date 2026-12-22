@@ -4,14 +4,14 @@ This practice concerns how a project makes a release of its product.
 
 ## Requirements
 
-1. The project shall state, in one document, how a release is made.
-2. Each release shall have a version, and shall be identified in the
-   repository by a tag that names its version.
+1. State, in one document, how a release is made.
+2. Give each release a version, and mark it in the repository with a tag
+   that names its version.
 
 ## Recommendations
 
-1. The document should be kept at `docs/development/release.md`.
-2. Versions should follow Semantic Versioning.
+1. Keep the document at `docs/development/release.md`.
+2. Use Semantic Versioning.
 
 ## Rationale
 

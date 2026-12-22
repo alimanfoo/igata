@@ -5,13 +5,13 @@ that it addresses, and what it is to achieve.
 
 ## Requirements
 
-1. The project shall state its purpose in one document.
+1. State the project's purpose in one document.
 
 ## Recommendations
 
-1. The document should be kept at `docs/development/purpose.md`.
-2. The purpose should be as brief as the problem allows, and should not
-   prescribe a solution.
+1. Keep the document at `docs/development/purpose.md`.
+2. State the purpose as briefly as the problem allows, without
+   prescribing a solution.
 
 ## Rationale
 

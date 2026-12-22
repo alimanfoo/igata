@@ -14,8 +14,8 @@ Every document of Igata, the entry points included, is maintained.
 
 ## Registers
 
-User documentation is written in the register of a technical standard:
-precise, accurate and impersonal.
+User documentation is written in a plain register: direct, precise and
+accurate, and addressed to whoever develops the project.
 
 Developer documentation is written in the register of 静寂 _seijaku_,
 tranquillity: quiet and calm, exact without emphasis. Where an image
@@ -30,9 +30,9 @@ practice's name. It opens with one sentence that states its scope: what
 the practice concerns, without requirements. It then has four sections,
 in this order:
 
-1. Requirements: numbered, each with _shall_. Permissions, with _may_,
+1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
-2. Recommendations: numbered, each with _should_.
+2. Recommendations: numbered, each an imperative.
 3. Rationale: why the practice's form is as it is.
 4. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.

@@ -5,15 +5,14 @@ written and kept.
 
 ## Requirements
 
-1. Each document shall be user documentation or developer documentation,
-   and its location shall show which.
-2. Each kind of documentation shall have one register, in which each of
-   its documents shall be written.
-3. The project shall keep a documentation guide, which states where each
-   kind is kept, the register of each kind, and which documents are
-   maintained.
-4. A change that makes a maintained document inaccurate or incomplete
-   shall correct it, in the same change.
+1. Make each document user documentation or developer documentation, and
+   keep it in a location that shows which.
+2. Give each kind of documentation one register, and write each of its
+   documents in it.
+3. Keep a documentation guide, which states where each kind is kept, the
+   register of each kind, and which documents are maintained.
+4. When a change makes a maintained document inaccurate or incomplete,
+   correct the document in the same change.
 
 The README and `AGENTS.md`, or its equivalent, are entry points, and may
 be kept where their readers look for them. Requirements 1 and 2 do not
@@ -21,15 +20,13 @@ apply to them.
 
 ## Recommendations
 
-1. The documentation guide should be kept at
-   `docs/development/documentation.md`, and should also state the
-   project's own conventions for its documentation.
-2. User documentation should be kept in `docs/`, outside
-   `docs/development/`, and developer documentation in
-   `docs/development/`.
-3. The README should link to the beginning of each kind.
-4. `AGENTS.md`, or its equivalent, should direct coding agents to read
-   the developer documentation in full before they start work.
+1. Keep the documentation guide at `docs/development/documentation.md`,
+   and state in it the project's own conventions for its documentation.
+2. Keep user documentation in `docs/`, outside `docs/development/`, and
+   developer documentation in `docs/development/`.
+3. Link from the README to the beginning of each kind.
+4. In `AGENTS.md`, or its equivalent, direct coding agents to read the
+   developer documentation in full before they start work.
 
 ## Rationale
 
