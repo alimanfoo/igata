@@ -1,8 +1,8 @@
 # Igata
 
 Igata defines practices and disciplines for projects developed with
-coding agents. Its [changelog](changelog.md) records each change that
-its users would notice.
+coding agents. The [changelog](changelog.md) says what has changed in
+each release.
 
 ## Practices
 

@@ -1,7 +1,6 @@
 # Changelog
 
-This document records, for each release of Igata, each change that its
-users would notice.
+What has changed in each release of Igata.
 
 ## Unreleased
 
