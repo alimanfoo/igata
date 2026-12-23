@@ -1,0 +1,121 @@
+/* Ink on paper. Vermilion is the only colour: it marks the page that the
+   reader is on, and the link or control under the pointer. */
+
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap");
+
+[data-md-color-scheme="default"] {
+  --igata-paper: #f5f4f0;
+  --igata-ink: #26231f;
+  --igata-ink-light: #6d6860;
+  --igata-line: #cfcbc2;
+  --igata-vermilion: #b23a26;
+}
+
+[data-md-color-scheme="slate"] {
+  --igata-paper: #191715;
+  --igata-ink: #ddd7cc;
+  --igata-ink-light: #968f84;
+  --igata-line: #45403a;
+  --igata-vermilion: #d9694f;
+}
+
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--igata-paper);
+  --md-default-fg-color: var(--igata-ink);
+  --md-default-fg-color--light: var(--igata-ink-light);
+  --md-default-fg-color--lighter: var(--igata-line);
+  --md-default-fg-color--lightest: var(--igata-line);
+  --md-primary-fg-color: var(--igata-paper);
+  --md-primary-bg-color: var(--igata-ink);
+  --md-accent-fg-color: var(--igata-vermilion);
+  --md-typeset-color: var(--igata-ink);
+  --md-typeset-a-color: var(--igata-ink);
+  --md-code-bg-color: transparent;
+  --md-code-fg-color: var(--igata-ink);
+  --md-code-hl-string-color: var(--igata-ink);
+}
+
+/* The Japanese follows the English in weight and stroke. */
+body {
+  --md-text-font-family: "Source Serif 4", "Shippori Mincho", serif;
+}
+
+/* Header */
+
+.md-header,
+.md-tabs {
+  background-color: var(--igata-paper);
+  border: 0;
+  box-shadow: none;
+}
+
+.md-header__button.md-logo,
+.md-nav__button.md-logo {
+  display: none;
+}
+
+.md-search__button {
+  background: none;
+  border-bottom: 1px solid var(--igata-line);
+  border-radius: 0;
+}
+
+/* The footer is empty. */
+
+.md-footer {
+  display: none;
+}
+
+/* Navigation */
+
+.md-nav {
+  font-size: 0.74rem;
+}
+
+.md-nav--primary .md-nav__item .md-nav__link--active {
+  background: none;
+  color: var(--igata-vermilion);
+}
+
+/* Text */
+
+.md-content__inner {
+  max-width: 34rem;
+}
+
+.md-typeset {
+  font-size: 0.86rem;
+  line-height: 1.75;
+  /* Keep a Japanese word on one line. */
+  word-break: keep-all;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--igata-ink);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.md-typeset h1 {
+  font-size: 1.9rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.2rem;
+  margin-top: 2.6em;
+}
+
+.md-typeset ul {
+  list-style-type: "";
+}
+
+.md-typeset a:not(.headerlink) {
+  text-decoration: underline 1px var(--igata-line);
+  text-underline-offset: 0.25em;
+}
+
+.md-typeset a:not(.headerlink):hover {
+  text-decoration-color: var(--igata-vermilion);
+}
