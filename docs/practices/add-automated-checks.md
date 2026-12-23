@@ -29,8 +29,8 @@ lets it go. A rule that a machine checks holds in every session, and
 leaves review free for what no machine can check. A coding agent that
 meets a failing check may go round it to finish its work. An instruction
 not to is one more rule to remember; a mechanism holds without being
-remembered. The document leads people and coding agents to what is
-checked, and so to what is not.
+remembered. The document tells people and coding agents where to see
+what is checked, and so what is left to review.
 
 ## Sources
 
