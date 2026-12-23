@@ -13,11 +13,10 @@ of part of it, that show whether it behaves as expected.
 ## Recommendations
 
 1. Keep the document at `docs/development/testing.md`.
-2. State also what each kind of test does not establish.
-3. Run the tests as automated checks, where that is practical.
-4. Where a kind of test is costly, or acts on anything outside the
+2. Run the tests as automated checks, where that is practical.
+3. Where a kind of test is costly, or acts on anything outside the
    project, state who decides when it is run.
-5. When the project describes its product's behaviour, support each
+4. When the project describes its product's behaviour, support each
    behaviour with tests, both of the parts that combine to produce it
    and of how those parts work together.
 
