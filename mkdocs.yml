@@ -44,6 +44,7 @@ nav:
           - practices/behaviour.md
           - practices/principles.md
           - practices/vocabulary.md
+          - practices/agent-boot-sequence.md
           - practices/release.md
           - practices/changelog.md
       - Techniques:
