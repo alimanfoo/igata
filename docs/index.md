@@ -23,6 +23,7 @@ poets compose one poem.
 - [Define an Agent Boot Sequence](practices/define-an-agent-boot-sequence.md)
 - [Document Your Release Process](practices/document-your-release-process.md)
 - [Keep a Changelog](practices/keep-a-changelog.md)
+- [Add Automated Checks](practices/add-automated-checks.md)
 
 ## Techniques
 

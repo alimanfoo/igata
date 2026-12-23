@@ -48,6 +48,7 @@ nav:
           - practices/define-an-agent-boot-sequence.md
           - practices/document-your-release-process.md
           - practices/keep-a-changelog.md
+          - practices/add-automated-checks.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md

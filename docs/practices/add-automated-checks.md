@@ -1,0 +1,41 @@
+# Add Automated Checks
+
+This practice concerns the automated checks that a project runs on each
+change.
+
+## Requirements
+
+1. Add checks that suit the type of project, following current best
+   practice for that type.
+2. Add mechanisms that prevent the checks from being bypassed.
+3. Maintain one document, which states each check, where it is defined,
+   and when it runs, and the mechanisms that prevent bypass.
+
+## Recommendations
+
+1. Keep the document at `docs/development/checks.md`.
+2. Run the checks on every commit and in continuous integration. Where a
+   check is not practical to run on every commit, run it in continuous
+   integration alone.
+3. Protect the main branch, so that a change can be merged only when its
+   checks pass.
+4. When review misses a rule repeatedly, and a machine can check it, add
+   a check for it.
+
+## Rationale
+
+A rule that a coding agent must remember is broken whenever its context
+lets it go. A rule that a machine checks holds in every session, and
+leaves review free for what no machine can check. A coding agent that
+meets a failing check may go round it to finish its work, so a mechanism
+prevents this, rather than an instruction. The document shows people and
+coding agents what is checked, and so what is not.
+
+## Sources
+
+- Martin Fowler, "Continuous Integration", 2006.
+- Paul M. Duvall, Steve Matyas and Andrew Glover, _Continuous
+  Integration_, 2007.
+- Shigeo Shingo, _Zero Quality Control: Source Inspection and the
+  Poka-yoke System_, 1986.
+- ISO/IEC/IEEE 12207:2017: the verification process.
