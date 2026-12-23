@@ -17,9 +17,11 @@ change.
 2. Run the checks on every commit and in continuous integration. Where a
    check is not practical to run on every commit, run it in continuous
    integration alone.
-3. Protect the main branch, so that a change can be merged only when its
+3. When the project has an agent boot sequence, include among its steps
+   installing the checks that run on every commit.
+4. Protect the main branch, so that a change can be merged only when its
    checks pass.
-4. When review misses a rule repeatedly, and a machine can check it, add
+5. When review misses a rule repeatedly, and a machine can check it, add
    a check for it.
 
 ## Rationale
