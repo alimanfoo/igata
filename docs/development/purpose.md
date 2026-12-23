@@ -44,5 +44,5 @@ together does so alone.
 
 ## Aim
 
-Igata is to state such practices and disciplines once, for every project
-developed with coding agents.
+Igata aims to define a framework for effective collaboration between
+people and coding agents, in making useful and beautiful things.
