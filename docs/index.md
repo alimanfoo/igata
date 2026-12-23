@@ -1,6 +1,6 @@
 # Igata
 
-Igata defines practices and disciplines for projects developed with
+Igata defines practices and techniques for projects developed with
 coding agents. The [changelog](changelog.md) says what has changed in
 each release.
 
@@ -17,8 +17,8 @@ each release.
 - [Release](practices/release.md)
 - [Changelog](practices/changelog.md)
 
-## Disciplines
+## Techniques
 
-- [Meditation on principles](disciplines/meditation-on-principles.md)
-- [One-piece flow](disciplines/one-piece-flow.md)
-- [Refinement](disciplines/refinement.md)
+- [Meditation on principles](techniques/meditation-on-principles.md)
+- [One-piece flow](techniques/one-piece-flow.md)
+- [Refinement](techniques/refinement.md)

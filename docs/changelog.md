@@ -10,6 +10,12 @@ What has changed in each release of Igata.
   agent in a project, at the start of each session and after its context
   is compacted.
 
+### Changed
+
+- Disciplines are now called techniques, and have moved to
+  `docs/techniques/`. Their instructions are unchanged. Links to them on
+  main have changed; links at a release tag still work.
+
 ### Removed
 
 - The Documentation practice's recommendation 4, to direct coding agents
