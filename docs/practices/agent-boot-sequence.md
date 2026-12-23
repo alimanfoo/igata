@@ -9,7 +9,7 @@ compacted.
 1. State, in one place, the steps that a coding agent takes at the start
    of each session, before it answers anyone or does any work.
 2. In the same place, direct the agent to take the steps again after its
-   context is compacted.
+   context is compacted, before it goes on.
 
 ## Recommendations
 
