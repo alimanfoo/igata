@@ -14,9 +14,8 @@ compacted.
 ## Recommendations
 
 1. State the steps in `AGENTS.md`, or its equivalent.
-2. Include among the steps reading in full the documents that ground the
-   project's work, such as its statement of practices, vocabulary and
-   principles.
+2. Include among the steps reading the maintained developer
+   documentation in full.
 
 ## Rationale
 
