@@ -2,6 +2,15 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Changed
+
+- The Vocabulary practice lets a vocabulary refer as a whole to a
+  document that defines some of the project's concepts, if that document
+  marks each term where it defines it. The terms then need no entries of
+  their own.
+
 ## 0.3.0 - 2026-12-23
 
 ### Added
