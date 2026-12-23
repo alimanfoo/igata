@@ -7,7 +7,7 @@ compacted.
 ## Requirements
 
 1. State, in one place, the steps that a coding agent takes at the start
-   of each session, before any other work.
+   of each session, before it answers anyone or does any work.
 2. In the same place, direct the agent to take the steps again after its
    context is compacted.
 
