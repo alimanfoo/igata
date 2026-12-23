@@ -63,13 +63,11 @@ practice.
 users would notice. It follows the
 [Keep a Changelog](../practices/keep-a-changelog.md) practice.
 
-## Checks
+## Add Automated Checks
 
-The hooks in `.pre-commit-config.yaml` run on every commit, and
-continuous integration runs them on every pull request and every push to
-main. They are never bypassed. They are installed with
-`uvx pre-commit install`, and run on every file with
-`uvx pre-commit run --all-files`.
+[checks.md](checks.md) states each of Igata's automated checks, when
+they run, and what prevents them from being bypassed. It follows the
+[Add Automated Checks](../practices/add-automated-checks.md) practice.
 
 ## Growth
 
