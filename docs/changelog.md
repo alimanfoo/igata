@@ -6,15 +6,16 @@ What has changed in each release of Igata.
 
 ### Added
 
-- The Agent boot sequence practice, for the steps that a coding agent
-  takes before it works on a project, at the start of each session and
-  after its context is compacted.
+- The Agent boot sequence practice, for the steps that ground a coding
+  agent in a project, at the start of each session and after its context
+  is compacted.
 
 ### Removed
 
 - The Documentation practice's recommendation 4, to direct coding agents
   to read the developer documentation in full before they start work.
-  The Agent boot sequence practice takes it over.
+  The Agent boot sequence practice's recommendation 2, to read the
+  maintained developer documentation in full, takes its place.
 
 ## 0.2.0 - 2026-12-22
 
