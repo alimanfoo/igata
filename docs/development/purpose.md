@@ -39,7 +39,7 @@ by many sessions, not by one mind, and no one holds the whole.
 Among people, much of this is carried by understanding that passes
 without words, 以心伝心 _ishin denshin_. Between people and coding
 agents it is not: what is not written does not reach the agent. Each
-project that writes down its practices and disciplines for working
+project that writes down its practices and techniques for working
 together does so alone.
 
 ## Aim

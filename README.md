@@ -2,7 +2,7 @@
 
 鋳型 _igata_: a casting mould.
 
-Igata defines practices and disciplines for projects developed with
+Igata defines practices and techniques for projects developed with
 coding agents.
 
 - [User documentation](docs/index.md)
