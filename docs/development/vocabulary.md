@@ -43,6 +43,10 @@ product's repository.
 A modification of a project's repository, reviewed and merged as one
 unit, such as a pull request.
 
+## check
+
+An automated verification of a change, which passes or fails.
+
 ## purpose
 
 The problem that a project addresses, and what it is to achieve. Its

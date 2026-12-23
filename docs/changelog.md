@@ -4,6 +4,12 @@ What has changed in each release of Igata.
 
 ## Unreleased
 
+### Added
+
+- The Add Automated Checks practice, for the automated checks that a
+  project runs on each change, and the mechanisms that prevent them from
+  being bypassed.
+
 ### Changed
 
 - Each practice has a new name, which says what to do. The files in
