@@ -4,6 +4,11 @@ What has changed in each release of Igata.
 
 ## Unreleased
 
+### Added
+
+- A documentation site, at <https://alimanfoo.github.io/igata/>, which
+  shows the latest release.
+
 ### Changed
 
 - Disciplines are now called techniques, and have moved to
