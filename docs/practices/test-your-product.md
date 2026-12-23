@@ -14,8 +14,8 @@ of part of it, that show whether it behaves as expected.
 
 1. Keep the document at `docs/development/testing.md`.
 2. Run the tests as automated checks, where that is practical.
-3. Where the product is code, measure the branch coverage of its unit
-   tests, and require it to be 100%.
+3. Where the product includes code, measure the branch coverage of its
+   unit tests, and require it to be 100%.
 4. Where a kind of test is costly, or acts on anything outside the
    project, state who decides when it is run.
 5. When the project describes its product's behaviour, support each
@@ -29,8 +29,8 @@ proof that the product works. It cannot tell from the tests alone what
 each kind establishes, or which kinds are run only before a release. The
 document tells it.
 
-A behaviour comes from parts working together, so no one test shows it.
-A coding agent readily tests each part with stand-ins for its
+A behaviour comes from parts working together, so no single test shows
+it. A coding agent readily tests each part with stand-ins for its
 neighbours, but each stand-in holds the agent's own assumption about the
 neighbour. Every test can then pass while the behaviour is broken.
 
