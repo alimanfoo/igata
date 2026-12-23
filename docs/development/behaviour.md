@@ -47,7 +47,8 @@ names.
 2. They read each changed practice that the project takes, and revise
    the statement and the project's documents where a requirement or
    recommendation has changed.
-3. They name the new release in the statement.
+3. They name the new release in the statement, and give each practice
+   the name and link that it has in that release.
 
 The project follows the new release, and its statement says so.
 

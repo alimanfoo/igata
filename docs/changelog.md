@@ -8,9 +8,10 @@ What has changed in each release of Igata.
 
 - Each practice has a new name, which says what to do. The files in
   `docs/practices/` are renamed to match. No requirement or
-  recommendation changes. Links to the practices on main and on the
-  documentation site have changed; links at a release tag still work.
-  The new names are:
+  recommendation changes in meaning. Links to the practices on main and
+  on the documentation site have changed. Links at an earlier release's
+  tag still work; when a project moves them to this release, they take
+  the new file names. The new names are:
   - Practices is now State Your Development Practices.
   - Documentation is now Define Documentation Conventions.
   - Purpose is now State Your Purpose.
