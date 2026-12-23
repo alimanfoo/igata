@@ -5,7 +5,7 @@ Igata is a framework for people and coding agents to work together.
 鋳型 _igata_ is a casting mould: one mould, from which many projects can
 be cast.
 
-Take what suits your project, and change what does not fit.
+Take what suits your project, and adapt what does not fit.
 
 ## Practices
 
