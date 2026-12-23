@@ -38,16 +38,16 @@ nav:
   - User documentation:
       - index.md
       - Practices:
-          - practices/practices.md
-          - practices/documentation.md
-          - practices/purpose.md
-          - practices/product.md
-          - practices/behaviour.md
-          - practices/principles.md
-          - practices/vocabulary.md
-          - practices/agent-boot-sequence.md
-          - practices/release.md
-          - practices/changelog.md
+          - practices/state-your-development-practices.md
+          - practices/define-documentation-conventions.md
+          - practices/state-your-purpose.md
+          - practices/define-your-product.md
+          - practices/describe-product-behaviour.md
+          - practices/state-your-principles.md
+          - practices/keep-a-vocabulary.md
+          - practices/define-an-agent-boot-sequence.md
+          - practices/document-your-release-process.md
+          - practices/keep-a-changelog.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md

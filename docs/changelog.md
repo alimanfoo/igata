@@ -2,6 +2,27 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Changed
+
+- Each practice has a new name, which says what to do. The files in
+  `docs/practices/` are renamed to match. No requirement or
+  recommendation changes in meaning. Links to the practices on main and
+  on the documentation site have changed. Links at an earlier release's
+  tag still work; when a project moves them to this release, they take
+  the new file names. The new names are:
+  - Practices is now State Your Development Practices.
+  - Documentation is now Define Documentation Conventions.
+  - Purpose is now State Your Purpose.
+  - Product is now Define Your Product.
+  - Behaviour is now Describe Product Behaviour.
+  - Principles is now State Your Principles.
+  - Vocabulary is now Keep a Vocabulary.
+  - Agent boot sequence is now Define an Agent Boot Sequence.
+  - Release is now Document Your Release Process.
+  - Changelog is now Keep a Changelog.
+
 ## 0.4.0 - 2026-12-23
 
 ### Changed

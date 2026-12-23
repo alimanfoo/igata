@@ -1,4 +1,4 @@
-# Product
+# Define Your Product
 
 This practice concerns the statement of what a project's product is.
 

@@ -1,4 +1,4 @@
-# Agent boot sequence
+# Define an Agent Boot Sequence
 
 This practice concerns the steps that ground a coding agent in a
 project, at the start of each session and after its context is

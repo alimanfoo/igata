@@ -1,4 +1,4 @@
-# Practices
+# State Your Development Practices
 
 This practice concerns how a project states the practices that it
 follows.

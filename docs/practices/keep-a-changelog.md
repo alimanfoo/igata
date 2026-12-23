@@ -1,4 +1,4 @@
-# Changelog
+# Keep a Changelog
 
 This practice concerns the record of the changes that a project's users
 would notice.
@@ -15,8 +15,9 @@ would notice.
 1. Keep the changelog at `docs/changelog.md`.
 2. Record each such change in the changelog as part of the change
    itself, under a heading for the changes not yet released.
-3. Follow Keep a Changelog: the newest release first, and each release's
-   changes grouped by kind.
+3. Follow the published standard
+   [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/): the
+   newest release first, and each release's changes grouped by kind.
 4. Write each entry for the project's users.
 
 ## Rationale
