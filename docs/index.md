@@ -13,16 +13,16 @@ Protocols for working together, anchored in a project's repository.
 Their image is 式目 _shikimoku_, the written rules by which several
 poets compose one poem.
 
-- [Practices](practices/practices.md)
-- [Documentation](practices/documentation.md)
-- [Purpose](practices/purpose.md)
-- [Product](practices/product.md)
-- [Behaviour](practices/behaviour.md)
-- [Principles](practices/principles.md)
-- [Vocabulary](practices/vocabulary.md)
-- [Agent boot sequence](practices/agent-boot-sequence.md)
-- [Release](practices/release.md)
-- [Changelog](practices/changelog.md)
+- [State Your Development Practices](practices/state-your-development-practices.md)
+- [Define Documentation Conventions](practices/define-documentation-conventions.md)
+- [State Your Purpose](practices/state-your-purpose.md)
+- [Define Your Product](practices/define-your-product.md)
+- [Describe Product Behaviour](practices/describe-product-behaviour.md)
+- [State Your Principles](practices/state-your-principles.md)
+- [Keep a Vocabulary](practices/keep-a-vocabulary.md)
+- [Define an Agent Boot Sequence](practices/define-an-agent-boot-sequence.md)
+- [Document Your Release Process](practices/document-your-release-process.md)
+- [Keep a Changelog](practices/keep-a-changelog.md)
 
 ## Techniques
 

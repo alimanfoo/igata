@@ -1,4 +1,4 @@
-# Vocabulary
+# Keep a Vocabulary
 
 This practice concerns the concepts of a project's domain, and the terms
 for them.

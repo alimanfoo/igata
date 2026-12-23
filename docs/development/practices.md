@@ -1,61 +1,67 @@
 # Development practices
 
 Every change to Igata follows these practices. This document is Igata's
-[statement of practices](../practices/practices.md). It takes each
-practice that it lists as the practice stands at the same commit, and
-adopts it with each of its recommendations.
+[statement of practices](../practices/state-your-development-practices.md).
+It takes each practice that it lists as the practice stands at the same
+commit, and adopts it with each of its recommendations.
 
-## Documentation
+## Define Documentation Conventions
 
 The [documentation guide](documentation.md) guides those who write
 Igata's documentation. It follows the
-[Documentation](../practices/documentation.md) practice.
-
-## Purpose
-
-[purpose.md](purpose.md) states the problem that Igata addresses, and
-what it is to achieve. It follows the [Purpose](../practices/purpose.md)
+[Define Documentation Conventions](../practices/define-documentation-conventions.md)
 practice.
 
-## Product
+## State Your Purpose
+
+[purpose.md](purpose.md) states the problem that Igata addresses, and
+what it is to achieve. It follows the
+[State Your Purpose](../practices/state-your-purpose.md) practice.
+
+## Define Your Product
 
 [product.md](product.md) states what Igata makes, for whom, and which
 parts of the repository make it. It follows the
-[Product](../practices/product.md) practice.
+[Define Your Product](../practices/define-your-product.md) practice.
 
-## Behaviour
+## Describe Product Behaviour
 
 [behaviour.md](behaviour.md) describes what Igata is meant to do for its
-users. It follows the [Behaviour](../practices/behaviour.md) practice.
+users. It follows the
+[Describe Product Behaviour](../practices/describe-product-behaviour.md)
+practice.
 
-## Principles
+## State Your Principles
 
 [principles.md](principles.md) states the principles that guide Igata's
-choices. It follows the [Principles](../practices/principles.md)
-practice.
+choices. It follows the
+[State Your Principles](../practices/state-your-principles.md) practice.
 
-## Vocabulary
+## Keep a Vocabulary
 
 [vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
-for them. It follows the [Vocabulary](../practices/vocabulary.md)
-practice.
+for them. It follows the
+[Keep a Vocabulary](../practices/keep-a-vocabulary.md) practice.
 
-## Agent boot sequence
+## Define an Agent Boot Sequence
 
 `AGENTS.md` states the steps that a coding agent takes at the start of
 each session, and again after its context is compacted. It follows the
-[Agent boot sequence](../practices/agent-boot-sequence.md) practice.
+[Define an Agent Boot Sequence](../practices/define-an-agent-boot-sequence.md)
+practice.
 
-## Release
+## Document Your Release Process
 
 [release.md](release.md) states how a release of Igata is made. It
-follows the [Release](../practices/release.md) practice.
+follows the
+[Document Your Release Process](../practices/document-your-release-process.md)
+practice.
 
-## Changelog
+## Keep a Changelog
 
 [changelog.md](../changelog.md) records each change to Igata that its
 users would notice. It follows the
-[Changelog](../practices/changelog.md) practice.
+[Keep a Changelog](../practices/keep-a-changelog.md) practice.
 
 ## Checks
 

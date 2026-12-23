@@ -1,4 +1,4 @@
-# Behaviour
+# Describe Product Behaviour
 
 This practice concerns the behaviour that a project intends its product
 to have, as its users see it.

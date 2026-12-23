@@ -1,4 +1,4 @@
-# Principles
+# State Your Principles
 
 This practice concerns the principles that guide a project's choices.
 

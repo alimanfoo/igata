@@ -1,4 +1,4 @@
-# Documentation
+# Define Documentation Conventions
 
 This practice concerns how a project's documentation is organised,
 written and kept.

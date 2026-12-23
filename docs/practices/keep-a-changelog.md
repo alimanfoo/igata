@@ -1,4 +1,4 @@
-# Changelog
+# Keep a Changelog
 
 This practice concerns the record of the changes that a project's users
 would notice.

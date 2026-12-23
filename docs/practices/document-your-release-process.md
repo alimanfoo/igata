@@ -1,4 +1,4 @@
-# Release
+# Document Your Release Process
 
 This practice concerns how a project makes a release of its product.
 
