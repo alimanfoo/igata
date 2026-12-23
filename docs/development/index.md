@@ -8,3 +8,4 @@
 - [Principles](principles.md)
 - [Vocabulary](vocabulary.md)
 - [Release](release.md)
+- [Checks](checks.md)
