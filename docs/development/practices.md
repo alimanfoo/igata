@@ -40,6 +40,12 @@ practice.
 for them. It follows the [Vocabulary](../practices/vocabulary.md)
 practice.
 
+## Agent boot sequence
+
+`AGENTS.md` states the steps that a coding agent takes at the start of
+each session, and again after its context is compacted. It follows the
+[Agent boot sequence](../practices/agent-boot-sequence.md) practice.
+
 ## Release
 
 [release.md](release.md) states how a release of Igata is made. It

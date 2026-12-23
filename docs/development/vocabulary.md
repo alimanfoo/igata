@@ -13,6 +13,13 @@ project's work, such as Claude Code or Codex.
 One run of a coding agent, from its start to its end, with the context
 that it holds.
 
+## agent boot sequence
+
+The steps that a coding agent takes before it answers anyone or does any
+work, at the start of each session and again after its context is
+compacted. Its image is 段取り _dandori_, the setting-up before
+work: 段取り八分, preparation is eight tenths of the work.
+
 ## product
 
 A thing made for use, such as a piece of software or a set of practices.
