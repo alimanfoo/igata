@@ -9,6 +9,8 @@ What has changed in each release of Igata.
 - Disciplines are now called techniques, and have moved to
   `docs/techniques/`. Their instructions are unchanged. Links to them on
   main have changed; links at a release tag still work.
+- The first page of the documentation says what Igata is, and what
+  practices and techniques are.
 
 ## 0.2.0 - 2026-12-22
 
