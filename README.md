@@ -1,9 +1,9 @@
 # Igata
 
-鋳型 _igata_: a casting mould.
+Igata is a framework for people and coding agents to work together.
 
-Igata defines practices and techniques for projects developed with
-coding agents.
+鋳型 _igata_ is a casting mould: one mould, from which many projects can
+be cast.
 
 - [User documentation](docs/index.md)
 - [Developer documentation](docs/development/index.md)
