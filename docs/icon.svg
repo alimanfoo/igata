@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <title>A mould, with an empty place for the casting</title>
+  <style>
+    path { fill: #26231f }
+    @media (prefers-color-scheme: dark) { path { fill: #ddd7cc } }
+  </style>
+  <path fill-rule="evenodd" d="M1 1h14v14H1zM8 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"/>
+</svg>

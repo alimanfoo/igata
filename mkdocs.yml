@@ -8,6 +8,7 @@ edit_uri: ""
 
 theme:
   name: material
+  favicon: icon.svg
   font:
     text: Source Serif 4
     code: Source Code Pro
