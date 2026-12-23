@@ -47,6 +47,11 @@ unit, such as a pull request.
 
 An automated verification of a change, which passes or fails.
 
+## test
+
+A run of a product, or of part of it, that shows whether it behaves as
+expected.
+
 ## purpose
 
 The problem that a project addresses, and what it is to achieve. Its

@@ -24,6 +24,7 @@ poets compose one poem.
 - [Document Your Release Process](practices/document-your-release-process.md)
 - [Keep a Changelog](practices/keep-a-changelog.md)
 - [Add Automated Checks](practices/add-automated-checks.md)
+- [Test Your Product](practices/test-your-product.md)
 
 ## Techniques
 

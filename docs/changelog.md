@@ -9,6 +9,8 @@ What has changed in each release of Igata.
 - The Add Automated Checks practice, for the automated checks that a
   project runs on each change, and the mechanisms that prevent them from
   being bypassed.
+- The Test Your Product practice, for the tests of a project's product,
+  and what each kind of test establishes.
 
 ### Changed
 
