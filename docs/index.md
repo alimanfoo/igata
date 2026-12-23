@@ -13,6 +13,7 @@ each release.
 - [Behaviour](practices/behaviour.md)
 - [Principles](practices/principles.md)
 - [Vocabulary](practices/vocabulary.md)
+- [Agent boot sequence](practices/agent-boot-sequence.md)
 - [Release](practices/release.md)
 - [Changelog](practices/changelog.md)
 

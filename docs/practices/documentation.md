@@ -25,8 +25,6 @@ apply to them.
 2. Keep user documentation in `docs/`, outside `docs/development/`, and
    developer documentation in `docs/development/`.
 3. Link from the README to the beginning of each kind.
-4. In `AGENTS.md`, or its equivalent, direct coding agents to read the
-   developer documentation in full before they start work.
 
 ## Rationale
 
