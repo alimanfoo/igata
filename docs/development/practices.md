@@ -65,9 +65,10 @@ users would notice. It follows the
 
 ## Add Automated Checks
 
-[checks.md](checks.md) states each of Igata's automated checks, when
-they run, and what prevents them from being bypassed. It follows the
-[Add Automated Checks](../practices/add-automated-checks.md) practice.
+[checks.md](checks.md) states where Igata's automated checks are
+defined, when they run, and what prevents them from being bypassed. It
+follows the [Add Automated Checks](../practices/add-automated-checks.md)
+practice.
 
 ## Growth
 
