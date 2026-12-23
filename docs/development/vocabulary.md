@@ -84,9 +84,9 @@ one poem. Source: Nijō Yoshimoto, _Ōan shinshiki_, 1372.
 
 ## technique
 
-A short pattern of action, chosen and performed by whoever does a
-project's work, at the moment it serves. Its image is 技 _waza_, the
-single technique, performed when the moment opens.
+A short pattern of action, chosen and applied by whoever does a
+project's work, at the moment it serves. Its image is 技 _waza_, such as
+a throw in judo, made when the opening comes.
 
 ## principle
 
