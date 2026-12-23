@@ -1,6 +1,6 @@
 # One-piece flow
 
-This discipline concerns how much is taken up at once, in work and in
+This technique concerns how much is taken up at once, in work and in
 conversation. Its image is 一個流し _ikko nagashi_: on Toyota's line,
 each piece passes to the next station as soon as it is done, rather than
 waiting in a batch. Source: Taiichi Ohno.
@@ -12,7 +12,7 @@ When a request holds several things, separate them, and agree the order.
 
 ## Application
 
-A person and a coding agent apply this discipline together, whenever the
+A person and a coding agent apply this technique together, whenever the
 work or conversation holds more than one thing.
 
 ## Rationale

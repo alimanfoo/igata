@@ -77,16 +77,16 @@ The variety of language in which a document is written.
 
 ## practice
 
-A stated form of work that a project adopts or adapts, which holds what
-earlier projects have learned. Its image is 型 _kata_: a form, handed
-down, and practised until it is second nature. 鋳型 _igata_ is written
-with the same character.
+A protocol for working together on a project, anchored in its
+repository, which holds what earlier projects have learned. Its image
+is 式目 _shikimoku_, the written rules by which several poets compose
+one poem. Source: Nijō Yoshimoto, _Ōan shinshiki_, 1372.
 
-## discipline
+## technique
 
-A stated form of work, chosen and applied by whoever does a project's
-work at the moments it serves, from understanding rather than by check.
-Its image is 心得 _kokoroe_, what the heart has grasped.
+A short pattern of action, chosen and performed by whoever does a
+project's work, at the moment it serves. Its image is 技 _waza_, the
+single technique, performed when the moment opens.
 
 ## principle
 
@@ -96,8 +96,8 @@ along which the stone is worked.
 
 ## rationale
 
-Why a practice's form is as it is. Its image is 理合 _riai_, the fitting
-of a form to its principle.
+Why the form of a practice or technique is as it is. Its image is 理合
+_riai_, the fitting of a form to its principle.
 
 ## adopt
 
@@ -132,3 +132,4 @@ follows each.
 ## Deprecated terms
 
 - "goal" and "problem statement": [purpose](#purpose).
+- "discipline": [technique](#technique).

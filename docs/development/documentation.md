@@ -5,7 +5,7 @@
 User documentation is kept in `docs/`, outside `docs/development/`, and
 developer documentation in `docs/development/`. Within the user
 documentation, each practice is kept in `docs/practices/` and each
-discipline in `docs/disciplines/`, so that Igata's own documents have
+technique in `docs/techniques/`, so that Igata's own documents have
 names of their own. The entry points are kept at the root of the
 repository: the README, which shows where each kind begins, and
 `AGENTS.md`, which directs coding agents to the developer documentation.
@@ -54,15 +54,15 @@ order:
 4. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.
 
-## Form of a discipline
+## Form of a technique
 
-Each discipline is one document of the user documentation, titled with
-the discipline's name. It opens by stating its scope: what the
-discipline concerns. It then has four sections, in this order:
+Each technique is one document of the user documentation, titled with
+the technique's name. It opens by stating its scope: what the technique
+concerns. It then has four sections, in this order:
 
-1. Instructions: the discipline itself, in imperatives addressed to
+1. Instructions: the technique itself, in imperatives addressed to
    whoever applies it, as prose or as numbered steps.
-2. Application: who applies the discipline, a person, a coding agent or
+2. Application: who applies the technique, a person, a coding agent or
    both, and at which moments.
-3. Rationale: why the discipline's form is as it is.
+3. Rationale: why the technique's form is as it is.
 4. Sources: as for a practice.

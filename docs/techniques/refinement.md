@@ -1,6 +1,6 @@
 # Refinement
 
-This discipline concerns bringing work closer to its intent, once it has
+This technique concerns bringing work closer to its intent, once it has
 been made. Its image is the sculptor Unkei carving temple guardians, as
 Natsume Sōseki tells it: he does not make the figures, but digs out the
 figures already in the wood. Source: Natsume Sōseki, _Ten Nights of
@@ -21,7 +21,7 @@ word against another.
 
 ## Application
 
-A coding agent applies this discipline after each step that generates or
+A coding agent applies this technique after each step that generates or
 rewrites work, such as a draft or a change, and whenever a person asks
 it to refine.
 
@@ -31,7 +31,7 @@ A coding agent counts its work done once it is plausible, adds rather
 than removes, and does not know when to stop. Looking back names what
 does not yet fit. Perfection cannot be reached, so the looking back
 always finds something, and the decision to stop is what ends the
-discipline. One considered change at a time keeps the work from being
+technique. One considered change at a time keeps the work from being
 rewritten whole. Telling the person what was left keeps them in the
 rhythm of the work.
 
