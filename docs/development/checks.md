@@ -8,7 +8,8 @@ Igata's automated checks are the hooks defined in
 Every check runs at two moments:
 
 - on each commit, over the files that the commit changes. The hooks are
-  installed with `uvx pre-commit install`.
+  installed with `uvx pre-commit install`, which is a step of the boot
+  sequence in `AGENTS.md`.
 - in continuous integration, over every file, on every pull request and
   every push to main. `.github/workflows/checks.yml` defines this.
 
