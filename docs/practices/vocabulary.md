@@ -17,7 +17,11 @@ for them.
 
 The vocabulary may state the relations between its concepts and the
 rules that hold of them. An entry may refer to a definition elsewhere in
-the project, which is then authoritative.
+the project, which is then authoritative. The vocabulary may also refer
+as a whole to a document that defines some of the project's concepts, if
+that document marks each term where it defines it. The document's
+definitions are then authoritative, and its terms need no entries of
+their own.
 
 ## Recommendations
 
