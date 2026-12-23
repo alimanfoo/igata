@@ -8,8 +8,8 @@ change.
 1. Add checks that suit the type of project, following current best
    practice for that type.
 2. Add mechanisms that prevent the checks from being bypassed.
-3. Maintain one document, which states each check, with where it is
-   defined and when it runs, and each mechanism that prevents bypass.
+3. Maintain one document, which states where the checks are defined,
+   when they run, and what prevents them from being bypassed.
 
 ## Recommendations
 
@@ -29,8 +29,8 @@ lets it go. A rule that a machine checks holds in every session, and
 leaves review free for what no machine can check. A coding agent that
 meets a failing check may go round it to finish its work. An instruction
 not to is one more rule to remember; a mechanism holds without being
-remembered. The document shows people and coding agents what is checked,
-and so what is not.
+remembered. The document leads people and coding agents to what is
+checked, and so to what is not.
 
 ## Sources
 
