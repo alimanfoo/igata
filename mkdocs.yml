@@ -1,0 +1,64 @@
+# Zensical builds the site from this file, which it shares with MkDocs.
+site_name: Igata
+site_description: A framework for people and coding agents to work together.
+site_url: https://alimanfoo.github.io/igata/
+repo_url: https://github.com/alimanfoo/igata
+repo_name: alimanfoo/igata
+edit_uri: ""
+
+theme:
+  name: material
+  font:
+    text: Source Serif 4
+    code: Source Code Pro
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+  features:
+    - navigation.indexes
+    - navigation.sections
+    - navigation.tabs
+
+extra:
+  generator: false
+
+extra_css:
+  - stylesheets/igata.css
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+nav:
+  - User documentation:
+      - index.md
+      - Practices:
+          - practices/practices.md
+          - practices/documentation.md
+          - practices/purpose.md
+          - practices/product.md
+          - practices/behaviour.md
+          - practices/principles.md
+          - practices/vocabulary.md
+          - practices/agent-boot-sequence.md
+          - practices/release.md
+          - practices/changelog.md
+      - Techniques:
+          - techniques/meditation-on-principles.md
+          - techniques/one-piece-flow.md
+          - techniques/refinement.md
+      - changelog.md
+  - Developer documentation:
+      - development/index.md
+      - development/practices.md
+      - development/documentation.md
+      - development/purpose.md
+      - development/product.md
+      - development/behaviour.md
+      - development/principles.md
+      - development/vocabulary.md
+      - development/release.md

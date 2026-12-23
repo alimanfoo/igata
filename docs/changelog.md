@@ -9,12 +9,16 @@ What has changed in each release of Igata.
 - The Agent boot sequence practice, for the steps that ground a coding
   agent in a project, at the start of each session and after its context
   is compacted.
+- A documentation site, at <https://alimanfoo.github.io/igata/>, which
+  shows the latest release.
 
 ### Changed
 
 - Disciplines are now called techniques, and have moved to
   `docs/techniques/`. Their instructions are unchanged. Links to them on
   main have changed; links at a release tag still work.
+- The first page of the documentation says what Igata is, and what
+  practices and techniques are.
 
 ### Removed
 
