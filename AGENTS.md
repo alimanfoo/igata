@@ -1,6 +1,6 @@
 # Working on Igata
 
-## Agent boot sequence
+## Boot sequence
 
 At the start of each session, before you answer anyone or do any work,
 take these steps:
