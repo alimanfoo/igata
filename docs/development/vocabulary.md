@@ -52,6 +52,10 @@ An automated verification of a change, which passes or fails.
 A run of a product, or of part of it, that shows whether it behaves as
 expected.
 
+## quality metric
+
+A measure of how far a product has a property that makes it good.
+
 ## purpose
 
 The problem that a project addresses, and what it is to achieve. Its

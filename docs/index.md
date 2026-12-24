@@ -25,6 +25,7 @@ poets compose one poem.
 - [Keep a Changelog](practices/keep-a-changelog.md)
 - [Add Automated Checks](practices/add-automated-checks.md)
 - [Test Your Product](practices/test-your-product.md)
+- [Measure Quality](practices/measure-quality.md)
 
 ## Techniques
 

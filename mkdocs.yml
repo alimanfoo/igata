@@ -50,6 +50,7 @@ nav:
           - practices/keep-a-changelog.md
           - practices/add-automated-checks.md
           - practices/test-your-product.md
+          - practices/measure-quality.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md
