@@ -13,6 +13,10 @@ Every check runs at two moments:
 - in continuous integration, over every file, on every pull request and
   every push to main. `.github/workflows/checks.yml` defines this.
 
+One hook, `uncoded`, also updates the navigation index. It runs on every
+commit, whichever files the commit changes, and fails when it has to
+update the skill files that uncoded generates.
+
 `uvx pre-commit run --all-files` runs them manually, over every file.
 
 ## What prevents bypass

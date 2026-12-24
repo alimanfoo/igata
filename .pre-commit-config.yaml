@@ -49,6 +49,15 @@ repos:
         language: node
         additional_dependencies: ["prettier@3.8.1"]
         files: \.md$
+        # uncoded generates these skills in a layout of its own.
+        exclude: ^\.(claude|agents)/skills/uncoded-
+      # This runs after prettier, which can change the files that it indexes.
+      - id: uncoded
+        name: update the navigation index
+        entry: uv run uncoded sync
+        language: system
+        always_run: true
+        pass_filenames: false
       - id: remark-validate-links
         name: validate markdown links
         entry: remark --frail --quiet --no-stdout
