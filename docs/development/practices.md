@@ -70,12 +70,6 @@ defined, when they run, and what prevents them from being bypassed. It
 follows the [Add Automated Checks](../practices/add-automated-checks.md)
 practice.
 
-## Test Your Product
-
-[testing.md](testing.md) states each kind of test that Igata has, what
-it establishes, and when and how it is run. It follows the
-[Test Your Product](../practices/test-your-product.md) practice.
-
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
