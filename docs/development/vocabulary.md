@@ -148,9 +148,8 @@ Source: ISO/IEC/IEEE 12207:2017, release.
 
 ## public interface
 
-The features and properties of a product that the project commits to
-keep backward compatible, except in a release whose version number shows
-a breaking change.
+The features and properties of a product that the project declares its
+users can rely on. Source: Semantic Versioning 2.0.0, public API.
 
 ## changelog
 

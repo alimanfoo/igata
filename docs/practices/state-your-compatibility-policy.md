@@ -5,9 +5,8 @@ from one release to the next.
 
 ## Requirements
 
-1. Maintain one document, which defines the product's public interface:
-   the features and properties that the project commits to keep backward
-   compatible.
+1. Maintain one document, which declares the product's public interface:
+   the features and properties that its users can rely on.
 2. In the document, state which changes to the public interface are
    breaking changes, and how the changes in a release determine its
    version number.
@@ -20,8 +19,8 @@ from one release to the next.
 
 ## Rationale
 
-A coding agent sees what a product does, but not what the project has
-committed to keep compatible. It may make a breaking change without
+A coding agent sees what a product does, but not which of its features
+and properties are public. It may make a breaking change without
 noticing, or preserve implementation details for backward compatibility
 that nobody needs. The document tells it which changes are breaking, and
 tells users what they can rely on and what a version number means.
