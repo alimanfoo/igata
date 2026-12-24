@@ -14,8 +14,8 @@ from one release to the next.
 ## Recommendations
 
 1. Keep the document at `docs/compatibility.md`.
-2. In the document, state what is not part of the public interface,
-   where a user might assume that it is.
+2. In the document, state notable exclusions from the public interface,
+   such as the wording of messages.
 
 ## Rationale
 
