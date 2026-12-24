@@ -11,9 +11,10 @@ project's code and documentation.
 
 ## Recommendations
 
-1. Generate the index with an automated tool, such as uncoded.
-2. Give the direction to consult the index in `AGENTS.md`, or its
-   equivalent.
+1. Generate the index with an automated tool, such as
+   [uncoded](https://alimanfoo.github.io/uncoded/).
+2. In `AGENTS.md`, or its equivalent, direct coding agents to consult
+   the index.
 3. When the project has an agent boot sequence, include among its steps
    updating the index, and loading any instructions, skills or tools
    needed to use it.
