@@ -52,6 +52,11 @@ An automated verification of a change, which passes or fails.
 A run of a product, or of part of it, that shows whether it behaves as
 expected.
 
+## quality metric
+
+A quantitative measure of the degree to which a product possesses a
+given quality attribute. Source: ISO/IEC/IEEE 24765, quality metric.
+
 ## purpose
 
 The problem that a project addresses, and what it is to achieve. Its

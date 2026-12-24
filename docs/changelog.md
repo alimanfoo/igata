@@ -2,6 +2,13 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Added
+
+- The Measure Quality practice, for the quality metrics of a project's
+  product, their targets, and how and when they are measured.
+
 ## 0.5.0 - 2026-12-23
 
 ### Added
