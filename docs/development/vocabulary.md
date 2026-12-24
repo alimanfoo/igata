@@ -28,6 +28,11 @@ A thing made for use, such as a piece of software or a set of practices.
 
 What a product does, as its users see it.
 
+## architecture
+
+The structure of a product: its components, and the relationships
+between them.
+
 ## defect
 
 An imperfection or deficiency in a product, by which it fails to meet

@@ -8,6 +8,8 @@ What has changed in each release of Igata.
 
 - The Measure Quality practice, for the quality metrics of a project's
   product, their targets, and how and when they are measured.
+- The Document Your Architecture practice, for the components of a
+  project's product, and the relationships between them.
 
 ### Changed
 

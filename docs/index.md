@@ -26,6 +26,7 @@ poets compose one poem.
 - [Add Automated Checks](practices/add-automated-checks.md)
 - [Test Your Product](practices/test-your-product.md)
 - [Measure Quality](practices/measure-quality.md)
+- [Document Your Architecture](practices/document-your-architecture.md)
 
 ## Techniques
 
