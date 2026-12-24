@@ -41,11 +41,12 @@ Source: Yan Fu, preface to _Tianyanlun_, 1898.
 ## Register
 
 All of Igata's documentation, user and developer alike, is written in
-one register: 静寂 _seijaku_, tranquillity. It is quiet and calm, plain
-and exact, without emphasis, and speaks directly to its reader. Its aim
-is 渋い _shibui_: quiet beauty, which shows its depth slowly. Where an
-image from Japanese tradition guides a concept, it follows the
-definition, briefly, with its source where it has one.
+one register: 静寂 _seijaku_, tranquillity. It is quiet, calm and exact,
+without emphasis, and speaks directly to its reader. Where a field has
+an established term or phrase, it uses that rather than a plainer
+paraphrase. Its aim is 渋い _shibui_: quiet beauty, which shows its
+depth slowly. Where an image from Japanese tradition guides a concept,
+it follows the definition, briefly, with its source where it has one.
 
 ## Form of a practice
 
