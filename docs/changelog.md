@@ -6,8 +6,8 @@ What has changed in each release of Igata.
 
 ### Added
 
-- The Measure Quality practice, for the metrics of a product's quality,
-  how and when each is measured, and its target.
+- The Measure Quality practice, for the quality metrics of a project's
+  product, their targets, and how and when they are measured.
 
 ## 0.5.0 - 2026-12-23
 
