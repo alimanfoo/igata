@@ -21,18 +21,19 @@ change.
    installing the checks that run on every commit.
 4. Protect the main branch, so that a change can be merged only when its
    checks pass.
-5. When review misses a rule repeatedly, and a machine can check it, add
-   a check for it.
+5. When review repeatedly misses violations of a rule that can be
+   checked automatically, add a check for it.
 
 ## Rationale
 
-A rule that a coding agent must remember is broken whenever its context
-lets it go. A rule that a machine checks holds in every session, and
-leaves review free for what no machine can check. A coding agent that
-meets a failing check may go round it to finish its work. An instruction
-not to is one more rule to remember; a mechanism holds without being
-remembered. The document tells people and coding agents where to see
-what is checked, and so what is left to review.
+A rule that a coding agent must remember is easily broken once it drops
+out of the agent's context. A rule that is checked automatically is
+enforced in every session, and leaves review free for what cannot be
+automated. A coding agent that meets a failing check may bypass it to
+finish its work. An instruction not to is one more rule to remember; a
+mechanism enforces the rule without being remembered. The document tells
+people and coding agents where to see what is checked, and so what is
+left to review.
 
 ## Sources
 

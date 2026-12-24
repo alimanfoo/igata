@@ -2,10 +2,10 @@
 
 A release of Igata is a GitHub release, which creates its tag.
 
-1. Choose the version. While Igata is at 0.x, raise the minor number
-   when the release adds, removes, renumbers or changes the meaning of a
-   requirement, recommendation or technique. Raise the patch number for
-   any other change.
+1. Choose the version number. While Igata is at 0.x, increment the minor
+   version when the release adds, removes, renumbers or changes the
+   meaning of a requirement, recommendation or technique. Increment the
+   patch version for any other change.
 2. In one pull request, complete the changelog's record of the changes
    since the last release, then put them under the release's version and
    date. Merging the pull request is the decision to make the release.
