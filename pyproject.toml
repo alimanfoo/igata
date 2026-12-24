@@ -1,0 +1,14 @@
+# Igata has no code of its own. This file is for uncoded, which generates the
+# navigation index. uv requires a version, and this one is a placeholder.
+[project]
+name = "igata"
+version = "0"
+requires-python = ">=3.12"
+
+[tool.uncoded]
+doc-roots = ["README.md", "AGENTS.md", "docs"]
+
+[dependency-groups]
+dev = [
+    "uncoded>=8.0.0",
+]

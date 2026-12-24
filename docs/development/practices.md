@@ -70,6 +70,13 @@ defined, when they run, and what prevents them from being bypassed. It
 follows the [Add Automated Checks](../practices/add-automated-checks.md)
 practice.
 
+## Keep a Navigation Index
+
+uncoded generates an index of Igata's documentation, which `AGENTS.md`
+directs coding agents to use. It follows the
+[Keep a Navigation Index](../practices/keep-a-navigation-index.md)
+practice.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
