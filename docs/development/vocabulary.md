@@ -146,6 +146,11 @@ project takes a practice.
 A version of a project's product that is made available to its users.
 Source: ISO/IEC/IEEE 12207:2017, release.
 
+## public interface
+
+The features and properties of a product that the project declares its
+users can rely on. Source: Semantic Versioning 2.0.0, public API.
+
 ## changelog
 
 The document that records, for each release, each change that a
