@@ -27,6 +27,7 @@ poets compose one poem.
 - [Test Your Product](practices/test-your-product.md)
 - [Measure Quality](practices/measure-quality.md)
 - [Document Your Architecture](practices/document-your-architecture.md)
+- [State Your Compatibility Policy](practices/state-your-compatibility-policy.md)
 
 ## Techniques
 

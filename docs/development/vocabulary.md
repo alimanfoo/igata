@@ -146,6 +146,10 @@ project takes a practice.
 A version of a project's product that is made available to its users.
 Source: ISO/IEC/IEEE 12207:2017, release.
 
+## public interface
+
+What the users of a product can rely on from one release to the next.
+
 ## changelog
 
 The document that records, for each release, each change that a

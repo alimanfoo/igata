@@ -10,6 +10,8 @@ This practice concerns how a project makes a release of its product.
 3. When the project keeps a changelog, complete its record of the
    changes that the release includes, then put them under the release's
    version and date.
+4. When the project states a compatibility policy, choose each release's
+   version number according to it.
 
 ## Recommendations
 

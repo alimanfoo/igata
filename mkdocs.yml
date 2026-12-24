@@ -52,6 +52,7 @@ nav:
           - practices/test-your-product.md
           - practices/measure-quality.md
           - practices/document-your-architecture.md
+          - practices/state-your-compatibility-policy.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md

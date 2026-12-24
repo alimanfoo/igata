@@ -10,6 +10,8 @@ What has changed in each release of Igata.
   product, their targets, and how and when they are measured.
 - The Document Your Architecture practice, for the components of a
   project's product, and the relationships between them.
+- The State Your Compatibility Policy practice, for what the users of a
+  project's product can rely on from one release to the next.
 
 ### Changed
 
@@ -21,6 +23,8 @@ What has changed in each release of Igata.
   the work again, and it stops only when no change would give more than
   it takes away. Links to it on main have changed; links at a release
   tag still work.
+- The Document Your Release Process practice gains requirement 4, for
+  projects that state a compatibility policy.
 
 ## 0.5.0 - 2026-12-23
 
