@@ -35,6 +35,6 @@ is 技 _waza_, such as a throw in judo, made when the opening comes.
 
 - [Meditation on principles](techniques/meditation-on-principles.md)
 - [One-piece flow](techniques/one-piece-flow.md)
-- [Refinement](techniques/refinement.md)
+- [Reflection](techniques/reflection.md)
 
 The [changelog](changelog.md) says what has changed in each release.
