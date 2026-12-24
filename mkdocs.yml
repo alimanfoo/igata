@@ -53,6 +53,7 @@ nav:
           - practices/measure-quality.md
           - practices/document-your-architecture.md
           - practices/state-your-compatibility-policy.md
+          - practices/keep-a-navigation-index.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md

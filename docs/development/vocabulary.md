@@ -151,6 +151,11 @@ Source: ISO/IEC/IEEE 12207:2017, release.
 The features and properties of a product that the project declares its
 users can rely on. Source: Semantic Versioning 2.0.0, public API.
 
+## navigation index
+
+A structured list of what a repository contains, from which a coding
+agent finds what a task concerns.
+
 ## changelog
 
 The document that records, for each release, each change that a
