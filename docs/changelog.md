@@ -12,6 +12,8 @@ What has changed in each release of Igata.
   project's product, and the relationships between them.
 - The State Your Compatibility Policy practice, for what the users of a
   project's product can rely on from one release to the next.
+- The Keep a Navigation Index practice, for the index that coding agents
+  use to navigate a project's code and documentation.
 
 ### Changed
 
