@@ -61,7 +61,7 @@ order:
 1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
 2. Recommendations: numbered, each an imperative.
-3. Rationale: why the practice's form is as it is.
+3. Rationale: the reasons for the practice's form.
 4. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.
 
@@ -75,5 +75,5 @@ concerns. It then has four sections, in this order:
    whoever applies it, as prose or as numbered steps.
 2. Application: who applies the technique, a person, a coding agent or
    both, and at which moments.
-3. Rationale: why the technique's form is as it is.
+3. Rationale: the reasons for the technique's form.
 4. Sources: as for a practice.

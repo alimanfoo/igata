@@ -14,9 +14,10 @@ This practice concerns the statement of what a project's product is.
 
 ## Rationale
 
-A coding agent sees the whole repository, and cannot tell from it what
-is made for use and what supports the making. Without the document, a
-coding agent treats scaffolding as product, or product as scaffolding.
+A coding agent sees the whole repository, and cannot tell from it which
+parts are the product and which support its development. Without the
+document, a coding agent treats scaffolding as product, or product as
+scaffolding.
 
 ## Sources
 

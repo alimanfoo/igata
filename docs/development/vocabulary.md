@@ -5,8 +5,8 @@ ISO/IEC Directives, Part 2.
 
 ## coding agent
 
-A language model and the program that runs it, which together do a
-project's work, such as Claude Code or Codex.
+A language model and the agent harness that runs it, which together
+carry out a project's work, such as Claude Code or Codex.
 
 ## session
 
@@ -30,8 +30,8 @@ What a product does, as its users see it.
 
 ## defect
 
-A flaw in a product, by which it does not do what is stated of it.
-Source: ISO/IEC/IEEE 24765:2017, defect.
+An imperfection or deficiency in a product, by which it fails to meet
+its specification. Source: the PMBOK Guide, defect.
 
 ## project
 
@@ -49,8 +49,9 @@ An automated verification of a change, which passes or fails.
 
 ## test
 
-A run of a product, or of part of it, that shows whether it behaves as
-expected.
+An execution of a product, or of one of its components, under specified
+conditions, to evaluate whether it behaves as expected. Source:
+ISO/IEC/IEEE 24765, test.
 
 ## quality metric
 
@@ -117,7 +118,7 @@ along which the stone is worked.
 
 ## rationale
 
-Why the form of a practice or technique is as it is. Its image is 理合
+The reasons for the form of a practice or technique. Its image is 理合
 _riai_, the fitting of a form to its principle.
 
 ## adopt
@@ -137,8 +138,8 @@ project takes a practice.
 
 ## release
 
-A state of a project's product, made available to its users under a
-version.
+A version of a project's product that is made available to its users.
+Source: ISO/IEC/IEEE 12207:2017, release.
 
 ## changelog
 

@@ -18,10 +18,9 @@ Behaviour that the document does not describe may change without notice.
 1. Keep the document at `docs/development/behaviour.md`.
 2. Describe each behaviour as a story or a use case: what users do and
    see, in the order it happens, and what they have at the end. Leave
-   out how the product works inside.
-3. Beside normal use, describe the errors that users make and the faults
-   outside the product that are expected, and what the product does in
-   each.
+   out implementation details.
+3. Besides normal use, describe the user errors and external faults that
+   are expected, and how the product handles each.
 4. Give each behaviour its own heading, so that an issue or a change can
    cite it.
 
