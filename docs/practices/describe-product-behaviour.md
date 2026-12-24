@@ -11,10 +11,6 @@ to have, as its users see it.
 3. Treat behaviour of the product that contradicts the document as a
    defect.
 
-Behaviour that the document does not describe may change without notice,
-unless it is part of the public interface that the project's
-compatibility policy defines.
-
 ## Recommendations
 
 1. Keep the document at `docs/development/behaviour.md`.
