@@ -26,14 +26,14 @@ change.
 
 ## Rationale
 
-A rule that a coding agent must remember is broken once it drops out of
-the agent's context. A rule that is checked automatically is enforced in
-every session, and leaves review free for what cannot be automated. A
-coding agent that meets a failing check may bypass it to finish its
-work. An instruction not to is one more rule to remember; a mechanism
-enforces the rule without being remembered. The document tells people
-and coding agents where to see what is checked, and so what is left to
-review.
+A rule that a coding agent must remember is easily broken once it drops
+out of the agent's context. A rule that is checked automatically is
+enforced in every session, and leaves review free for what cannot be
+automated. A coding agent that meets a failing check may bypass it to
+finish its work. An instruction not to is one more rule to remember; a
+mechanism enforces the rule without being remembered. The document tells
+people and coding agents where to see what is checked, and so what is
+left to review.
 
 ## Sources
 
