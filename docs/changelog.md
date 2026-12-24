@@ -25,6 +25,9 @@ What has changed in each release of Igata.
   tag still work.
 - The Document Your Release Process practice gains requirement 4, for
   projects that state a compatibility policy.
+- The Describe Product Behaviour practice no longer lets behaviour
+  change without notice when it is part of the public interface that the
+  project's compatibility policy defines.
 
 ## 0.5.0 - 2026-12-23
 
