@@ -54,7 +54,8 @@ expected.
 
 ## quality metric
 
-A measure of how far a product has a property that makes it good.
+A quantitative measure of the degree to which a product possesses a
+given quality attribute. Source: ISO/IEC/IEEE 24765, quality metric.
 
 ## purpose
 

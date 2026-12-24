@@ -23,9 +23,9 @@ measured.
 A coding agent counts its work done once it is plausible. Without a
 stated target, what is good enough is each session's own taste. Without
 a stated way to measure, each session measures in its own way, and its
-measurements cannot be compared with the last. Review sees one change at
-a time, and small departures gather between changes, each too slight to
-remark on. A measurement sees the product after they have gathered.
+measurements cannot be compared with the last. Review considers one
+change at a time, and small regressions accumulate across changes, each
+too minor to raise. Regular measurement reveals their cumulative effect.
 
 ## Sources
 
