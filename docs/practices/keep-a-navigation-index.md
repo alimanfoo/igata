@@ -1,7 +1,7 @@
 # Keep a Navigation Index
 
-This practice concerns a navigation index of a project's code and
-documentation, from which coding agents find what a task concerns.
+This practice concerns the index that coding agents use to navigate a
+project's code and documentation.
 
 ## Requirements
 

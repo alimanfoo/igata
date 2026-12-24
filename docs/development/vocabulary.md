@@ -153,8 +153,8 @@ users can rely on. Source: Semantic Versioning 2.0.0, public API.
 
 ## navigation index
 
-A structured list of what a repository contains, from which a coding
-agent finds what a task concerns.
+An index of a project's code and documentation, which coding agents use
+to find what is relevant to a task.
 
 ## changelog
 
