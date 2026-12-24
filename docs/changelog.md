@@ -15,6 +15,12 @@ What has changed in each release of Igata.
 
 - The practices use established technical terms where they had
   paraphrased them. No requirement or recommendation changes in meaning.
+- The Refinement technique is now called Reflection, and has moved to
+  `docs/techniques/reflection.md`. Its instructions now say plainly that
+  it repeats: after each change, the agent looks back at the whole of
+  the work again, and it stops only when no change would give more than
+  it takes away. Links to it on main have changed; links at a release
+  tag still work.
 
 ## 0.5.0 - 2026-12-23
 
