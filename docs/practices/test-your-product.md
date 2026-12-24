@@ -29,11 +29,11 @@ proof that the product works. It cannot tell from the tests alone what
 each kind establishes, or which kinds are run only before a release. The
 document tells it.
 
-A behaviour emerges from the interaction of components, so no single
-test demonstrates it. A coding agent readily tests each component in
-isolation, with test doubles in place of its dependencies, but each test
-double encodes the agent's own assumptions about the dependency. Every
-test can then pass while the behaviour is broken.
+A behaviour emerges from the interaction of components, so testing each
+in isolation does not demonstrate it. A coding agent readily relies on
+such tests, with test doubles in place of each component's dependencies,
+but each test double encodes the agent's own assumptions about the
+dependency. Every test can then pass while the behaviour is broken.
 
 Complete coverage leaves no gap to argue over, though it shows only that
 the code was executed, not that a test would detect a fault in it.
