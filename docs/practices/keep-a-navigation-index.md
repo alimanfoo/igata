@@ -13,9 +13,7 @@ project's code and documentation.
 
 1. Generate the index with an automated tool, such as
    [uncoded](https://alimanfoo.github.io/uncoded/).
-2. In `AGENTS.md`, or its equivalent, include or refer to instructions
-   for using and updating the index.
-3. When the project has an agent boot sequence, include steps to update
+2. When the project has an agent boot sequence, include steps to update
    the index, and to load any instructions, skills or tools needed to
    use it.
 
