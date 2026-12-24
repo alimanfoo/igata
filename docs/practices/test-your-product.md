@@ -31,9 +31,9 @@ document tells it.
 
 A behaviour emerges from the interaction of components, so no single
 test demonstrates it. A coding agent readily tests each component in
-isolation, with mocks in place of its dependencies, but each mock
-encodes the agent's own assumptions about the dependency. Every test can
-then pass while the behaviour is broken.
+isolation, with test doubles in place of its dependencies, but each test
+double encodes the agent's own assumptions about the dependency. Every
+test can then pass while the behaviour is broken.
 
 Complete coverage leaves no gap to argue over, though it shows only that
 the code was executed, not that a test would detect a fault in it.
