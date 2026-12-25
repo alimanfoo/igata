@@ -79,12 +79,11 @@ practice.
 
 ## Make Changes Visible
 
-Each change to Igata begins with an open issue, and is made through a
-pull request, as the
-[Make Changes Visible](../practices/make-changes-visible.md) practice
-asks. Two kinds of change need no issue: trivial corrections, such as a
-typing error or a broken link, and releases. The ruleset that protects
-main is described in [checks.md](checks.md#what-prevents-bypass).
+Igata begins each change with an open issue, except for releases and
+trivial corrections, such as a typing error or a broken link. It makes
+every change through a pull request, as the ruleset described in
+[checks.md](checks.md#what-prevents-bypass) requires. It follows the
+[Make Changes Visible](../practices/make-changes-visible.md) practice.
 
 ## Growth
 
