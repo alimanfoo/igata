@@ -21,7 +21,8 @@ compacted.
 
 A coding agent begins each session with only what its context and the
 repository give it. Without stated steps, it begins from whatever it
-happens to read. Compaction replaces what it read with a summary.
+happens to read. After a compaction, it works from its own summary of
+the project's documents, not from the documents themselves.
 
 ## Sources
 
