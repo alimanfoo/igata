@@ -22,6 +22,11 @@ would notice.
 
 ## Rationale
 
+When a product has a new release, its users need to know what has
+changed for them, so that they can decide whether to take it, and what
+to do if they do. The commit history records every change, in the terms
+of those who made it, and does not say which ones users would notice.
+
 A coding agent makes more changes than a person reads. If a change is
 not recorded when it is made, it is reconstructed from the history at
 the release, and what users would notice is partly lost.
