@@ -22,10 +22,10 @@ would notice.
 
 ## Rationale
 
-A coding agent makes more changes than a person reads. A change recorded
-when it is made is recorded by whoever knows what changed, while they
-know it. Left to the release, it is reconstructed from the history, and
-what users would notice is partly lost.
+When a product has a new release, its users need to know what has
+changed for them, so that they can decide whether to take it, and what
+to do if they do. The commit history records every change, in the terms
+of those who made it, and does not say which ones users would notice.
 
 ## Sources
 

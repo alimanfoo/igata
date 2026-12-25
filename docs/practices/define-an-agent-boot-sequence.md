@@ -14,18 +14,15 @@ compacted.
 ## Recommendations
 
 1. State the steps in `AGENTS.md`, or its equivalent.
-2. Include among the steps reading the maintained developer
-   documentation in full.
+2. Include a step to read the maintained developer documentation in
+   full.
 
 ## Rationale
 
 A coding agent begins each session with only what its context and the
 repository give it. Without stated steps, it begins from whatever it
-happens to read. Compaction replaces what it read with a summary, so
-after a compaction it works from its own summary of the project's
-documents, not from the documents themselves. Stated steps ground every
-session in the same way, and taken again after a compaction, they
-replace the summary with the documents.
+happens to read. After a compaction, it works from its own summary of
+the project's documents, not from the documents themselves.
 
 ## Sources
 

@@ -30,8 +30,7 @@ apply to them.
 
 A reader, person or agent, knows at once whether a document is meant for
 them and how to read it, and can trust a maintained document to describe
-the project as it is. A writer knows where a new document belongs, how
-to write it, and what a change must correct.
+the project as it is.
 
 ## Sources
 

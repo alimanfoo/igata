@@ -2,8 +2,8 @@
 
 Every change to Igata follows these practices. This document is Igata's
 [statement of practices](../practices/state-your-development-practices.md).
-It takes each practice that it lists as the practice stands at the same
-commit, and adopts it with each of its recommendations.
+Igata takes each practice listed here as it stands at the same commit,
+and adopts it with all of its recommendations.
 
 ## Define Documentation Conventions
 
