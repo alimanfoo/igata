@@ -25,11 +25,10 @@ its users see it.
 ## Rationale
 
 A coding agent sees what a product does, not what it is meant to do, and
-cannot tell an intended behaviour from an accident of the code. The
-document tells the agent what is meant, and a story is the form that
-people and agents both read most easily. A coding agent that is told
-which errors and faults are expected handles those, and does not guard
-against every failure it can imagine.
+cannot tell an intended behaviour from an accident of the code. Unless
+it is told which errors and faults are expected, it guards against every
+failure it can imagine. A story is the form that people and agents both
+read most easily.
 
 ## Sources
 
