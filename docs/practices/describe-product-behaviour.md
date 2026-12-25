@@ -1,12 +1,12 @@
 # Describe Product Behaviour
 
-This practice concerns the behaviour that a project intends its product
-to have, as its users see it.
+This practice concerns the intended behaviour of a project's product, as
+its users see it.
 
 ## Requirements
 
-1. Describe, in one document, the behaviour that the project intends its
-   product to have, from the point of view of its users.
+1. Describe the product's intended behaviour in one document, from the
+   point of view of its users.
 2. Maintain the document.
 3. Treat behaviour of the product that contradicts the document as a
    defect.
@@ -26,10 +26,10 @@ to have, as its users see it.
 
 A coding agent sees what a product does, not what it is meant to do, and
 cannot tell an intended behaviour from an accident of the code. The
-document tells it what is meant, and a story tells it in the form that
-people and agents both read most easily. Told which errors and faults
-are expected, it handles those, and does not guard against every failure
-it can imagine.
+document tells the agent what is meant, and a story is the form that
+people and agents both read most easily. A coding agent that is told
+which errors and faults are expected handles those, and does not guard
+against every failure it can imagine.
 
 ## Sources
 

@@ -7,9 +7,10 @@ follows.
 
 1. Keep one statement of practices, which lists each practice that the
    project follows, and links to each document that a practice requires.
-2. In the statement, for each practice taken from a reference, link to
-   it, identify the reference and its version, and say whether the
-   project adopts it, or adapts it, with each change and its reason.
+2. In the statement, link to each practice taken from a reference,
+   identify the reference and its version, and say whether the project
+   adopts the practice or adapts it. Where the project adapts a
+   practice, state each change and its reason.
 3. In the statement, state each other practice, or link to where the
    project states it.
 

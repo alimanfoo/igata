@@ -19,6 +19,10 @@ What has changed in each release of Igata.
 
 - The practices use established technical terms where they had
   paraphrased them. No requirement or recommendation changes in meaning.
+- Four practices are reworded in places, so that their sentences read
+  more naturally: State Your Development Practices, Describe Product
+  Behaviour, Add Automated Checks and Define an Agent Boot Sequence. No
+  requirement or recommendation changes in meaning or number.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say plainly that
   it repeats: after each change, the agent looks back at the whole of

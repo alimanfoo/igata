@@ -14,8 +14,8 @@ compacted.
 ## Recommendations
 
 1. State the steps in `AGENTS.md`, or its equivalent.
-2. Include among the steps reading the maintained developer
-   documentation in full.
+2. Include a step to read the maintained developer documentation in
+   full.
 
 ## Rationale
 
