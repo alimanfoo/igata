@@ -29,6 +29,7 @@ poets compose one poem.
 - [Document Your Architecture](practices/document-your-architecture.md)
 - [State Your Compatibility Policy](practices/state-your-compatibility-policy.md)
 - [Keep a Navigation Index](practices/keep-a-navigation-index.md)
+- [Make Changes Visible](practices/make-changes-visible.md)
 
 ## Techniques
 
