@@ -33,9 +33,10 @@ What has changed in each release of Igata.
   coding agents do so at once in one clone, pre-commit can be left
   refusing every commit.
 - The Define an Agent Boot Sequence practice now lets a project leave
-  out of the reading a document that only one task needs, if the coding
-  agent is directed to read it before that task. A project that adapted
-  the recommendation for this reason may now be able to adopt it.
+  out of its boot sequence a document that only one task needs, if the
+  coding agent is directed to read it before that task. A project that
+  adapted the recommendation for this reason may now be able to adopt
+  it.
 - The Describe Product Behaviour practice no longer says that behaviour
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release

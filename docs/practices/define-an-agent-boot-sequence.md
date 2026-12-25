@@ -29,9 +29,9 @@ session in the same way, and taken again after a compaction, they
 replace the summary with the documents.
 
 What is read takes up context in every session, so a document that only
-one task needs can wait for that task. A document that bears on every
-task is read however long it is: a coding agent that has not read how
-the product is meant to behave may change that behaviour by accident.
+one task needs can wait for that task. Any other document is read,
+however long it is: a coding agent that has not read how the product is
+meant to behave may change that behaviour by accident.
 
 ## Sources
 
