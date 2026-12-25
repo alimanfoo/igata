@@ -15,8 +15,7 @@ compacted.
 
 1. State the steps in `AGENTS.md`, or its equivalent.
 2. Include a step to read the maintained developer documentation in
-   full. A document that only one task needs may be left out, if the
-   agent is directed to read it before that task.
+   full, except for any document that only one task needs.
 
 ## Rationale
 
@@ -24,11 +23,6 @@ A coding agent begins each session with only what its context and the
 repository give it. Without stated steps, it begins from whatever it
 happens to read. After a compaction, it works from its own summary of
 the project's documents, not from the documents themselves.
-
-Everything that a coding agent reads takes up context, and a document
-that only one task needs is wasted on the others. A document can be
-long, though, and still be needed: an agent that has not read how the
-product is meant to behave may change that behaviour by accident.
 
 ## Sources
 
