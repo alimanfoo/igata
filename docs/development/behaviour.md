@@ -19,11 +19,11 @@ practices, rather than from each session's own sense of what is right.
    whether the project adopts it or adapts it.
 3. They write the documents that the practices require, or move the
    project's existing documents to where the practices recommend.
-4. They direct readers of the developer documentation, and coding agents
-   through `AGENTS.md`, to the statement first.
+4. They direct readers of the developer documentation to the statement
+   first, and use `AGENTS.md` to direct coding agents there too.
 
-The project has one place where every session begins, and from it, each
-document that its practices require.
+The project has one place where every session begins, and it leads to
+each document that the project's practices require.
 
 ## A project adapts a practice
 

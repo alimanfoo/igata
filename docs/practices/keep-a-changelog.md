@@ -7,8 +7,7 @@ would notice.
 
 1. Keep one changelog, which records, for each release, each change that
    the project's users would notice.
-2. Record each such change in the changelog by the release that includes
-   it.
+2. Record each such change before making the release that includes it.
 
 ## Recommendations
 

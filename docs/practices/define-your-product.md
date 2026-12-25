@@ -1,6 +1,6 @@
 # Define Your Product
 
-This practice concerns the statement of what a project's product is.
+This practice concerns what a project's product is, and who uses it.
 
 ## Requirements
 

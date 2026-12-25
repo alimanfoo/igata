@@ -15,7 +15,7 @@ practice.
 ## State Your Purpose
 
 [purpose.md](purpose.md) states the problem that Igata addresses, and
-what it is to achieve. It follows the
+what it aims to achieve. It follows the
 [State Your Purpose](../practices/state-your-purpose.md) practice.
 
 ## Define Your Product
