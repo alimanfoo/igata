@@ -14,8 +14,8 @@ What has changed in each release of Igata.
   project's product can rely on from one release to the next.
 - The Keep a Navigation Index practice, for the index that coding agents
   use to navigate a project's code and documentation.
-- The Make Changes Visible practice, for the issues and pull requests
-  that show everyone working on a project what is changing, and why.
+- The Make Changes Visible practice, for raising an issue before a
+  change is started, and making the change through a pull request.
 
 ### Changed
 
