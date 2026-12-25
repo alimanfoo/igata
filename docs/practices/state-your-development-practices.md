@@ -22,7 +22,7 @@ follows.
 
 ## Rationale
 
-Whoever develops the project begins in one place, and finds from it
+Whoever develops the project begins in one place, and from there finds
 everything that applies to the project, and why.
 
 ## Sources
