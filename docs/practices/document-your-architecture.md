@@ -25,8 +25,6 @@ rest. It places code wherever it happens to be working, rather than in
 the component responsible, and adds whatever dependency is convenient.
 The code shows which dependencies exist, not which are intended, so each
 such change looks plausible, and together they erode the architecture.
-The document states the intended structure, and automated checks can
-enforce it on every change.
 
 ## Sources
 
