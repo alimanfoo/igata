@@ -27,6 +27,11 @@ What has changed in each release of Igata.
   tag still work.
 - The Document Your Release Process practice gains requirement 4, for
   projects that state a compatibility policy.
+- The Add Automated Checks practice now recommends that an agent boot
+  sequence installs the commit checks only if they are not already
+  installed. Installing them again gains nothing, and when several
+  coding agents do so at once in one clone, pre-commit can be left
+  refusing every commit.
 - The Describe Product Behaviour practice no longer says that behaviour
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
