@@ -22,10 +22,9 @@ would notice.
 
 ## Rationale
 
-A coding agent makes more changes than a person reads. A change recorded
-when it is made is recorded by whoever knows what changed, while they
-know it. Left to the release, it is reconstructed from the history, and
-what users would notice is partly lost.
+A coding agent makes more changes than a person reads. When a change is
+not recorded as it is made, the record has to be reconstructed from the
+history at the release, and what users would notice is partly lost.
 
 ## Sources
 
