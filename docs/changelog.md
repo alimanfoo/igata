@@ -24,10 +24,9 @@ What has changed in each release of Igata.
   Behaviour, Add Automated Checks and Define an Agent Boot Sequence. The
   rewording changes no requirement or recommendation in meaning or
   number.
-- The rationales of eleven practices and two techniques are shorter.
-  Each keeps what it observes, and no longer restates what the practice
-  or technique does about it. No requirement, recommendation or
-  instruction changes.
+- The rationales of nine practices, and of the One-piece flow technique,
+  no longer repeat what the practice or technique already says. No
+  requirement, recommendation or instruction changes.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say plainly that
   it repeats: after each change, the agent looks back at the whole of
