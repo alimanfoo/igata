@@ -29,9 +29,9 @@ change.
 
 A rule that a coding agent must remember is easily broken once it drops
 out of the agent's context. A coding agent that meets a failing check
-may bypass it to finish its work. An instruction not to is one more rule
-to remember. The document tells people and coding agents where to see
-what is checked, and so what is left to review.
+may bypass it to finish its work, and an instruction not to is one more
+rule to remember. The document tells people and coding agents where to
+see what is checked, and so what is left to review.
 
 ## Sources
 
