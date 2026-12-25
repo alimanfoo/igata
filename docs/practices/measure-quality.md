@@ -20,12 +20,11 @@ measured.
 
 ## Rationale
 
-A coding agent counts its work done once it is plausible. Without a
-stated target, each session applies its own judgement of what is good
-enough. Without a stated measurement method, results vary between
-sessions and cannot be compared. Review considers one change at a time,
-and small regressions accumulate across changes, each too minor to
-raise. Regular measurement reveals their cumulative effect.
+A coding agent counts its work done once it is plausible, and each
+session applies its own judgement of what is good enough. Results
+measured differently in each session cannot be compared. Review
+considers one change at a time, and small regressions accumulate across
+changes, each too minor to raise.
 
 ## Sources
 
