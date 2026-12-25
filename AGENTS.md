@@ -12,7 +12,7 @@ take these steps:
    in full, and follow it.
 3. Read each of the [techniques](docs/index.md#techniques) in full, and
    apply each at the moments it serves.
-4. Run `uvx pre-commit install`, so that the
-   [checks](docs/development/checks.md) run on each commit.
+4. If the commit hooks are not installed, run `uvx pre-commit install`,
+   so that the [checks](docs/development/checks.md) run on each commit.
 
 After your context is compacted, take the steps again before you go on.

@@ -21,8 +21,9 @@ What has changed in each release of Igata.
   paraphrased them. No requirement or recommendation changes in meaning.
 - Four practices are reworded in places, so that their sentences read
   more naturally: State Your Development Practices, Describe Product
-  Behaviour, Add Automated Checks and Define an Agent Boot Sequence. No
-  requirement or recommendation changes in meaning or number.
+  Behaviour, Add Automated Checks and Define an Agent Boot Sequence. The
+  rewording changes no requirement or recommendation in meaning or
+  number.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say plainly that
   it repeats: after each change, the agent looks back at the whole of
@@ -31,6 +32,11 @@ What has changed in each release of Igata.
   tag still work.
 - The Document Your Release Process practice gains requirement 4, for
   projects that state a compatibility policy.
+- The Add Automated Checks practice now recommends that an agent boot
+  sequence installs the commit checks only if they are not already
+  installed. Installing them again gains nothing, and when several
+  coding agents do so at once in one clone, pre-commit can be left
+  refusing every commit.
 - The Describe Product Behaviour practice no longer says that behaviour
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
