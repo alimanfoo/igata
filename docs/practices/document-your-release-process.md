@@ -23,7 +23,7 @@ This practice concerns how a project makes a release of its product.
 A release is rare enough that its steps are forgotten between releases,
 and consequential enough that a missed step reaches every user. A coding
 agent asked to make a release does what releases usually involve, not
-what this project's involve.
+what this project's releases involve.
 
 ## Sources
 
