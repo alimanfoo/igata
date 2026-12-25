@@ -21,9 +21,8 @@ project's code and documentation.
 
 A coding agent guesses names to search for, and fills the gaps from what
 it already knows. What it does not guess, it does not find, and it
-mistakes a partial picture for the whole. A navigation index shows it
-what the repository contains before it searches. The repository changes
-as the agent works, and an index that is out of date misleads it.
+mistakes a partial picture for the whole. The repository changes as the
+agent works, and an index that is out of date misleads it.
 
 ## Sources
 
