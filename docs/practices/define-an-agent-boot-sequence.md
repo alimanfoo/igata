@@ -15,7 +15,7 @@ compacted.
 
 1. State the steps in `AGENTS.md`, or its equivalent.
 2. Include a step to read the maintained developer documentation in
-   full.
+   full, except for any document that only one task needs.
 
 ## Rationale
 

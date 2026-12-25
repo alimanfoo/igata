@@ -43,6 +43,8 @@ What has changed in each release of Igata.
   installed. Installing them again gains nothing, and when several
   coding agents do so at once in one clone, pre-commit can be left
   refusing every commit.
+- The Define an Agent Boot Sequence practice no longer recommends that
+  every session reads a document that only one task needs.
 - The Describe Product Behaviour practice no longer requires that the
   behaviour is described in one document, so that a complex product can
   describe it in several. One document is now a recommendation.
