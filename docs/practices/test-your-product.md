@@ -24,6 +24,10 @@ it, or of its components, to evaluate whether it behaves as expected.
 
 ## Rationale
 
+A coding agent often changes code that it has only partly read, and may
+break behaviour elsewhere without noticing. Tests can reveal this while
+the change is being made.
+
 A coding agent runs whatever tests it finds, and takes their passing as
 proof that the product works. It cannot tell from the tests alone what
 each kind establishes, or which kinds are run only before a release. The

@@ -26,8 +26,9 @@ What has changed in each release of Igata.
   number.
 - The rationales of nine practices, and of the One-piece flow technique,
   no longer repeat what the practice or technique already says. The
-  rationale of Keep a Changelog now says why a project keeps one. No
-  requirement, recommendation or instruction changes.
+  rationale of Keep a Changelog now says why a project keeps one, and
+  that of Test Your Product why a project tests. No requirement,
+  recommendation or instruction changes.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say plainly that
   it repeats: after each change, the agent looks back at the whole of
