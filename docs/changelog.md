@@ -6,16 +6,18 @@ What has changed in each release of Igata.
 
 ### Added
 
-- The Measure Quality practice, for the quality metrics of a project's
-  product, their targets, and how and when they are measured.
-- The Document Your Architecture practice, for the components of a
-  project's product, and the relationships between them.
-- The State Your Compatibility Policy practice, for what the users of a
-  project's product can rely on from one release to the next.
-- The Keep a Navigation Index practice, for the index that coding agents
-  use to navigate a project's code and documentation.
-- The Make Changes Visible practice, for raising an issue before a
-  change is started, and making the change through a pull request.
+New practices:
+
+- Measure Quality: define quality metrics for the product, with a target
+  for each, and record the latest measurements.
+- Document Your Architecture: describe the product's components, and
+  what each depends on.
+- State Your Compatibility Policy: state what users can rely on from one
+  release to the next, and which changes are breaking changes.
+- Keep a Navigation Index: maintain an index of the code and
+  documentation, and direct coding agents to consult it.
+- Make Changes Visible: raise an issue before starting a change, and
+  make the change through a pull request.
 
 ### Changed
 
