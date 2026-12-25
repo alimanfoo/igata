@@ -80,11 +80,11 @@ practice.
 ## Make Changes Visible
 
 Before starting a change, make sure that an open issue says what is
-needed and why. A release needs no issue, and nor does a trivial
-correction, such as fixing a typing error or a broken link. Make every
-change through a pull request, and open it as a draft, as early as
-possible. In it, link to the issues that it addresses, and say which of
-them it resolves. This follows the
+needed and why. No issue is needed for a release, or to correct
+something trivial, such as a typing error or a broken link. Make every
+change through a pull request, opened as a draft as early as possible.
+Link it to the issues that it addresses, and say which of them it
+resolves. This follows the
 [Make Changes Visible](../practices/make-changes-visible.md) practice.
 
 ## Growth
