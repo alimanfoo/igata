@@ -14,6 +14,8 @@ What has changed in each release of Igata.
   project's product can rely on from one release to the next.
 - The Keep a Navigation Index practice, for the index that coding agents
   use to navigate a project's code and documentation.
+- The Make Changes Visible practice, for the issues and pull requests
+  that show everyone working on a project what is changing, and why.
 
 ### Changed
 
@@ -43,6 +45,8 @@ What has changed in each release of Igata.
   installed. Installing them again gains nothing, and when several
   coding agents do so at once in one clone, pre-commit can be left
   refusing every commit.
+- The Add Automated Checks practice now says "default branch" where it
+  said "main branch", which could be taken for a branch named `main`.
 - The Define an Agent Boot Sequence practice no longer recommends that
   every session reads a document that only one task needs.
 - The Describe Product Behaviour practice no longer requires that the

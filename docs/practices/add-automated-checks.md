@@ -20,8 +20,8 @@ change.
 3. When the project has an agent boot sequence, include a step to
    install any checks that run on every commit and are not yet
    installed.
-4. Protect the main branch, so that a change can be merged only when its
-   checks pass.
+4. Protect the default branch, so that a change can be merged only when
+   its checks pass.
 5. When review repeatedly misses violations of a rule that can be
    checked automatically, add a check for it.
 
