@@ -25,10 +25,10 @@ repository give it. Without stated steps, it begins from whatever it
 happens to read. After a compaction, it works from its own summary of
 the project's documents, not from the documents themselves.
 
-A document that only one task needs takes up context for nothing in
-every session that does other work. Length alone is no reason to leave a
-document out: a coding agent that has not read how the product is meant
-to behave may change that behaviour by accident.
+Everything that a coding agent reads takes up context, and a document
+that only one task needs is wasted on the others. A document can be
+long, though, and still be needed: an agent that has not read how the
+product is meant to behave may change that behaviour by accident.
 
 ## Sources
 
