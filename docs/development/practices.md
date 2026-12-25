@@ -77,6 +77,16 @@ directs coding agents to use. It follows the
 [Keep a Navigation Index](../practices/keep-a-navigation-index.md)
 practice.
 
+## Make Changes Visible
+
+Before starting a change, make sure that an open issue says what is
+needed and why. No issue is needed for a release, or to correct
+something trivial, such as a typing error or a broken link. Make every
+change through a pull request, opened as a draft as early as possible.
+Link it to the issues that it addresses, and say which of them it
+resolves. This follows the
+[Make Changes Visible](../practices/make-changes-visible.md) practice.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
