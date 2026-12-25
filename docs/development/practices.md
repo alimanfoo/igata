@@ -77,6 +77,15 @@ directs coding agents to use. It follows the
 [Keep a Navigation Index](../practices/keep-a-navigation-index.md)
 practice.
 
+## Make Changes Visible
+
+Each change to Igata begins with an open issue, and is made through a
+pull request, as the
+[Make Changes Visible](../practices/make-changes-visible.md) practice
+asks. Two kinds of change need no issue: trivial corrections, such as a
+typing error or a broken link, and releases. The ruleset that protects
+main is described in [checks.md](checks.md#what-prevents-bypass).
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
