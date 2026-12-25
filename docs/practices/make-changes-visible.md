@@ -26,8 +26,9 @@ trivial corrections, if it states which.
 A coding agent tends to go straight from a request to a change. The
 reason stays in its session, out of sight, and others learn of the
 change only once it is finished, when it is harder to question. If the
-need is written down first, people can question it before the work is
-done, and can find out later why the change was made.
+need is written down first, and the work is done in the open, people can
+question both while there is still time, and can find out later why the
+change was made.
 
 ## Sources
 
