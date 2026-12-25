@@ -19,6 +19,16 @@ What has changed in each release of Igata.
 
 - The practices use established technical terms where they had
   paraphrased them. No requirement or recommendation changes in meaning.
+- Four practices are reworded in places, so that their sentences read
+  more naturally: State Your Development Practices, Describe Product
+  Behaviour, Add Automated Checks and Define an Agent Boot Sequence. The
+  rewording changes no requirement or recommendation in meaning or
+  number.
+- The rationales of nine practices, and of the One-piece flow technique,
+  no longer repeat what the practice or technique already says. The
+  rationale of Keep a Changelog now says why a project keeps one, and
+  that of Test Your Product why a project tests. No requirement,
+  recommendation or instruction changes.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say plainly that
   it repeats: after each change, the agent looks back at the whole of
@@ -37,6 +47,9 @@ What has changed in each release of Igata.
   coding agent is directed to read it before that task. A project that
   adapted the recommendation for this reason may now be able to adopt
   it.
+- The Describe Product Behaviour practice no longer requires that the
+  behaviour is described in one document, so that a complex product can
+  describe it in several. One document is now a recommendation.
 - The Describe Product Behaviour practice no longer says that behaviour
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release

@@ -25,7 +25,7 @@ stated target, each session applies its own judgement of what is good
 enough. Without a stated measurement method, results vary between
 sessions and cannot be compared. Review considers one change at a time,
 and small regressions accumulate across changes, each too minor to
-raise. Regular measurement reveals their cumulative effect.
+raise.
 
 ## Sources
 
