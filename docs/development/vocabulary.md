@@ -105,9 +105,9 @@ The variety of language in which a document is written.
 ## practice
 
 A protocol for working together on a project, anchored in its
-repository, which holds what earlier projects have learned. Its image
-is 式目 _shikimoku_, the written rules by which several poets compose
-one poem. Source: Nijō Yoshimoto, _Ōan shinshiki_, 1372.
+repository. Its image is 式目 _shikimoku_, the written rules by which
+several poets compose one poem. Source: Nijō Yoshimoto, _Ōan
+shinshiki_, 1372.
 
 ## technique
 
