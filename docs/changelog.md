@@ -19,11 +19,11 @@ What has changed in each release of Igata.
 
 - The practices use established technical terms where they had
   paraphrased them. No requirement or recommendation changes in meaning.
-- Six practices are reworded in places, so that their sentences read
+- Seven practices are reworded in places, so that their sentences read
   more naturally: State Your Development Practices, Describe Product
   Behaviour, Add Automated Checks, Define an Agent Boot Sequence, Keep a
-  Changelog and Keep a Vocabulary. The rewording changes no requirement
-  or recommendation in meaning or number.
+  Changelog, Keep a Vocabulary and State Your Purpose. The rewording
+  changes no requirement or recommendation in meaning or number.
 - The rationales of nine practices, and of the One-piece flow technique,
   no longer repeat what the practice or technique already says. The
   rationale of Keep a Changelog now says why a project keeps one, and

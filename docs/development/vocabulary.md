@@ -65,7 +65,7 @@ given quality attribute. Source: ISO/IEC/IEEE 24765, quality metric.
 
 ## purpose
 
-The problem that a project addresses, and what it is to achieve. Its
+The problem that a project addresses, and what it aims to achieve. Its
 image is 方針 _hōshin_, the compass needle: it gives the direction, not
 the route.
 
