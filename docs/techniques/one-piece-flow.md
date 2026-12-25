@@ -19,9 +19,8 @@ work or conversation holds more than one thing.
 
 A coding agent tends to take up everything it is asked at once, in its
 work and in its answers. Whatever is taken up in a batch hides its
-problems until they are large. Done one piece at a time, each problem
-shows while it is small, and a person can follow each piece as it
-passes.
+problems until they are large. When work is done one piece at a time, a
+person can follow each piece as it passes.
 
 ## Sources
 
