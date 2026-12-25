@@ -42,6 +42,9 @@ What has changed in each release of Igata.
   installed. Installing them again gains nothing, and when several
   coding agents do so at once in one clone, pre-commit can be left
   refusing every commit.
+- The Describe Product Behaviour practice no longer requires that the
+  behaviour is described in one document, so that a complex product can
+  describe it in several. One document is now a recommendation.
 - The Describe Product Behaviour practice no longer says that behaviour
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
