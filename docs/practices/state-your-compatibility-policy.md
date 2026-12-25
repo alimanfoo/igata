@@ -22,8 +22,8 @@ from one release to the next.
 A coding agent sees what a product does, but not which of its features
 and properties are public. It may make a breaking change without
 noticing, or preserve implementation details for backward compatibility
-that nobody needs. The document tells users what they can rely on, and
-what a version number means.
+that nobody needs. Users, likewise, cannot tell what they can rely on,
+or what a version number means.
 
 ## Sources
 
