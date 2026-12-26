@@ -1,4 +1,4 @@
-# Define Issue Types and Templates
+# Use Issue Types and Templates
 
 This practice concerns the types of issue that a project uses, and the
 template for each type.
@@ -24,8 +24,8 @@ template for each type.
      not behave as it is meant to.
    - Enhancement proposal: describes a proposed change to the product's
      behaviour, or an addition to it.
-   - Maintenance task: describes work that leaves the product's
-     behaviour as it is.
+   - Maintenance task: describes work on the upkeep of the project,
+     which leaves the product's behaviour as it is.
 4. In each template, ask for at least:
    - Bug report: what happens, what should happen instead, how to
      reproduce it, and the version and environment in which it happens.
