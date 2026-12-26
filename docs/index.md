@@ -30,6 +30,7 @@ poets compose one poem.
 - [State Your Compatibility Policy](practices/state-your-compatibility-policy.md)
 - [Keep a Navigation Index](practices/keep-a-navigation-index.md)
 - [Make Changes Visible](practices/make-changes-visible.md)
+- [Define Issue Types and Templates](practices/define-issue-types-and-templates.md)
 
 ## Techniques
 
