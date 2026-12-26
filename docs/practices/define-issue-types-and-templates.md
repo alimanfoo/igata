@@ -5,33 +5,38 @@ template for each type.
 
 ## Requirements
 
-1. Define the types of issue that the project uses.
+1. Define, in one document, the types of issue that the project uses.
 2. Give each issue one of these types when it is filed.
 3. Keep a template for each type, which sets out what an issue of that
    type should say.
+4. In the document, state how each type is represented on the
+   repository's host, such as by a label or a GitHub issue type, and
+   where the templates are kept.
 
 ## Recommendations
 
-1. Keep the templates where the repository's host looks for them, such
+1. Keep the document at `docs/development/issues.md`.
+2. Keep the templates where the repository's host looks for them, such
    as `.github/ISSUE_TEMPLATE/` on GitHub.
-2. Define at least these three types:
+3. Define at least these three types:
    - Bug report: describes a possible defect, in which the product does
      not behave as it is meant to.
    - Enhancement proposal: describes a proposed change to the product's
      behaviour, or an addition to it.
    - Maintenance task: describes work that leaves the product's
      behaviour as it is.
-3. In each template, ask for at least:
+4. In each template, ask for at least:
    - Bug report: what happens, what should happen instead, how to
      reproduce it, and the version and environment in which it happens.
    - Enhancement proposal: what problem it would solve, and how the
      product should behave.
    - Maintenance task: what work is needed, and why it is worth doing.
-4. When the project describes its product's behaviour, ask in the bug
+5. When the project describes its product's behaviour, ask in the bug
    report template which of the described behaviours is contradicted, if
    any.
-5. Have each template apply its type to the issue, such as by a label.
-6. Instruct coding agents to use the templates when they file issues.
+6. Have each template apply its type to the issue, such as by a label.
+7. Instruct coding agents to read the document, and use the templates,
+   when they file issues.
 
 ## Rationale
 
