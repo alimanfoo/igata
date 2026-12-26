@@ -90,8 +90,8 @@ resolves. This follows the
 ## Use Issue Types and Templates
 
 When filing an issue, choose its type from
-[issue-types.md](issue-types.md), write it to the template for that
-type, and give it the type's label. This follows the
+[issue-types.md](issue-types.md), use the template for that type, and
+give the issue the type's label. This follows the
 [Use Issue Types and Templates](../practices/use-issue-types-and-templates.md)
 practice.
 

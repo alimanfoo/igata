@@ -3,6 +3,8 @@
 Requirement, recommendation and permission have their meanings in the
 ISO/IEC Directives, Part 2.
 
+The types of issue are defined in [issue-types.md](issue-types.md).
+
 ## coding agent
 
 A language model and the agent harness that runs it, which together
