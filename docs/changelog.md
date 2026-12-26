@@ -18,7 +18,7 @@ New practices:
   documentation, and direct coding agents to consult it.
 - Make Changes Visible: raise an issue before starting a change, and
   make the change through a pull request.
-- Define Issue Types and Templates: define the types of issue that the
+- Use Issue Types and Templates: define the types of issue that the
   project uses, and keep a template for each.
 
 ### Changed
