@@ -6,12 +6,12 @@ template for each type.
 ## Requirements
 
 1. Define, in one document, the types of issue that the project uses.
-2. Give each issue one of these types when it is filed.
-3. Keep a template for each type, which sets out what an issue of that
+2. Keep a template for each type, which sets out what an issue of that
    type should say.
-4. In the document, state how each type is represented on the
+3. In the document, state how each type is represented on the
    repository's host, such as by a label or a GitHub issue type, and
    where the templates are kept.
+4. Give each issue one of the types when it is filed.
 
 ## Recommendations
 
