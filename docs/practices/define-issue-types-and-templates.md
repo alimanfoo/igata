@@ -11,7 +11,8 @@ template for each type.
 3. In the document, state how each type is represented on the
    repository's host, such as by a label or a GitHub issue type, and
    where the templates are kept.
-4. Give each issue one of the types when it is filed.
+4. Instruct coding agents to give each issue that they file one of the
+   types in the document, and to use the template for that type.
 
 ## Recommendations
 
@@ -35,8 +36,6 @@ template for each type.
    report template which of the described behaviours is contradicted, if
    any.
 6. Have each template apply its type to the issue, such as by a label.
-7. Instruct coding agents to read the document, and use the templates,
-   when they file issues.
 
 ## Rationale
 
