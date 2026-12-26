@@ -1,8 +1,8 @@
 ---
 name: Enhancement proposal
 about:
-  Propose a new practice or technique, or a change to the meaning of an
-  existing one.
+  Propose a change to what Igata offers its users, such as a new
+  practice or technique.
 title: ""
 labels: enhancement
 ---
@@ -17,7 +17,7 @@ labels: enhancement
 
 ## Proposal
 
-<!-- The new practice or technique, or what would change in an existing one. -->
+<!-- What would be added, changed or removed. -->
 
 ## Open questions
 
