@@ -13,10 +13,9 @@ label is `bug`.
 
 ## Enhancement proposal
 
-An enhancement proposal describes a new practice or technique, or a
-change to the meaning of an existing one. For example, it might propose
-a practice for reviewing pull requests, or a new recommendation in Keep
-a Changelog. Its label is `enhancement`.
+An enhancement proposal describes a proposed change to what Igata offers
+its users. It might add a practice or technique, change the meaning of
+one, or remove one. Its label is `enhancement`.
 
 ## Maintenance task
 
