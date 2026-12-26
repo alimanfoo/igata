@@ -15,7 +15,7 @@ template for each type.
 
 ## Recommendations
 
-1. Keep the document at `docs/development/issues.md`.
+1. Keep the document at `docs/development/issue-types.md`.
 2. Keep the templates where the repository's host looks for them, such
    as `.github/ISSUE_TEMPLATE/` on GitHub.
 3. Define at least these three types:
