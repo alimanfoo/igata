@@ -33,7 +33,7 @@ the book, which are in the
 Where an image from Japanese tradition guides a concept, it follows the
 definition, briefly, with its source where it has one.
 
-## Refining prose
+## Style refinement protocol
 
 Settle what a new or changed passage means before refining its style.
 Then refine it in four passes, one at a time and in this order:
