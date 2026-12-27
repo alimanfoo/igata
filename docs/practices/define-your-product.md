@@ -1,6 +1,8 @@
 # Define Your Product
 
-This practice concerns what a project's product is, and who uses it.
+A project's product is what the project makes for its users, such as a
+piece of software or a set of practices. This practice concerns how a
+project says what its product is, and who uses it.
 
 ## Requirements
 

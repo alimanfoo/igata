@@ -1,11 +1,12 @@
 # State Your Principles
 
-This practice concerns the principles that guide a project's choices.
+A principle is a position from which a project's choices are reasoned.
+This practice concerns how a project states its principles.
 
 ## Requirements
 
 1. State the project's principles in one document.
-2. When a change departs from a principle, say so in the change, and
+2. If a change departs from a principle, say so in the change, and say
    why.
 
 ## Recommendations

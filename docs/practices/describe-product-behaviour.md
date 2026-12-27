@@ -1,11 +1,11 @@
 # Describe Product Behaviour
 
-This practice concerns the intended behaviour of a project's product, as
-its users see it.
+A product's behaviour is what it does, as its users see it. This
+practice concerns how a project describes the behaviour that it intends.
 
 ## Requirements
 
-1. Describe the product's intended behaviour, from the point of view of
+1. Describe the product's intended behaviour from the point of view of
    its users.
 2. Maintain the description.
 3. Treat behaviour of the product that contradicts the description as a

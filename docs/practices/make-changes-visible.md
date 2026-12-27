@@ -1,7 +1,8 @@
 # Make Changes Visible
 
-This practice concerns how changes to a project are made visible to
-everyone who works on it.
+A change is visible when everyone who works on the project can see what
+is being done, and why. This practice concerns how a project makes its
+changes visible.
 
 ## Requirements
 

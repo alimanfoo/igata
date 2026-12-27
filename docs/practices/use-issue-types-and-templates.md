@@ -1,7 +1,8 @@
 # Use Issue Types and Templates
 
-This practice concerns the types of issue that a project uses, and the
-template for each type.
+An issue type says what kind of work an issue describes, and an issue
+template sets out what an issue of one type should say. This practice
+concerns the issue types and templates that a project uses.
 
 ## Requirements
 
@@ -32,7 +33,7 @@ template for each type.
    - Enhancement proposal: what problem it would solve, and how the
      product should behave.
    - Maintenance task: what work is needed, and why it is worth doing.
-5. When the project describes its product's behaviour, ask in the bug
+5. If the project describes its product's behaviour, ask in the bug
    report template which of the described behaviours is contradicted, if
    any.
 6. Have each template apply its type to the issue, such as by a label.

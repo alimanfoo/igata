@@ -1,16 +1,18 @@
 # Document Your Release Process
 
-This practice concerns how a project makes a release of its product.
+A release is a version of a product that is made available to its users.
+This practice concerns how a project documents the way that it makes
+one.
 
 ## Requirements
 
 1. State, in one document, how a release is made.
 2. Give each release a version number, and a tag in the repository that
    names it.
-3. When the project keeps a changelog, complete its record of the
-   changes that the release includes, then put them under the release's
-   version and date.
-4. When the project states a compatibility policy, choose each release's
+3. If the project keeps a changelog, complete its record of the changes
+   that the release includes, then put them under the release's version
+   and date.
+4. If the project states a compatibility policy, choose each release's
    version number according to it.
 
 ## Recommendations

@@ -1,25 +1,21 @@
 # State Your Compatibility Policy
 
-A compatibility policy describes the features and properties of a
-product that its users can rely on from one release to the next.
-Together these are called the public interface. In a library, the public
-interface might consist of the functions that other programs may call;
-in a command-line tool, it might be the options and the format of the
-output. This practice concerns how a project states its policy.
+A compatibility policy says what the users of a product can rely on from
+one release to the next. This practice concerns how a project states its
+policy.
 
 ## Requirements
 
-1. Write down the product's public interface, that is, the features and
-   properties that its users can rely on. Keep it in a single document,
-   and maintain that document.
-2. In the same document, define which changes to the public interface
-   count as breaking changes, and explain how the version number of a
-   release is determined by the changes that it contains.
+1. Maintain one document that declares the product's public interface:
+   the features and properties that its users can rely on.
+2. In the document, state which changes to the public interface are
+   breaking changes, and how the changes in a release determine its
+   version number.
 
 ## Recommendations
 
-1. Put the document in `docs/compatibility.md`.
-2. In the document, list anything notable that is not part of the public
+1. Keep the document at `docs/compatibility.md`.
+2. In the document, state any notable exclusions from the public
    interface, such as the wording of messages.
 
 ## Sources

@@ -55,10 +55,9 @@ New practices:
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
   to the next.
-- The Add Automated Checks and Keep a Vocabulary practices are reworded,
-  and each opens by defining its subject. This is a trial of a new style
-  for Igata's documentation. No requirement or recommendation changes in
-  meaning or number.
+- Every practice now opens by defining its subject, and is reworded in a
+  new style. No requirement or recommendation changes in meaning or
+  number.
 
 ### Removed
 

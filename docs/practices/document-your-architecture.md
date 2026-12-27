@@ -1,28 +1,23 @@
 # Document Your Architecture
 
-The architecture of a product is its structure, that is, the components
-from which it is built and the relationships between them. The
-components might be modules, libraries or services; one of them might
-call another, for instance, or store data that another reads. This
-practice concerns how a project documents the architecture of its
-product.
+The architecture of a product is its structure: its components, and the
+relationships between them. This practice concerns how a project
+describes the architecture of its product.
 
 ## Requirements
 
-1. Write a description of the components that make up the product. For
-   each one, say where it is in the repository, what it is responsible
-   for, and what it depends on.
-2. Maintain the description as the product changes.
+1. Describe the product's components: where each one is located in the
+   repository, what it is responsible for, and what it depends on.
+2. Maintain the description.
 
 ## Recommendations
 
-1. Put the whole description in one document,
+1. Keep the description in one document, at
    `docs/development/architecture.md`.
-2. Choose a level of abstraction at which the description will seldom
-   have to change. Implementation details are better left to the code.
-3. If the architecture can be enforced by automated checks, add them.
-   For example, a check might reject a change that makes one component
-   depend on another when it is not permitted to.
+2. Describe the architecture at a level of abstraction that changes
+   rarely, and leave implementation details to the code.
+3. Where possible, add automated checks that enforce the architecture,
+   such as a check on which components may depend on which.
 
 ## Sources
 

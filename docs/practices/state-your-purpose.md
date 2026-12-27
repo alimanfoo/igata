@@ -1,7 +1,7 @@
 # State Your Purpose
 
-This practice concerns a project's purpose: the problem that it
-addresses, and what it aims to achieve.
+A project's purpose is the problem that it addresses, and what it aims
+to achieve. This practice concerns how a project states its purpose.
 
 ## Requirements
 

@@ -1,11 +1,11 @@
 # Keep a Changelog
 
-This practice concerns the record of the changes that a project's users
-would notice.
+A changelog records, for each release of a product, the changes that its
+users would notice. This practice concerns how a project keeps one.
 
 ## Requirements
 
-1. Keep one changelog, which records, for each release, each change that
+1. Keep one changelog that records, for each release, each change that
    the project's users would notice.
 2. Record each such change before making the release that includes it.
 

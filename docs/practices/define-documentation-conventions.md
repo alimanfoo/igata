@@ -1,7 +1,8 @@
 # Define Documentation Conventions
 
-This practice concerns how a project's documentation is organised,
-written and kept.
+Documentation conventions are the rules by which a project organises,
+writes and maintains its documentation. This practice concerns how a
+project defines them.
 
 ## Requirements
 
@@ -9,9 +10,9 @@ written and kept.
    keep it in a location that shows which.
 2. Give each kind of documentation one register, and write each of its
    documents in it.
-3. Keep a documentation guide, which states where each kind is kept, the
+3. Keep a documentation guide that states where each kind is kept, the
    register of each kind, and which documents are maintained.
-4. When a change makes a maintained document inaccurate or incomplete,
+4. If a change makes a maintained document inaccurate or incomplete,
    correct the document in the same change.
 
 The README and `AGENTS.md`, or its equivalent, are entry points, and may
