@@ -1,31 +1,40 @@
 # Measure Quality
 
-This practice concerns the quality of a project's product, and how it is
-measured.
+A quality metric is a quantitative measure of a quality attribute of a
+product, such as its reliability or performance. This practice concerns
+how a project measures the quality of its product.
 
 ## Requirements
 
-1. Define, in one document, quality metrics that suit the type of
-   product, following current best practice for that type. For each,
-   state how it is measured, and its target.
+1. Define quality metrics that suit the type of product, following
+   current best practice for that type, and keep the definitions in one
+   document. For each metric, state how it is measured and what its
+   target is.
 2. State when the metrics are measured.
 3. Record the latest measurements.
 
 ## Recommendations
 
-1. Keep the definitions at `docs/development/quality.md`, and the latest
-   measurements at `docs/development/measurements.md`.
-2. Measure at least before each release.
-3. Keep an issue open for each metric that does not meet its target.
+1. Keep the definitions in `docs/development/quality.md`, and the latest
+   measurements in `docs/development/measurements.md`.
+2. Measure the product at least before each release.
+3. If a metric does not meet its target, keep an issue open for it.
 
 ## Rationale
 
-A coding agent counts its work done once it is plausible. Without a
-stated target, each session applies its own judgement of what is good
-enough. Without a stated measurement method, results vary between
-sessions and cannot be compared. Review considers one change at a time,
-and small regressions accumulate across changes, each too minor to
-raise.
+Quality metrics, each with a target, show people and coding agents where
+the product is good enough, and what needs to improve.
+
+If no target is stated, whoever does the work has to judge what is good
+enough. If the measurement method is not stated, the same metric may be
+measured in different ways, and the results cannot then be compared. The
+startup time of a program, for example, depends on the machine, and on
+whether it is a cold or a warm start.
+
+Reviewers look at one change at a time, and a regression in a single
+change may be too minor to raise. Small regressions can therefore
+accumulate over many changes. Comparing each measurement with the
+previous one is a way to find them.
 
 ## Sources
 
