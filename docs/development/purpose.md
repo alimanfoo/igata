@@ -23,10 +23,10 @@ builds what was not needed, and follows the instance rather than the
 rule. Each choice is plausible; together they draw a project away from
 its form.
 
-They miss each other in candour. A coding agent speaks of guesses and
-certainties in the same voice, defers to the person rather than to the
-evidence, and volunteers little. A person trusts what they have not
-read, or doubts everything and checks nothing well.
+They miss each other in candour. A coding agent may speak of guesses and
+certainties in the same voice, defer to the person rather than to the
+evidence, or volunteer little. A person trusts what they have not read,
+or doubts everything and checks nothing well.
 
 They miss each other in pace. A coding agent makes more than a person
 can understand. Review becomes a formality, small differences gather,
