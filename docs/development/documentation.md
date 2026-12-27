@@ -33,40 +33,37 @@ the book, which are in the
 Where an image from Japanese tradition guides a concept, it follows the
 definition, briefly, with its source where it has one.
 
-## Content refinement protocol
+## Writing protocol
 
-Once a passage has been drafted, settle its content in four passes, one
-at a time and in this order:
+Follow this protocol to write or rewrite a passage. A coding agent says
+what each pass is before making it.
 
-1. **Generality.** Ask whether the draft dwells on one detail or one
-   side of its subject, and misses a more general or more obvious point.
-2. **Accuracy.** Ask whether each claim is true as stated, or is wrong,
+First, write the content as a list of points, not prose. Take the list
+through these passes, one at a time and in this order:
+
+1. **Need.** Ask what the reader needs to know. Add what is missing, and
+   cut the rest. The reader of a practice is someone adopting it.
+2. **Generality.** Ask whether the list dwells on one detail or one side
+   of its subject, and misses a more general or more obvious point.
+3. **Accuracy.** Ask whether each point is true as stated, or is wrong,
    exaggerated or oversimplified.
-3. **Redundancy.** Remove anything that its audience does not need,
-   either because it is said elsewhere or because they would do nothing
-   differently without it.
-4. **Coherence.** Ask whether the passage agrees with itself and with
-   the rest of the documentation. If another document is the one at
-   fault, correct it too.
+4. **Coherence.** Ask whether the list agrees with itself and with the
+   rest of the documentation. If another document is the one at fault,
+   correct it too.
+5. **Terminology.** Use an established technical term where it makes a
+   point clearer or more precise, without loss of generality.
 
-Then apply the style refinement protocol.
+The person and the coding agent then look at the list together, and
+agree it.
 
-## Style refinement protocol
+Next, write the prose from the agreed list, in two passes:
 
-Once the content of a passage is settled, refine its style in four
-passes, one at a time and in this order:
-
-1. **Technical terms.** Use an established technical term where it makes
-   the meaning clearer or more precise, without loss of generality.
-2. **Style transfer.** Reread the style exemplar, then rewrite the
-   passage completely, in the style of the exemplar.
-3. **Claudisms.** Find the habits of phrasing that are typical of a
+1. **Style.** Reread the style exemplar, then write the passage in the
+   style of the exemplar.
+2. **Claudisms.** Find the habits of phrasing that are typical of a
    coding agent, and rewrite each one in the style of the exemplar.
-4. **Meaning.** Compare the passage with the draft, sentence by
-   sentence, and restore any meaning that was lost or changed.
 
-The comparison comes last because each of the other passes can change
-the meaning.
+The person then reviews the prose.
 
 ## Form of a practice
 
