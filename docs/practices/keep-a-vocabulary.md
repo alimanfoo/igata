@@ -1,8 +1,8 @@
 # Keep a Vocabulary
 
-A vocabulary is a document that defines the concepts of a project's
-domain, and the terms for them. This practice concerns how a project
-keeps and uses one.
+A vocabulary lists the terms that a project uses for the concepts of its
+domain, and defines each one. This practice concerns how a project keeps
+a vocabulary and uses it.
 
 ## Requirements
 
@@ -15,8 +15,8 @@ keeps and uses one.
    and is not circular.
 4. List deprecated terms in the vocabulary, each with the term that
    replaces it.
-5. Use the vocabulary's terms in the project's code, documents and
-   issues, and not the deprecated ones.
+5. Use the vocabulary's terms, and not the deprecated ones, in the
+   project's code, documents and issues.
 
 The vocabulary may also state the relations between its concepts, and
 any rules that apply to them.
@@ -37,17 +37,17 @@ and its terms do not need entries of their own.
 ## Rationale
 
 A common vocabulary lets people and coding agents communicate accurately
-about a project.
+about a project. Many of a project's concepts are named with common
+words. In a project about coding agents, for example, a session might be
+one run of an agent, whereas in a web application it is usually the time
+for which a user is logged in. If there is not enough context to
+disambiguate the word, an agent may take it in its common sense.
 
-A project has concepts of its own, and names many of them with common
-words. In one project, for example, a session might be one run of a
-coding agent, rather than a user's login session. If there is not enough
-context to disambiguate such a word, a coding agent may take it in its
-common sense.
-
-People may also find a coding agent's output hard to follow if it does
-not use terms consistently, for example if it uses several terms for one
-concept, or the same term for different concepts.
+Each concept needs a single term, because a reader who finds two terms
+in a document may suppose that they mean different things. Similarly, if
+one term is used for two concepts, the reader may confuse them.
+Deprecated terms are listed because they may still turn up in older code
+and issues, where a reader needs to know which term has replaced them.
 
 ## Sources
 
