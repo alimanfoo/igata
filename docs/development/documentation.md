@@ -61,8 +61,7 @@ passes, one at a time and in this order:
 2. **Style transfer.** Reread the style exemplar, then rewrite the
    passage in its style.
 3. **Claudisms.** Find the habits of phrasing that are typical of a
-   coding agent and that the style exemplar does not share, and rewrite
-   each one in the style of the exemplar.
+   coding agent, and rewrite each one in the style of the exemplar.
 4. **Meaning.** Compare the passage with the draft, sentence by
    sentence, and restore any meaning that was lost or changed.
 
