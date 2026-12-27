@@ -41,8 +41,7 @@ words. In one project, for example, a session might be one run of a
 coding agent, rather than a user's login session. A coding agent takes
 such a word in its common sense, because it shares none of the project's
 understanding of the word except what is written. The vocabulary writes
-that understanding down. It is the written part of the project's 場
-_ba_.
+that understanding down.
 
 If a project has no vocabulary, its people and coding agents come to use
 several names for one concept, and the same name for different concepts.
@@ -55,5 +54,3 @@ several names for one concept, and the same name for different concepts.
 - OMG, _Semantics of Business Vocabulary and Business Rules_ (SBVR),
   version 1.5, 2019.
 - Eric Evans, _Domain-Driven Design_, 2003: ubiquitous language.
-- Ikujirō Nonaka and Noboru Konno, "The Concept of 'Ba'", _California
-  Management Review_, 1998.
