@@ -1,38 +1,46 @@
 # Measure Quality
 
-A quality metric measures some attribute of a product, such as its
-reliability or performance, and expresses it as a number. This practice
-concerns how a project measures the quality of its product.
+A quality metric expresses some attribute of a product as a number. For
+reliability, the metric might be the proportion of requests that fail;
+for performance, it might be the time that a program takes to start.
+This practice concerns how a project measures the quality of its
+product.
 
 ## Requirements
 
-1. Define quality metrics that suit the type of product, following
-   current best practice for that type, and keep the definitions in one
-   document. For each metric, state how it is measured and what its
-   target is.
-2. State when the metrics are measured.
-3. Record the latest measurements.
+1. Choose quality metrics that are appropriate to the type of product,
+   following current best practice for that type. Define them in a
+   single document, giving the measurement method and the target for
+   each.
+2. Say when the measurements are to be made.
+3. Keep a record of the most recent measurements.
 
 ## Recommendations
 
-1. Keep the definitions in `docs/development/quality.md`, and the latest
-   measurements in `docs/development/measurements.md`.
-2. Measure the product at least before each release.
-3. If a metric does not meet its target, keep an issue open for it.
+1. Put the definitions in `docs/development/quality.md`, and the record
+   of measurements in `docs/development/measurements.md`.
+2. Measure the product before each release, if not more often.
+3. If a metric does not meet its target, open an issue for it, and leave
+   the issue open until the target is met.
 
 ## Rationale
 
-Quality metrics show people and coding agents where the product is good
-enough, and what needs to improve. Each metric needs a target, since
-without one whoever does the work has to judge what is good enough. It
-also needs a measurement method, so that the results can be compared;
-the startup time of a program, for example, depends on the machine, and
-on whether it is a cold or a warm start.
+Once a metric has a target, anyone who works on the product, whether a
+person or a coding agent, can see whether that aspect of the product is
+good enough or needs more work. If there is no target, they have to use
+their own judgement.
 
-Because reviewers look at one change at a time, they may not raise a
-regression that is minor. Several minor regressions can add up, however,
-and comparing each measurement with the previous one is a way to find
-them.
+Two measurements can be compared only if they were made in the same way,
+so the measurement method has to be stated as well. The startup time of
+a program, for instance, depends on the machine, and is usually longer
+for a cold start than for a warm one.
+
+Measurements can also reveal regressions that are too gradual to be
+noticed in review. A reviewer who sees that a change makes the program
+start a few milliseconds more slowly may reasonably decide that it is
+not worth raising, but after fifty such changes the difference is
+considerable. Comparing each measurement with the previous one is a way
+to find a gradual regression like this.
 
 ## Sources
 
