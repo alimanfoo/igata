@@ -15,8 +15,8 @@ The documentation site is built from `docs/` and shows the latest
 release. Its navigation, in `mkdocs.yml`, lists every document.
 `uvx zensical serve` previews it.
 
-The site is plain, as ink on paper. Its one colour, vermilion, marks
-where the reader is.
+The site looks like ink on paper. Its one colour, vermilion, marks where
+the reader is.
 
 ## Maintained documents
 

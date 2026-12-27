@@ -37,11 +37,11 @@ New practices:
   that of Test Your Product why a project tests. No requirement,
   recommendation or instruction changes.
 - The Refinement technique is now called Reflection, and has moved to
-  `docs/techniques/reflection.md`. Its instructions now say plainly that
-  it repeats: after each change, the agent looks back at the whole of
-  the work again, and it stops only when no change would give more than
-  it takes away. Links to it on main have changed; links at a release
-  tag still work.
+  `docs/techniques/reflection.md`. Its instructions now say that it
+  repeats: after each change, the agent looks back at the whole of the
+  work again, and it stops only when no change would give more than it
+  takes away. Links to it on main have changed; links at a release tag
+  still work.
 - The Document Your Release Process practice gains requirement 4, for
   projects that state a compatibility policy.
 - The Add Automated Checks practice now recommends that an agent boot
@@ -61,9 +61,9 @@ New practices:
   Compatibility Policy practice covers what can change from one release
   to the next.
 - The Add Automated Checks and Keep a Vocabulary practices are reworded,
-  and each opens by defining its subject. This is a trial of a plainer
-  style for Igata's documentation. No requirement or recommendation
-  changes in meaning or number.
+  and each opens by defining its subject. This is a trial of a new style
+  for Igata's documentation. No requirement or recommendation changes in
+  meaning or number.
 
 ## 0.5.0 - 2026-12-23
 
