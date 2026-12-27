@@ -1,8 +1,8 @@
 # Measure Quality
 
-A quality metric is a quantitative measure of a quality attribute of a
-product, such as its reliability or performance. This practice concerns
-how a project measures the quality of its product.
+A quality metric measures some attribute of a product, such as its
+reliability or performance, and expresses it as a number. This practice
+concerns how a project measures the quality of its product.
 
 ## Requirements
 
@@ -22,19 +22,17 @@ how a project measures the quality of its product.
 
 ## Rationale
 
-Quality metrics, each with a target, show people and coding agents where
-the product is good enough, and what needs to improve.
+Quality metrics show people and coding agents where the product is good
+enough, and what needs to improve. Each metric needs a target, since
+without one whoever does the work has to judge what is good enough. It
+also needs a measurement method, so that the results can be compared;
+the startup time of a program, for example, depends on the machine, and
+on whether it is a cold or a warm start.
 
-If no target is stated, whoever does the work has to judge what is good
-enough. If the measurement method is not stated, the same metric may be
-measured in different ways, and the results cannot then be compared. The
-startup time of a program, for example, depends on the machine, and on
-whether it is a cold or a warm start.
-
-Reviewers look at one change at a time, and a regression in a single
-change may be too minor to raise. Small regressions can therefore
-accumulate over many changes. Comparing each measurement with the
-previous one is a way to find them.
+Because reviewers look at one change at a time, they may not raise a
+regression that is minor. Several minor regressions can add up, however,
+and comparing each measurement with the previous one is a way to find
+them.
 
 ## Sources
 
