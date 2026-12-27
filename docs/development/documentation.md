@@ -41,8 +41,9 @@ what each pass is before making it.
 First, write the content as a list of points, not prose. Take the list
 through these passes, one at a time and in this order:
 
-1. **Need.** Ask what the reader needs to know. Add what is missing, and
-   cut the rest. The reader of a practice is someone adopting it.
+1. **Need.** Ask what the reader, an experienced developer, needs to
+   know, and cut the rest. This pass only removes points; it never adds
+   them.
 2. **Generality.** Ask whether the list dwells on one detail or one side
    of its subject, and misses a more general or more obvious point.
 3. **Accuracy.** Ask whether each point is true as stated, or is wrong,
