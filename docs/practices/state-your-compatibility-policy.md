@@ -1,11 +1,14 @@
 # State Your Compatibility Policy
 
-This practice concerns what the users of a project's product can rely on
-from one release to the next.
+A compatibility policy says what the users of a product can rely on from
+one release to the next. It declares the product's public interface,
+which might be the functions that a library exports, or the options and
+output of a command-line tool. This practice concerns how a project
+states its policy.
 
 ## Requirements
 
-1. Maintain one document, which declares the product's public interface:
+1. Maintain one document that declares the product's public interface:
    the features and properties that its users can rely on.
 2. In the document, state which changes to the public interface are
    breaking changes, and how the changes in a release determine its
@@ -14,16 +17,22 @@ from one release to the next.
 ## Recommendations
 
 1. Keep the document at `docs/compatibility.md`.
-2. In the document, state notable exclusions from the public interface,
-   such as the wording of messages.
+2. In the document, state any notable exclusions from the public
+   interface, such as the wording of messages.
 
 ## Rationale
 
-A coding agent sees what a product does, but not which of its features
-and properties are public. It may make a breaking change without
-noticing, or preserve implementation details for backward compatibility
-that nobody needs. Users, likewise, cannot tell what they can rely on,
-or what a version number means.
+A compatibility policy tells users which features and properties of a
+product they can rely on, and tells those who develop it which changes
+would be breaking changes. Since it also says how the version number is
+determined, users can tell from the number whether a release contains
+breaking changes.
+
+Without a policy, a coding agent may not be able to tell which features
+and properties belong to the public interface. It may then make a
+breaking change without noticing, for example by renaming an option that
+users have put in their scripts, or it may preserve implementation
+details for backward compatibility that nobody needs.
 
 ## Sources
 
