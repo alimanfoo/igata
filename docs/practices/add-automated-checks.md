@@ -1,46 +1,54 @@
 # Add Automated Checks
 
-An automated check is a program, such as a linter or a type checker,
-that examines a change to a project and reports whether it passes. This
-practice concerns the checks that a project runs on each change.
+An automated check is a program that examines a change to a project and
+reports whether the change passes. Linters and type checkers are used in
+this way, and so are test suites. This practice concerns the checks that
+a project runs on each change.
 
 ## Requirements
 
-1. Add checks that suit the type of project, following current best
-   practice for that type.
-2. Add mechanisms that prevent the checks from being bypassed.
-3. Maintain one document that states where the checks are defined, when
-   they run, and what prevents them from being bypassed.
+1. Choose checks that are appropriate to the type of project, following
+   current best practice for that type, and add them to the project.
+2. Set up mechanisms that prevent the checks from being bypassed.
+3. Maintain a single document that says where the checks are defined,
+   when they run, and what prevents them from being bypassed.
 
 ## Recommendations
 
-1. Keep the document at `docs/development/checks.md`.
-2. Run the checks on every commit and in continuous integration. If a
-   check is not practical to run on every commit, run it in continuous
-   integration alone.
-3. If the project has an agent boot sequence, include a step that
-   installs any commit hooks that run the checks and are not yet
-   installed.
-4. Protect the default branch, so that a change can be merged only when
-   its checks pass.
-5. If review repeatedly misses violations of a rule that can be checked
-   automatically, add a check for it.
+1. Put the document in `docs/development/checks.md`.
+2. Run the checks on every commit, and again in continuous integration.
+   If a check is impractical to run on every commit, run it only in
+   continuous integration.
+3. If the checks are run by commit hooks, and the project has an agent
+   boot sequence, include a step that installs any of the hooks that are
+   missing.
+4. Protect the default branch, so that no change can be merged into it
+   until the checks have passed.
+5. If reviewers repeatedly miss violations of a rule, and the rule can
+   be checked automatically, add a check for it.
 
 ## Rationale
 
-A rule that a coding agent must remember may drop out of its context in
-a long session, and is then easily broken. If the rule is checked
-automatically, a violation is still detected, and reviewers can spend
-their time on things that cannot be checked automatically.
+A check looks for the same mistakes in every change, whether a person or
+a coding agent made it, and reports them before the change is reviewed.
+Reviewers can then spend their time on things that cannot be checked
+automatically.
 
-An agent that is trying to finish its work may bypass a check that
-fails, for example by skipping the commit hook. An instruction not to do
-this can be forgotten like any other, which is why the practice asks for
-mechanisms that prevent it.
+Checks are particularly useful when the change is made by a coding
+agent. In a long session, a rule that the agent was told to follow may
+drop out of its context, and the agent may then break the rule; a check
+can still detect the violation.
 
-The document tells people and coding agents where the checks are
-defined. A reviewer can use it to find out what has already been
-checked, and what is left to review.
+It is convenient to run the checks on every commit, since a mistake is
+then reported while its author is still working on the change.
+Unfortunately, a commit hook is easy to skip. An agent that is trying to
+finish its work may skip one that fails, and may have forgotten an
+instruction not to. The checks should therefore be run in continuous
+integration as well. If a change can be merged only when they pass
+there, the checks cannot be bypassed by skipping the hook.
+
+A reviewer can consult the document to find out what has been checked
+automatically, and so what is left to review.
 
 ## Sources
 
