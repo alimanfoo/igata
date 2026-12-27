@@ -1,38 +1,42 @@
 # State Your Compatibility Policy
 
-A compatibility policy says what the users of a product can rely on from
-one release to the next. It declares the product's public interface,
-which might be the functions that a library exports, or the options and
-output of a command-line tool. This practice concerns how a project
-states its policy.
+A compatibility policy describes the features and properties of a
+product that its users can rely on from one release to the next.
+Together these are called the public interface. In a library, the public
+interface might consist of the functions that other programs may call;
+in a command-line tool, it might be the options and the format of the
+output. This practice concerns how a project states its policy.
 
 ## Requirements
 
-1. Maintain one document that declares the product's public interface:
-   the features and properties that its users can rely on.
-2. In the document, state which changes to the public interface are
-   breaking changes, and how the changes in a release determine its
-   version number.
+1. Write down the product's public interface, that is, the features and
+   properties that its users can rely on. Keep it in a single document,
+   and maintain that document.
+2. In the same document, define which changes to the public interface
+   count as breaking changes, and explain how the version number of a
+   release is determined by the changes that it contains.
 
 ## Recommendations
 
-1. Keep the document at `docs/compatibility.md`.
-2. In the document, state any notable exclusions from the public
+1. Put the document in `docs/compatibility.md`.
+2. In the document, list anything notable that is not part of the public
    interface, such as the wording of messages.
 
 ## Rationale
 
-A compatibility policy tells users which features and properties of a
-product they can rely on, and tells those who develop it which changes
-would be breaking changes. Since it also says how the version number is
-determined, users can tell from the number whether a release contains
-breaking changes.
+Users who know what the public interface is can build on it with some
+confidence. The policy is also useful to those who develop the product,
+because it tells them which of their changes would be breaking changes.
+Since the version number of a release follows from the changes in it,
+users can look at the number to see whether the release contains a
+breaking change.
 
-Without a policy, a coding agent may not be able to tell which features
-and properties belong to the public interface. It may then make a
-breaking change without noticing, for example by renaming an option that
-users have put in their scripts, or it may preserve implementation
-details for backward compatibility that nobody needs.
+It can be hard to tell from the code alone what the public interface is,
+and a coding agent that has no policy to consult may guess wrongly. It
+might rename an option because the new name is clearer, without noticing
+that this is a breaking change for every script that uses the old one.
+On the other hand, it might keep an internal function for the sake of
+backward compatibility, although nobody needs it.
 
 ## Sources
 

@@ -59,7 +59,7 @@ passes, one at a time and in this order:
 1. **Technical terms.** Use an established technical term where it makes
    the meaning clearer or more precise, without loss of generality.
 2. **Style transfer.** Reread the style exemplar, then rewrite the
-   passage in its style.
+   passage completely, in the style of the exemplar.
 3. **Claudisms.** Find the habits of phrasing that are typical of a
    coding agent, and rewrite each one in the style of the exemplar.
 4. **Meaning.** Compare the passage with the draft, sentence by
