@@ -22,12 +22,6 @@ where the reader is.
 
 Every document of Igata, the entry points included, is maintained.
 
-## Accuracy
-
-Each statement in Igata's documentation says what is true, and says all
-that is meant and nothing more. If this conflicts with the register,
-accuracy comes first.
-
 ## Register
 
 All of Igata's documentation, user and developer alike, is written in
