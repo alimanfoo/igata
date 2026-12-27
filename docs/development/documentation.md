@@ -22,33 +22,51 @@ where the reader is.
 
 Every document of Igata, the entry points included, is maintained.
 
-## Accuracy
-
-Each statement in Igata's documentation says what is true, and says all
-that is meant and nothing more. This comes before every other quality of
-a document: its register, and the simplicity that kanso asks for, serve
-what it says and are never gained at its cost.
-
-A change to a document's form alone, such as its wording, order or
-layout, keeps what it means. When a change alters what a document means,
-its description names that change of meaning, so that whoever reviews it
-can see it.
-
-Its image is 信達雅 _shin tatsu ga_, Yan Fu's three demands of a
-translation: faithfulness, then clarity, then elegance, in that order.
-Source: Yan Fu, preface to _Tianyanlun_, 1898.
-
 ## Register
 
 All of Igata's documentation, user and developer alike, is written in
-one register: 静寂 _seijaku_, tranquillity. It is quiet, calm and exact,
-without emphasis, and speaks directly to its reader. It is written in
-British English and reads naturally: each sentence is one that a person
-might say aloud, and leads easily to the next. Where a field has an
-established term or phrase, it uses that rather than a plainer
-paraphrase. Its aim is 渋い _shibui_: quiet beauty, which shows its
-depth slowly. Where an image from Japanese tradition guides a concept,
-it follows the definition, briefly, with its source where it has one.
+the voice of Brian Kernighan, as in _The C Programming Language_, but in
+British English. Compare a draft with the introduction and Chapter 3 of
+the book, which are in the
+[publisher's sample](https://www.ciscopress.com/content/images/9780131103627/samplepages/0131103628.pdf).
+
+Where an image from Japanese tradition guides a concept, it follows the
+definition, briefly, with its source where it has one.
+
+## Content refinement protocol
+
+Once a passage has been drafted, settle its content in four passes, one
+at a time and in this order:
+
+1. **Generality.** Ask whether the draft dwells on one detail or one
+   side of its subject, and misses a more general or more obvious point.
+2. **Accuracy.** Ask whether each claim is true as stated, or is wrong,
+   exaggerated or oversimplified.
+3. **Redundancy.** Remove anything that its audience does not need,
+   either because it is said elsewhere or because they would do nothing
+   differently without it.
+4. **Coherence.** Ask whether the passage agrees with itself and with
+   the rest of the documentation. If another document is the one at
+   fault, correct it too.
+
+Then apply the style refinement protocol.
+
+## Style refinement protocol
+
+Once the content of a passage is settled, refine its style in four
+passes, one at a time and in this order:
+
+1. **Style transfer.** Rewrite the passage in the voice that the
+   register describes.
+2. **Claudisms.** Find and remove the habits of phrasing that are
+   typical of a coding agent.
+3. **Technical terms.** Use an established technical term where it makes
+   the meaning clearer or more precise, without loss of generality.
+4. **Meaning.** Compare the passage with the draft, sentence by
+   sentence, and restore any meaning that was lost or changed.
+
+The comparison comes last because each of the other passes can change
+the meaning.
 
 ## Form of a practice
 
@@ -56,9 +74,9 @@ Each practice is one document of the user documentation, titled with the
 practice's name, and its file is named to match. The name is an
 imperative in title case, a verb and then what the practice concerns,
 and is short enough to be said as a noun, as in "the Keep a Changelog
-practice". The document opens by stating its scope: what the practice
-concerns, without requirements. It then has four sections, in this
-order:
+practice". The document opens by defining its subject, and then states
+its scope: what the practice concerns, without requirements. It then has
+four sections, in this order:
 
 1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
