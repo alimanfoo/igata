@@ -41,18 +41,18 @@ what each pass is before making it.
 First, write the content as a list of points, not prose. Take the list
 through these passes, one at a time and in this order:
 
-1. **Need.** Ask what the reader, an experienced developer, needs to
-   know, and cut the rest. This pass only removes points; it never adds
-   them.
-2. **Generality.** Ask whether the list dwells on one detail or one side
+1. **Generality.** Ask whether the list dwells on one detail or one side
    of its subject, and misses a more general or more obvious point.
-3. **Accuracy.** Ask whether each point is true as stated, or is wrong,
+2. **Accuracy.** Ask whether each point is true as stated, or is wrong,
    exaggerated or oversimplified.
-4. **Coherence.** Ask whether the list agrees with itself and with the
+3. **Coherence.** Ask whether the list agrees with itself and with the
    rest of the documentation. If another document is the one at fault,
    correct it too.
-5. **Terminology.** Use an established technical term where it makes a
+4. **Terminology.** Use an established technical term where it makes a
    point clearer or more precise, without loss of generality.
+5. **Need.** Ask what the reader, an experienced developer, needs to
+   know, and cut the rest. This pass only removes points; it never adds
+   them.
 
 The person and the coding agent then look at the list together, and
 agree it.
