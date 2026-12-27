@@ -22,26 +22,6 @@ it, or of its components, to evaluate whether it behaves as expected.
    behaviour with tests, both of the components that produce it and of
    their integration.
 
-## Rationale
-
-A coding agent often changes code that it has only partly read, and may
-break behaviour elsewhere without noticing. Tests can reveal this while
-the change is being made.
-
-A coding agent runs whatever tests it finds, and takes their passing as
-proof that the product works. It cannot tell from the tests alone what
-each kind establishes, or which kinds are run only before a release. The
-document tells it.
-
-A behaviour emerges from the interaction of components, so testing each
-in isolation does not demonstrate it. A coding agent readily relies on
-such tests, with test doubles in place of each component's dependencies,
-but each test double encodes the agent's own assumptions about the
-dependency. Every test can then pass while the behaviour is broken.
-
-Complete coverage leaves no gap to argue over, though it shows only that
-the code was executed, not that a test would detect a fault in it.
-
 ## Sources
 
 - Edsger W. Dijkstra, "Notes on Structured Programming", 1970: testing

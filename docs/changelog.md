@@ -31,11 +31,6 @@ New practices:
   Changelog, Keep a Vocabulary, State Your Purpose and Define Your
   Product. The rewording changes no requirement or recommendation in
   meaning or number.
-- The rationales of nine practices, and of the One-piece flow technique,
-  no longer repeat what the practice or technique already says. The
-  rationale of Keep a Changelog now says why a project keeps one, and
-  that of Test Your Product why a project tests. No requirement,
-  recommendation or instruction changes.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say that it
   repeats: after each change, the agent looks back at the whole of the
@@ -64,6 +59,11 @@ New practices:
   and each opens by defining its subject. This is a trial of a new style
   for Igata's documentation. No requirement or recommendation changes in
   meaning or number.
+
+### Removed
+
+- The practices and techniques no longer have a Rationale section. No
+  requirement, recommendation or instruction changes.
 
 ## 0.5.0 - 2026-12-23
 

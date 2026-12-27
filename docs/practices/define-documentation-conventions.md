@@ -26,12 +26,6 @@ apply to them.
    developer documentation in `docs/development/`.
 3. Link from the README to the beginning of each kind.
 
-## Rationale
-
-A reader, person or agent, knows at once whether a document is meant for
-them and how to read it, and can trust a maintained document to describe
-the project as it is.
-
 ## Sources
 
 - IEEE Std 1063-2001, _Software User Documentation_.

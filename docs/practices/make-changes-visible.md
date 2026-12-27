@@ -21,15 +21,6 @@ trivial corrections, if it states which.
 2. Open each pull request as a draft, as early as possible, so that
    others can see work in progress.
 
-## Rationale
-
-A coding agent tends to go straight from a request to a change. The
-reason stays in its session, out of sight, and others learn of the
-change only once it is finished, when it is harder to question. If the
-need is written down first, and the work is done in the open, people can
-question both while there is still time, and can find out later why the
-change was made.
-
 ## Sources
 
 - The Go project, "Contribution Guide": an issue for every change but

@@ -22,22 +22,6 @@ output. This practice concerns how a project states its policy.
 2. In the document, list anything notable that is not part of the public
    interface, such as the wording of messages.
 
-## Rationale
-
-Users who know what the public interface is can build on it with some
-confidence. The policy is also useful to those who develop the product,
-because it tells them which of their changes would be breaking changes.
-Since the version number of a release follows from the changes in it,
-users can look at the number to see whether the release contains a
-breaking change.
-
-It can be hard to tell from the code alone what the public interface is,
-and a coding agent that has no policy to consult may guess wrongly. It
-might rename an option because the new name is clearer, without noticing
-that this is a breaking change for every script that uses the old one.
-On the other hand, it might keep an internal function for the sake of
-backward compatibility, although nobody needs it.
-
 ## Sources
 
 - Semantic Versioning 2.0.0: the declared public API.

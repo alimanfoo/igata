@@ -26,23 +26,6 @@ project runs on each change.
 5. If reviewers repeatedly miss violations of a rule that can be checked
    automatically, add a check for it.
 
-## Rationale
-
-During a long session, a rule may drop out of a coding agent's context,
-and the agent may then break it. If there is a check for the rule,
-however, the violation can still be detected. For example, a project
-might require every text file to be opened with an explicit encoding; a
-linter can report any call that leaves the encoding out.
-
-Checks that run on every commit tell the author about a mistake while
-they are still working on the change. An agent that is trying to finish
-may skip a commit hook that fails, so the checks are run in continuous
-integration as well. They cannot be skipped there, provided that a
-change can be merged only when they pass.
-
-The document shows what is checked automatically, so that reviewers know
-what they still have to look for.
-
 ## Sources
 
 - Martin Fowler, "Continuous Integration", 2006.

@@ -13,11 +13,6 @@ addresses, and what it aims to achieve.
 2. State the purpose as briefly as the problem allows, without
    prescribing a solution.
 
-## Rationale
-
-A request, seen alone, does not say which of several plausible choices
-serves the project. The purpose does.
-
 ## Sources
 
 - ISO/IEC/IEEE 29148:2018: the business purpose.

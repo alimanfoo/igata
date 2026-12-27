@@ -17,13 +17,6 @@ compacted.
 2. Include a step to read the maintained developer documentation in
    full, except for any document that only one task needs.
 
-## Rationale
-
-A coding agent begins each session with only what its context and the
-repository give it. Without stated steps, it begins from whatever it
-happens to read. After a compaction, it works from its own summary of
-the project's documents, not from the documents themselves.
-
 ## Sources
 
 - Atul Gawande, _The Checklist Manifesto_, 2009: a checklist taken at

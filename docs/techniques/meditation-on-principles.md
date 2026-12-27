@@ -17,15 +17,6 @@ project, such as at the beginning of a session. The moment's image
 is 黙想 _mokusō_, the silent thought with which practice in a dojo
 begins.
 
-## Rationale
-
-A coding agent that turns to a problem straight after reading a
-principle reads the principle in the light of what it already means to
-do. Met first outside the work, in many forms, a principle keeps its own
-shape, and the thread that runs through those forms is the principle
-itself. The technique ends before the work begins, so that the work
-meets the principle as something that can push back.
-
 ## Sources
 
 - Mary L. Gick and Keith J. Holyoak, "Schema induction and analogical

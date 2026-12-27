@@ -20,11 +20,6 @@ follows.
 2. Direct the readers of the developer documentation to the statement
    first.
 
-## Rationale
-
-Whoever develops the project begins in one place, and from there finds
-everything that applies to the project, and why.
-
 ## Sources
 
 - ISO/IEC 27001:2022: the Statement of Applicability.

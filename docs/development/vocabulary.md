@@ -123,11 +123,6 @@ A position, found in good work rather than imposed on it, from which a
 project's choices are reasoned. Its image is 理 _ri_, the grain of jade,
 along which the stone is worked.
 
-## rationale
-
-The reasons for the form of a practice or technique. Its image is 理合
-_riai_, the fitting of a form to its principle.
-
 ## adopt
 
 To keep a practice's form as stated. Its image is 守 _shu_, the first

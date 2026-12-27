@@ -24,27 +24,6 @@ product.
    For example, a check might reject a change that makes one component
    depend on another when it is not permitted to.
 
-## Rationale
-
-A person or a coding agent who is about to change a product has to
-decide where the change belongs, and this is easier if the intended
-architecture has been written down. The code shows only the architecture
-as it was implemented, which may already differ from the intended one.
-
-A coding agent may look at no more of the code than its task seems to
-require. If so, it may add code to a component that is not responsible
-for it, or introduce a dependency that was not intended. Suppose that an
-agent is asked to show a customer's balance on a web page, in a product
-where one component is responsible for all access to the database. The
-agent has not read that component, so it queries the database directly
-from the page. Since the page works, and the code does not show what was
-intended, the mistake can be hard to find.
-
-Over time, many changes of this kind can produce architectural erosion,
-in which the implemented architecture gradually departs from the
-intended one. An agent or a reviewer who has a description of the
-intended architecture can compare each change with it.
-
 ## Sources
 
 - ISO/IEC/IEEE 42010:2022: architecture description.

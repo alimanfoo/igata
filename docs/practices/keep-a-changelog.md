@@ -19,13 +19,6 @@ would notice.
    newest release first, and each release's changes grouped by kind.
 4. Write each entry for the project's users.
 
-## Rationale
-
-When a product has a new release, its users need to know what has
-changed for them, so that they can decide whether to take it, and what
-to do if they do. The commit history records every change, in the terms
-of those who made it, and does not say which ones users would notice.
-
 ## Sources
 
 - Keep a Changelog 1.1.0.

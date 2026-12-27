@@ -18,13 +18,6 @@ This practice concerns how a project makes a release of its product.
 1. Keep the document at `docs/development/release.md`.
 2. Use Semantic Versioning.
 
-## Rationale
-
-A release is rare enough that its steps are forgotten between releases,
-and consequential enough that a missed step reaches every user. A coding
-agent asked to make a release does what releases usually involve, not
-what this project's releases involve.
-
 ## Sources
 
 - Semantic Versioning 2.0.0.

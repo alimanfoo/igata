@@ -34,21 +34,6 @@ and its terms do not need entries of their own.
 3. If a definition is taken from elsewhere, cite its source.
 4. List deprecated terms last.
 
-## Rationale
-
-A common vocabulary lets people and coding agents communicate accurately
-about a project. Many of a project's concepts are named with common
-words. In a project about coding agents, for example, a session might be
-one run of an agent, whereas in a web application it is usually the time
-for which a user is logged in. If there is not enough context to
-disambiguate the word, an agent may take it in its common sense.
-
-Each concept needs a single term, because a reader who finds two terms
-in a document may suppose that they mean different things. Similarly, if
-one term is used for two concepts, the reader may confuse them.
-Deprecated terms are listed because they may still turn up in older code
-and issues, where a reader needs to know which term has replaced them.
-
 ## Sources
 
 - ISO 704:2022, _Terminology work — Principles and methods_.

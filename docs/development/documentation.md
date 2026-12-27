@@ -73,24 +73,22 @@ imperative in title case, a verb and then what the practice concerns,
 and is short enough to be said as a noun, as in "the Keep a Changelog
 practice". The document opens by defining its subject, and then states
 its scope: what the practice concerns, without requirements. It then has
-four sections, in this order:
+three sections, in this order:
 
 1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
 2. Recommendations: numbered, each an imperative.
-3. Rationale: the reasons for the practice's form.
-4. Sources: the established standards and practices on which the
+3. Sources: the established standards and practices on which the
    practice draws, never a project that adopts Igata.
 
 ## Form of a technique
 
 Each technique is one document of the user documentation, titled with
 the technique's name. It opens by stating its scope: what the technique
-concerns. It then has four sections, in this order:
+concerns. It then has three sections, in this order:
 
 1. Instructions: the technique itself, in imperatives addressed to
    whoever applies it, as prose or as numbered steps.
 2. Application: who applies the technique, a person, a coding agent or
    both, and at which moments.
-3. Rationale: the reasons for the technique's form.
-4. Sources: as for a practice.
+3. Sources: as for a practice.
