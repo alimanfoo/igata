@@ -1,42 +1,49 @@
 # Document Your Architecture
 
-The architecture of a product is its structure: the components from
-which it is built, and the relationships between them. A component might
-be a module, a library or a service. This practice concerns how a
-project describes the architecture of its product.
+The architecture of a product is its structure, that is, the components
+from which it is built and the relationships between them. The
+components might be modules, libraries or services; one of them might
+call another, for instance, or store data that another reads. This
+practice concerns how a project documents the architecture of its
+product.
 
 ## Requirements
 
-1. Describe the product's components: where each one is located in the
-   repository, what it is responsible for, and what it depends on.
-2. Maintain the description.
+1. Write a description of the components that make up the product. For
+   each one, say where it is in the repository, what it is responsible
+   for, and what it depends on.
+2. Maintain the description as the product changes.
 
 ## Recommendations
 
-1. Keep the description in one document, at
+1. Put the whole description in one document,
    `docs/development/architecture.md`.
-2. Describe the architecture at a level of abstraction that changes
-   rarely, and leave implementation details to the code.
-3. Where possible, add automated checks that enforce the architecture,
-   such as a check on which components may depend on which.
+2. Choose a level of abstraction at which the description will seldom
+   have to change. Implementation details are better left to the code.
+3. If the architecture can be enforced by automated checks, add them.
+   For example, a check might reject a change that makes one component
+   depend on another when it is not permitted to.
 
 ## Rationale
 
-A description of the architecture tells people and coding agents what
-the intended architecture is, and so helps them to decide where a change
-belongs. The code shows only the implemented architecture, which may
-already differ from the intended one.
+A person or a coding agent who is about to change a product has to
+decide where the change belongs, and this is easier if the intended
+architecture has been written down. The code shows only the architecture
+as it was implemented, which may already differ from the intended one.
 
-A coding agent may read only the code that its task touches, and then
-put new code in a component that is not responsible for it, or add a
-dependency that was not intended. For example, an agent that is asked to
-show a customer's balance on a web page might query the database from
-the page itself, although another component is responsible for all
-database access. Since the page works, and the code does not show what
-was intended, this kind of mistake can be hard to find. When many such
-changes are made, the result can be architectural erosion, in which the
-implemented architecture gradually departs from the intended one. A
-reviewer who has the description can compare each change with it.
+A coding agent may look at no more of the code than its task seems to
+require. If so, it may add code to a component that is not responsible
+for it, or introduce a dependency that was not intended. Suppose that an
+agent is asked to show a customer's balance on a web page, in a product
+where one component is responsible for all access to the database. The
+agent has not read that component, so it queries the database directly
+from the page. Since the page works, and the code does not show what was
+intended, the mistake can be hard to find.
+
+Over time, many changes of this kind can produce architectural erosion,
+in which the implemented architecture gradually departs from the
+intended one. An agent or a reviewer who has a description of the
+intended architecture can compare each change with it.
 
 ## Sources
 
