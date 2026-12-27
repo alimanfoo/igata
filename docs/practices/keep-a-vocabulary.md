@@ -36,15 +36,18 @@ and its terms do not need entries of their own.
 
 ## Rationale
 
+A common vocabulary lets people and coding agents communicate accurately
+about a project.
+
 A project has concepts of its own, and names many of them with common
 words. In one project, for example, a session might be one run of a
-coding agent, rather than a user's login session. A coding agent takes
-such a word in its common sense, because it shares none of the project's
-understanding of the word except what is written. The vocabulary writes
-that understanding down.
+coding agent, rather than a user's login session. If there is not enough
+context to disambiguate such a word, a coding agent may take it in its
+common sense.
 
-If a project has no vocabulary, its people and coding agents come to use
-several terms for one concept, and the same term for different concepts.
+People may also find a coding agent's output hard to follow if it does
+not use terms consistently, for example if it uses several terms for one
+concept, or the same term for different concepts.
 
 ## Sources
 
