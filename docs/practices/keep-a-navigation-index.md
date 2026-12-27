@@ -1,38 +1,46 @@
 # Keep a Navigation Index
 
-A navigation index is an outline of a project's code and documentation,
-which coding agents use to find what is relevant to a task. It might
-list the files, the functions that each file defines, and the headings
-of each document. This practice concerns how a project keeps and uses
-one.
+A navigation index is an outline of what a project's code and
+documentation contain. For each source file, it might list the functions
+and classes that the file defines; for each document, it might list the
+headings. A coding agent uses the index to find what is relevant to its
+task. This practice concerns how a project keeps such an index and uses
+it.
 
 ## Requirements
 
-1. Maintain a navigation index of the project's code and documentation.
-2. Direct coding agents to consult the index before they search the
-   repository, and tell them how to keep it up to date.
+1. Make a navigation index that covers both the code and the
+   documentation of the project, and maintain it.
+2. Tell coding agents to look in the index before they search the
+   repository, and explain to them how to keep it up to date.
 
 ## Recommendations
 
-1. Generate the index with an automated tool, such as
+1. Use an automated tool to generate the index. One such tool is
    [uncoded](https://alimanfoo.github.io/uncoded/).
-2. If the project has an agent boot sequence, include steps that update
-   the index, and that load any instructions, skills or tools needed to
-   use it.
+2. If the project has an agent boot sequence, make updating the index
+   one of its steps, together with loading whatever instructions, skills
+   or tools an agent needs in order to use it.
 
 ## Rationale
 
-A repository is often too large for a coding agent's context window, so
-the agent has to choose what to read. A navigation index gives it an
-outline of the repository to choose from, before it searches. Without
-one, an agent tends to guess search terms, and since a search finds only
-what matches them, the agent may miss something relevant, and may not
-realise that anything is missing. For example, an agent looking for the
-code that formats dates might search for `format_date`, and miss a
-function called `to_iso` that formats some of them.
+Many repositories are too large to fit in the context window of a coding
+agent, so the agent must decide which files to read. An index is useful
+here, since the agent can look over an outline of the whole repository
+before it searches for anything.
 
-The index has to be updated as the agent works, because the repository
-changes and an index that is out of date can mislead the agent.
+An agent that has no index tends to begin by searching for words that it
+expects to find. This works if it guesses the right words, but a search
+returns only what matches them, so the agent may miss something relevant
+without realising it. Suppose that an agent has to change the way that
+dates are printed. It searches for `format_date`, finds one function,
+and changes it. However, some of the dates are printed by another
+function, called `to_iso`, which the search did not return. An entry for
+`to_iso` in the index would show that there is another place to look.
+
+The index must be updated as the work goes on, because the agent itself
+is changing the repository. An index that is out of date can mislead the
+agent, for example by sending it to a function that has been renamed.
 
 ## Sources
 
