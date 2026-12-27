@@ -45,9 +45,9 @@ Each practice is one document of the user documentation, titled with the
 practice's name, and its file is named to match. The name is an
 imperative in title case, a verb and then what the practice concerns,
 and is short enough to be said as a noun, as in "the Keep a Changelog
-practice". The document opens by stating its scope: what the practice
-concerns, without requirements. It then has four sections, in this
-order:
+practice". The document opens by defining its subject, and then states
+its scope: what the practice concerns, without requirements. It then has
+four sections, in this order:
 
 1. Requirements: numbered, each an imperative. Permissions, with _may_,
    and exceptions follow the list.
