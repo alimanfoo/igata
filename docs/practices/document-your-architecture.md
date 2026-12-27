@@ -1,11 +1,13 @@
 # Document Your Architecture
 
-This practice concerns the architecture of a project's product: its
-components, and the relationships between them.
+The architecture of a product is its structure: the components from
+which it is built, and the relationships between them. A component might
+be a module, a library or a service. This practice concerns how a
+project describes the architecture of its product.
 
 ## Requirements
 
-1. Describe the product's components, where each is located in the
+1. Describe the product's components: where each one is located in the
    repository, what it is responsible for, and what it depends on.
 2. Maintain the description.
 
@@ -16,15 +18,25 @@ components, and the relationships between them.
 2. Describe the architecture at a level of abstraction that changes
    rarely, and leave implementation details to the code.
 3. Where possible, add automated checks that enforce the architecture,
-   such as the permitted dependencies between components.
+   such as a check on which components may depend on which.
 
 ## Rationale
 
-A coding agent reads the code that its task touches, and infers the
-rest. It places code wherever it happens to be working, rather than in
-the component responsible, and adds whatever dependency is convenient.
-The code shows which dependencies exist, not which are intended, so each
-such change looks plausible, and together they erode the architecture.
+A description of the architecture tells people and coding agents what
+the intended architecture is, and so helps them to decide where a change
+belongs. The code shows only the implemented architecture, which may
+already differ from the intended one.
+
+A coding agent may read only the code that its task touches, and then
+put new code in a component that is not responsible for it, or add a
+dependency that was not intended. For example, an agent that is asked to
+show a customer's balance on a web page might query the database from
+the page itself, although another component is responsible for all
+database access. Since the page works, and the code does not show what
+was intended, this kind of mistake can be hard to find. When many such
+changes are made, the result can be architectural erosion, in which the
+implemented architecture gradually departs from the intended one. A
+reviewer who has the description can compare each change with it.
 
 ## Sources
 
