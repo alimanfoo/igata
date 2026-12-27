@@ -18,8 +18,8 @@ keeps and uses one.
 5. Use the vocabulary's terms in the project's code, documents and
    issues, and not the deprecated ones.
 
-The vocabulary may also state how its concepts are related, and any
-rules that apply to them.
+The vocabulary may also state the relations between its concepts, and
+any rules that apply to them.
 
 An entry may refer to a definition elsewhere in the project, which is
 then authoritative. The vocabulary may also refer to a document that
@@ -44,7 +44,7 @@ understanding of the word except what is written. The vocabulary writes
 that understanding down.
 
 If a project has no vocabulary, its people and coding agents come to use
-several names for one concept, and the same name for different concepts.
+several terms for one concept, and the same term for different concepts.
 
 ## Sources
 
