@@ -19,7 +19,7 @@ practice concerns the checks that a project runs on each change.
    check is not practical to run on every commit, run it in continuous
    integration alone.
 3. If the project has an agent boot sequence, include a step that
-   installs any checks that run on every commit and are not yet
+   installs any commit hooks that run the checks and are not yet
    installed.
 4. Protect the default branch, so that a change can be merged only when
    its checks pass.
@@ -28,10 +28,10 @@ practice concerns the checks that a project runs on each change.
 
 ## Rationale
 
-In a long session, a rule that a coding agent read at the start may drop
-out of its context, and the agent may then break it. If the rule is
-checked automatically, the mistake is still caught, and reviewers can
-spend their time on things that cannot be checked automatically.
+A rule that a coding agent must remember may drop out of its context in
+a long session, and is then easily broken. If the rule is checked
+automatically, a violation is still detected, and reviewers can spend
+their time on things that cannot be checked automatically.
 
 An agent that is trying to finish its work may bypass a check that
 fails, for example by skipping the commit hook. An instruction not to do
@@ -39,8 +39,8 @@ this can be forgotten like any other, which is why the practice asks for
 mechanisms that prevent it.
 
 The document tells people and coding agents where the checks are
-defined. Anyone reviewing a change can use it to find out what has
-already been checked, and what is left to review.
+defined. A reviewer can use it to find out what has already been
+checked, and what is left to review.
 
 ## Sources
 
