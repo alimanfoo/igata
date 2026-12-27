@@ -33,10 +33,28 @@ the book, which are in the
 Where an image from Japanese tradition guides a concept, it follows the
 definition, briefly, with its source where it has one.
 
+## Content refinement protocol
+
+Once a passage has been drafted, settle its content in four passes, one
+at a time and in this order:
+
+1. **Generality.** Ask whether the draft dwells on one detail or one
+   side of its subject, and misses a more general or more obvious point.
+2. **Accuracy.** Ask whether each claim is true as stated, or is wrong,
+   exaggerated or oversimplified.
+3. **Redundancy.** Remove anything that its audience does not need,
+   either because it is said elsewhere or because they would do nothing
+   differently without it.
+4. **Coherence.** Ask whether the passage agrees with itself and with
+   the rest of the documentation. If another document is the one at
+   fault, correct it too.
+
+Then apply the style refinement protocol.
+
 ## Style refinement protocol
 
-Settle what a new or changed passage means before refining its style.
-Then refine it in four passes, one at a time and in this order:
+Once the content of a passage is settled, refine its style in four
+passes, one at a time and in this order:
 
 1. **Style transfer.** Rewrite the passage in the voice that the
    register describes.
