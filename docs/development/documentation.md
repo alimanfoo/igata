@@ -33,6 +33,23 @@ the book, which are in the
 Where an image from Japanese tradition guides a concept, it follows the
 definition, briefly, with its source where it has one.
 
+## Refining prose
+
+Settle what a new or changed passage means before refining its style.
+Then refine it in four passes, one at a time and in this order:
+
+1. **Style transfer.** Rewrite the passage in the voice that the
+   register describes.
+2. **Claudisms.** Find and remove the habits of phrasing that are
+   typical of a coding agent.
+3. **Technical terms.** Use an established technical term where it makes
+   the meaning clearer or more precise, without loss of generality.
+4. **Meaning.** Compare the passage with the draft, sentence by
+   sentence, and restore any meaning that was lost or changed.
+
+The comparison comes last because each of the other passes can change
+the meaning.
+
 ## Form of a practice
 
 Each practice is one document of the user documentation, titled with the
