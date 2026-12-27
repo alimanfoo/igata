@@ -1,8 +1,5 @@
 # State Your Principles
 
-A principle is a position from which a project's choices are reasoned.
-This practice concerns how a project states its principles.
-
 ## Requirements
 
 1. State the project's principles in one document.

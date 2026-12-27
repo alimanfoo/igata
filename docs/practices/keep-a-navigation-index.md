@@ -1,9 +1,5 @@
 # Keep a Navigation Index
 
-A navigation index is an outline of a project's code and documentation,
-which coding agents use to find what is relevant to a task. This
-practice concerns how a project keeps and uses one.
-
 ## Requirements
 
 1. Maintain a navigation index of the project's code and documentation.

@@ -1,8 +1,5 @@
 # Describe Product Behaviour
 
-A product's behaviour is what it does, as its users see it. This
-practice concerns how a project describes the behaviour that it intends.
-
 ## Requirements
 
 1. Describe the product's intended behaviour from the point of view of

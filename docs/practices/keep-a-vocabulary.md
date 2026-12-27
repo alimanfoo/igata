@@ -1,9 +1,5 @@
 # Keep a Vocabulary
 
-A vocabulary lists the terms that a project uses for the concepts of its
-domain, and defines each one. This practice concerns how a project keeps
-a vocabulary and uses it.
-
 ## Requirements
 
 1. Keep one vocabulary that defines each concept particular to the

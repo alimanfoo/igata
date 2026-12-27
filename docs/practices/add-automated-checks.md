@@ -1,10 +1,5 @@
 # Add Automated Checks
 
-An automated check is a program that verifies a change to a project; the
-change either passes or fails. Linters, type checkers and test suites
-can all be used as checks. This practice concerns the checks that a
-project runs on each change.
-
 ## Requirements
 
 1. Add checks that suit the type of project, following current best

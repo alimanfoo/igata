@@ -55,14 +55,14 @@ New practices:
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
   to the next.
-- Every practice now opens by defining its subject, and is reworded in a
-  new style. No requirement or recommendation changes in meaning or
-  number.
+- The practices are reworded in a new style. No requirement or
+  recommendation changes in meaning or number.
 
 ### Removed
 
-- The practices and techniques no longer have a Rationale section. No
-  requirement, recommendation or instruction changes.
+- The practices and techniques no longer have a Rationale section, and
+  the practices no longer have an opening paragraph. No requirement,
+  recommendation or instruction changes.
 
 ## 0.5.0 - 2026-12-23
 

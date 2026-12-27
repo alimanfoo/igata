@@ -1,9 +1,5 @@
 # Define Documentation Conventions
 
-Documentation conventions are the rules by which a project organises,
-writes and maintains its documentation. This practice concerns how a
-project defines them.
-
 ## Requirements
 
 1. Make each document user documentation or developer documentation, and

@@ -1,9 +1,5 @@
 # Document Your Release Process
 
-A release is a version of a product that is made available to its users.
-This practice concerns how a project documents the way that it makes
-one.
-
 ## Requirements
 
 1. State, in one document, how a release is made.

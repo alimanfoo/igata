@@ -1,9 +1,5 @@
 # Use Issue Types and Templates
 
-An issue type says what kind of work an issue describes, and an issue
-template sets out what an issue of one type should say. This practice
-concerns the issue types and templates that a project uses.
-
 ## Requirements
 
 1. Define, in one document, the types of issue that the project uses.

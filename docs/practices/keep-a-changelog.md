@@ -1,8 +1,5 @@
 # Keep a Changelog
 
-A changelog records, for each release of a product, the changes that its
-users would notice. This practice concerns how a project keeps one.
-
 ## Requirements
 
 1. Keep one changelog that records, for each release, each change that

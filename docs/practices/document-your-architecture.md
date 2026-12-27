@@ -1,9 +1,5 @@
 # Document Your Architecture
 
-The architecture of a product is its structure: its components, and the
-relationships between them. This practice concerns how a project
-describes the architecture of its product.
-
 ## Requirements
 
 1. Describe the product's components: where each one is located in the

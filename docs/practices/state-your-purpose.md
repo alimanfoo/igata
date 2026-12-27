@@ -1,8 +1,5 @@
 # State Your Purpose
 
-A project's purpose is the problem that it addresses, and what it aims
-to achieve. This practice concerns how a project states its purpose.
-
 ## Requirements
 
 1. State the project's purpose in one document.

@@ -1,10 +1,5 @@
 # Define an Agent Boot Sequence
 
-An agent boot sequence is the series of steps by which a coding agent
-prepares to work on a project. The agent takes them at the start of each
-session, and again after its context is compacted. This practice
-concerns how a project defines the sequence.
-
 ## Requirements
 
 1. State, in one place, the steps that a coding agent takes at the start

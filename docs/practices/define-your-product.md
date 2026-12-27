@@ -1,9 +1,5 @@
 # Define Your Product
 
-A project's product is what the project makes for its users, such as a
-piece of software or a set of practices. This practice concerns how a
-project says what its product is, and who uses it.
-
 ## Requirements
 
 1. State, in one document, what the project's product is, who uses it,

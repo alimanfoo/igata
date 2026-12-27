@@ -1,9 +1,5 @@
 # Make Changes Visible
 
-A change is visible when everyone who works on the project can see what
-is being done, and why. This practice concerns how a project makes its
-changes visible.
-
 ## Requirements
 
 1. Before starting a change, make sure that an open issue says what is

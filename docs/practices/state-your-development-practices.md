@@ -1,9 +1,5 @@
 # State Your Development Practices
 
-A statement of practices lists the practices that a project follows, and
-says how it follows each one. This practice concerns how a project keeps
-its statement.
-
 ## Requirements
 
 1. Keep one statement of practices that lists each practice that the

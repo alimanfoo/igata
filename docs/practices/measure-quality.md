@@ -1,9 +1,5 @@
 # Measure Quality
 
-A quality metric expresses an attribute of a product, such as its
-reliability or performance, as a number. This practice concerns how a
-project measures the quality of its product.
-
 ## Requirements
 
 1. Define, in one document, quality metrics that suit the type of

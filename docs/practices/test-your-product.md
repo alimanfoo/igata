@@ -1,9 +1,5 @@
 # Test Your Product
 
-A test runs a product, or one of its components, to evaluate whether it
-behaves as expected. This practice concerns the tests of a project's
-product.
-
 ## Requirements
 
 1. Add tests that suit the type of project, following current best

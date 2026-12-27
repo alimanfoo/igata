@@ -1,9 +1,5 @@
 # State Your Compatibility Policy
 
-A compatibility policy says what the users of a product can rely on from
-one release to the next. This practice concerns how a project states its
-policy.
-
 ## Requirements
 
 1. Maintain one document that declares the product's public interface:
