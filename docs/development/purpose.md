@@ -6,10 +6,10 @@ People and coding agents, working together, pass each other without
 meeting: each sincere, each understanding something different. This
 is すれ違い _surechigai_.
 
-They miss each other in meaning. A coding agent reads each word in its
-common sense, and a project's words lose what they mean there. A person
-assumes a context that was never written, because among people it never
-needed to be.
+They miss each other in meaning. If there is not enough context to
+disambiguate a word, a coding agent may read it in its common sense, and
+miss what it means in the project. A person assumes a context that was
+never written, because among people it never needed to be.
 
 They miss each other in memory. A coding agent begins each session with
 only what the repository and the conversation hold, and in a long
