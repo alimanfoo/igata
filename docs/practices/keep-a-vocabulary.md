@@ -1,42 +1,51 @@
 # Keep a Vocabulary
 
-This practice concerns the concepts of a project's domain, and the terms
-for them.
+A vocabulary is a document that defines the concepts of a project's
+domain, and the terms for them. This practice concerns how a project
+keeps and uses one.
 
 ## Requirements
 
-1. Keep one vocabulary, which defines each concept particular to the
-   project, including each that it names with a common word.
-2. Give each concept one term, and each term one concept. Give an
-   established concept its field's established term.
-3. Write each definition so that it can replace its term, and is not
-   circular.
-4. List deprecated terms in the vocabulary, each with its replacement.
+1. Keep one vocabulary that defines each concept particular to the
+   project, including any that the project names with a common word.
+2. Give each concept one term, and do not use that term for any other
+   concept. If a concept is already established in its field, use the
+   field's established term for it.
+3. Write each definition so that it can replace its term in a sentence,
+   and is not circular.
+4. List deprecated terms in the vocabulary, each with the term that
+   replaces it.
 5. Use the vocabulary's terms in the project's code, documents and
-   issues, and not its deprecated ones.
+   issues, and not the deprecated ones.
 
-The vocabulary may state the relations between its concepts and the
-rules that apply to them. An entry may refer to a definition elsewhere
-in the project, which is then authoritative. The vocabulary may also
-refer to a document that defines some of the project's concepts, if that
-document marks each term where it is defined. The document's definitions
-are then authoritative, and its terms need no entries of their own.
+The vocabulary may also state how its concepts are related, and any
+rules that apply to them.
+
+An entry may refer to a definition elsewhere in the project, which is
+then authoritative. The vocabulary may also refer to a document that
+defines some of the project's concepts, if the document marks each term
+where it is defined. The document's definitions are then authoritative,
+and its terms do not need entries of their own.
 
 ## Recommendations
 
 1. Keep the vocabulary at `docs/development/vocabulary.md`.
 2. Give each term its own heading.
-3. Cite the source of a definition taken from elsewhere.
+3. If a definition is taken from elsewhere, cite its source.
 4. List deprecated terms last.
 
 ## Rationale
 
-A project forms concepts of its own, and names many of them with common
-words. A coding agent reads each word in its common meaning, and has no
-shared understanding to correct it except what is written. The
-vocabulary writes that understanding down: it is the written part of the
-project's 場 _ba_. Without a vocabulary, one thing gathers many names,
-and one name many meanings.
+A project has concepts of its own, and names many of them with common
+words. In one project, for example, a session might be one run of a
+coding agent, rather than a user's login session. A coding agent takes
+such a word in its common sense, because it shares none of the project's
+understanding of the word except what is written. The vocabulary writes
+that understanding down. It is the written part of the project's 場
+_ba_.
+
+If a project has no vocabulary, its people and coding agents come to use
+several names for one concept, and the same name for different concepts.
 
 ## Sources
 

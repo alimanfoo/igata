@@ -60,10 +60,10 @@ New practices:
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
   to the next.
-- The Add Automated Checks practice is reworded, and opens by saying
-  what an automated check is. This is a trial of a plainer voice for
-  Igata's documentation. No requirement or recommendation changes in
-  meaning or number.
+- The Add Automated Checks and Keep a Vocabulary practices are reworded,
+  and each opens by defining its subject. This is a trial of a plainer
+  voice for Igata's documentation. No requirement or recommendation
+  changes in meaning or number.
 
 ## 0.5.0 - 2026-12-23
 
