@@ -25,8 +25,8 @@ Every document of Igata, the entry points included, is maintained.
 ## Register
 
 All of Igata's documentation, user and developer alike, is written in
-the voice of Brian Kernighan, as in _The C Programming Language_, but in
-British English. Compare a draft with the introduction and Chapter 3 of
+the style of Brian Kernighan, as in _The C Programming Language_, but in
+British English. The style exemplar is the introduction and Chapter 3 of
 the book, which are in the
 [publisher's sample](https://www.ciscopress.com/content/images/9780131103627/samplepages/0131103628.pdf).
 
@@ -56,12 +56,12 @@ Then apply the style refinement protocol.
 Once the content of a passage is settled, refine its style in four
 passes, one at a time and in this order:
 
-1. **Style transfer.** Rewrite the passage in the voice that the
-   register describes.
-2. **Claudisms.** Find and remove the habits of phrasing that are
-   typical of a coding agent.
-3. **Technical terms.** Use an established technical term where it makes
+1. **Technical terms.** Use an established technical term where it makes
    the meaning clearer or more precise, without loss of generality.
+2. **Style transfer.** Reread the style exemplar, then rewrite the
+   passage in its style.
+3. **Claudisms.** Find and remove the habits of phrasing that are
+   typical of a coding agent and that the style exemplar does not share.
 4. **Meaning.** Compare the passage with the draft, sentence by
    sentence, and restore any meaning that was lost or changed.
 
