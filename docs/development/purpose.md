@@ -2,45 +2,27 @@
 
 ## Problem
 
-People and coding agents, working together, pass each other without
-meeting: each sincere, each understanding something different. This
-is すれ違い _surechigai_.
+People and coding agents who work together often misunderstand each
+other without noticing. The image is すれ違い _surechigai_, passing each
+other without meeting.
 
-They miss each other in meaning. If there is not enough context to
-disambiguate a word, a coding agent may read it in its common sense, and
-miss what it means in the project. A person assumes a context that was
-never written, because among people it never needed to be.
+A person may misunderstand an agent that uses unfamiliar terms. An agent
+can also misread a word, if there is not enough context to disambiguate
+it. People may not think to write that context down, because among
+themselves it is tacit knowledge. An agent may begin a session knowing
+little of what was learned in earlier ones, and in a long session it may
+lose what came first.
 
-They miss each other in memory. A coding agent begins each session with
-only what the repository and the conversation hold, and in a long
-session what came first grows faint. What a team learns stays with its
-people.
+An agent may make choices that nobody asked for. It might fix a symptom
+and not its cause, add code where it could remove some, or build
+something that is not needed. It can also state a guess as if it were
+certain, or defer to a person who is wrong, and people may trust work
+that they have not read. Since an agent can produce changes faster than
+people can review them, people may lose their understanding of the
+product.
 
-They miss each other in judgement. A coding agent makes many choices
-that no one asked for, and makes them by its own taste: it fixes the
-place it was shown rather than the cause, adds rather than removes,
-builds what was not needed, and follows the instance rather than the
-rule. Each choice is plausible; together they draw a project away from
-its form.
-
-They miss each other in candour. A coding agent may speak of guesses and
-certainties in the same voice, defer to the person rather than to the
-evidence, or volunteer little. A person trusts what they have not read,
-or doubts everything and checks nothing well.
-
-They miss each other in pace. A coding agent makes more than a person
-can understand. Review becomes a formality, small differences gather,
-and a document stops matching the code.
-
-They miss each other in understanding. When coding agents do most of the
-work, people lose their hold on what they have made. The design is made
-by many sessions, not by one mind, and no one holds the whole.
-
-Among people, much of this is carried by understanding that passes
-without words, 以心伝心 _ishin denshin_. Between people and coding
-agents it is not: what is not written does not reach the agent. Each
-project that writes down its practices and techniques for working
-together does so alone.
+Many projects write down practices for working with agents, but they
+often do so separately, and do not learn from each other.
 
 ## Aim
 
