@@ -17,9 +17,6 @@
 3. In the template, ask for at least:
    - What the change does, and why.
    - Which issues it addresses, and which of them it resolves.
-   - Evidence that the checks pass, that the maintained documents are
-     still accurate, and that whatever the change replaces has been
-     removed.
 4. In the conventions, require at least that:
    - Each pull request to the default branch is reviewed by a coding
      agent other than its author, and then approved by a person, before
