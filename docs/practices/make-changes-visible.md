@@ -1,8 +1,5 @@
 # Make Changes Visible
 
-This practice concerns how changes to a project are made visible to
-everyone who works on it.
-
 ## Requirements
 
 1. Before starting a change, make sure that an open issue says what is
@@ -20,15 +17,6 @@ trivial corrections, if it states which.
    pull request.
 2. Open each pull request as a draft, as early as possible, so that
    others can see work in progress.
-
-## Rationale
-
-A coding agent tends to go straight from a request to a change. The
-reason stays in its session, out of sight, and others learn of the
-change only once it is finished, when it is harder to question. If the
-need is written down first, and the work is done in the open, people can
-question both while there is still time, and can find out later why the
-change was made.
 
 ## Sources
 

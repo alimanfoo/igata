@@ -1,11 +1,8 @@
 # Document Your Architecture
 
-This practice concerns the architecture of a project's product: its
-components, and the relationships between them.
-
 ## Requirements
 
-1. Describe the product's components, where each is located in the
+1. Describe the product's components: where each one is located in the
    repository, what it is responsible for, and what it depends on.
 2. Maintain the description.
 
@@ -16,15 +13,7 @@ components, and the relationships between them.
 2. Describe the architecture at a level of abstraction that changes
    rarely, and leave implementation details to the code.
 3. Where possible, add automated checks that enforce the architecture,
-   such as the permitted dependencies between components.
-
-## Rationale
-
-A coding agent reads the code that its task touches, and infers the
-rest. It places code wherever it happens to be working, rather than in
-the component responsible, and adds whatever dependency is convenient.
-The code shows which dependencies exist, not which are intended, so each
-such change looks plausible, and together they erode the architecture.
+   such as a check on which components may depend on which.
 
 ## Sources
 

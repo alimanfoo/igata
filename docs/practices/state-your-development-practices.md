@@ -1,16 +1,13 @@
 # State Your Development Practices
 
-This practice concerns how a project states the practices that it
-follows.
-
 ## Requirements
 
-1. Keep one statement of practices, which lists each practice that the
+1. Keep one statement of practices that lists each practice that the
    project follows, and links to each document that a practice requires.
 2. In the statement, link to each practice taken from a reference,
    identify the reference and its version, and say whether the project
-   adopts the practice or adapts it. Where the project adapts a
-   practice, state each change and its reason.
+   adopts the practice or adapts it. If the project adapts a practice,
+   state each change and its reason.
 3. In the statement, state each other practice, or link to where the
    project states it.
 
@@ -19,11 +16,6 @@ follows.
 1. Keep the statement at `docs/development/practices.md`.
 2. Direct the readers of the developer documentation to the statement
    first.
-
-## Rationale
-
-Whoever develops the project begins in one place, and from there finds
-everything that applies to the project, and why.
 
 ## Sources
 

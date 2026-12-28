@@ -1,8 +1,5 @@
 # Use Issue Types and Templates
 
-This practice concerns the types of issue that a project uses, and the
-template for each type.
-
 ## Requirements
 
 1. Define, in one document, the types of issue that the project uses.
@@ -32,20 +29,10 @@ template for each type.
    - Enhancement proposal: what problem it would solve, and how the
      product should behave.
    - Maintenance task: what work is needed, and why it is worth doing.
-5. When the project describes its product's behaviour, ask in the bug
+5. If the project describes its product's behaviour, ask in the bug
    report template which of the described behaviours is contradicted, if
    any.
 6. Have each template apply its type to the issue, such as by a label.
-
-## Rationale
-
-Different types of issue call for different work, and need different
-information. A bug report, for example, must explain how to reproduce
-the defect, while an enhancement proposal must explain the problem to be
-solved. Defining the types helps to ensure that issues are classified
-consistently, and a template for each type prompts its author for the
-information needed. Without these, a coding agent may classify similar
-issues differently, or omit information that is needed to resolve them.
 
 ## Sources
 

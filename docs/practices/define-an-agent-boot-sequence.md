@@ -1,9 +1,5 @@
 # Define an Agent Boot Sequence
 
-This practice concerns the steps that ground a coding agent in a
-project, at the start of each session and after its context is
-compacted.
-
 ## Requirements
 
 1. State, in one place, the steps that a coding agent takes at the start
@@ -16,13 +12,6 @@ compacted.
 1. State the steps in `AGENTS.md`, or its equivalent.
 2. Include a step to read the maintained developer documentation in
    full, except for any document that only one task needs.
-
-## Rationale
-
-A coding agent begins each session with only what its context and the
-repository give it. Without stated steps, it begins from whatever it
-happens to read. After a compaction, it works from its own summary of
-the project's documents, not from the documents themselves.
 
 ## Sources
 

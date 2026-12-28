@@ -29,18 +29,6 @@ A coding agent applies this technique after each step that generates or
 rewrites work, such as a draft or a change, and whenever a person asks
 it to reflect on its work or to refine it.
 
-## Rationale
-
-A coding agent counts its work done once it is plausible, adds rather
-than removes, and does not know when to stop. Looking back names what
-does not yet fit. Perfection cannot be reached, so the looking back
-always finds something, and the decision to stop is what ends the
-technique. One considered change at a time keeps the work from being
-rewritten whole. A change can introduce a fault of its own, or leave
-something else out of date, so each change is followed by another look
-back. Telling the person what was left keeps them in the rhythm of the
-work.
-
 ## Sources
 
 - W. Edwards Deming, _Out of the Crisis_, 1986: the Shewhart cycle,

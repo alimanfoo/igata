@@ -1,17 +1,14 @@
 # Define Documentation Conventions
 
-This practice concerns how a project's documentation is organised,
-written and kept.
-
 ## Requirements
 
 1. Make each document user documentation or developer documentation, and
    keep it in a location that shows which.
 2. Give each kind of documentation one register, and write each of its
    documents in it.
-3. Keep a documentation guide, which states where each kind is kept, the
+3. Keep a documentation guide that states where each kind is kept, the
    register of each kind, and which documents are maintained.
-4. When a change makes a maintained document inaccurate or incomplete,
+4. If a change makes a maintained document inaccurate or incomplete,
    correct the document in the same change.
 
 The README and `AGENTS.md`, or its equivalent, are entry points, and may
@@ -25,12 +22,6 @@ apply to them.
 2. Keep user documentation in `docs/`, outside `docs/development/`, and
    developer documentation in `docs/development/`.
 3. Link from the README to the beginning of each kind.
-
-## Rationale
-
-A reader, person or agent, knows at once whether a document is meant for
-them and how to read it, and can trust a maintained document to describe
-the project as it is.
 
 ## Sources
 

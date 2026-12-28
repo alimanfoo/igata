@@ -1,11 +1,8 @@
 # Keep a Changelog
 
-This practice concerns the record of the changes that a project's users
-would notice.
-
 ## Requirements
 
-1. Keep one changelog, which records, for each release, each change that
+1. Keep one changelog that records, for each release, each change that
    the project's users would notice.
 2. Record each such change before making the release that includes it.
 
@@ -18,13 +15,6 @@ would notice.
    [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/): the
    newest release first, and each release's changes grouped by kind.
 4. Write each entry for the project's users.
-
-## Rationale
-
-When a product has a new release, its users need to know what has
-changed for them, so that they can decide whether to take it, and what
-to do if they do. The commit history records every change, in the terms
-of those who made it, and does not say which ones users would notice.
 
 ## Sources
 

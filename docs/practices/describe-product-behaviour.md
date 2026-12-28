@@ -1,11 +1,8 @@
 # Describe Product Behaviour
 
-This practice concerns the intended behaviour of a project's product, as
-its users see it.
-
 ## Requirements
 
-1. Describe the product's intended behaviour, from the point of view of
+1. Describe the product's intended behaviour from the point of view of
    its users.
 2. Maintain the description.
 3. Treat behaviour of the product that contradicts the description as a
@@ -22,15 +19,6 @@ its users see it.
    are expected, and how the product handles each.
 4. Give each behaviour its own heading, so that an issue or a change can
    cite it.
-
-## Rationale
-
-A coding agent sees what a product does, not what it is meant to do, and
-cannot tell an intended behaviour from an accident of the code. The
-description tells the agent what is meant, and a story is the form that
-people and agents both read most easily. Unless a coding agent is told
-which errors and faults are expected, it guards against every failure it
-can imagine.
 
 ## Sources
 

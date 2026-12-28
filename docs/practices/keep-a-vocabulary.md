@@ -1,9 +1,5 @@
 # Keep a Vocabulary
 
-A vocabulary is a document that defines the concepts of a project's
-domain, and the terms for them. This practice concerns how a project
-keeps and uses one.
-
 ## Requirements
 
 1. Keep one vocabulary that defines each concept particular to the
@@ -15,8 +11,8 @@ keeps and uses one.
    and is not circular.
 4. List deprecated terms in the vocabulary, each with the term that
    replaces it.
-5. Use the vocabulary's terms in the project's code, documents and
-   issues, and not the deprecated ones.
+5. Use the vocabulary's terms, and not the deprecated ones, in the
+   project's code, documents and issues.
 
 The vocabulary may also state the relations between its concepts, and
 any rules that apply to them.
@@ -33,21 +29,6 @@ and its terms do not need entries of their own.
 2. Give each term its own heading.
 3. If a definition is taken from elsewhere, cite its source.
 4. List deprecated terms last.
-
-## Rationale
-
-A common vocabulary lets people and coding agents communicate accurately
-about a project.
-
-A project has concepts of its own, and names many of them with common
-words. In one project, for example, a session might be one run of a
-coding agent, rather than a user's login session. If there is not enough
-context to disambiguate such a word, a coding agent may take it in its
-common sense.
-
-People may also find a coding agent's output hard to follow if it does
-not use terms consistently, for example if it uses several terms for one
-concept, or the same term for different concepts.
 
 ## Sources
 
