@@ -2,7 +2,7 @@
 
 What has changed in each release of Igata.
 
-## Unreleased
+## 0.6.0 - 2026-12-28
 
 ### Added
 
@@ -23,14 +23,9 @@ New practices:
 
 ### Changed
 
-- The practices use established technical terms where they had
-  paraphrased them. No requirement or recommendation changes in meaning.
-- Eight practices are reworded in places, so that their sentences read
-  more naturally: State Your Development Practices, Describe Product
-  Behaviour, Add Automated Checks, Define an Agent Boot Sequence, Keep a
-  Changelog, Keep a Vocabulary, State Your Purpose and Define Your
-  Product. The rewording changes no requirement or recommendation in
-  meaning or number.
+- The practices are reworded in a new style, and use established
+  technical terms where they had paraphrased them. The rewording changes
+  no requirement or recommendation in meaning or number.
 - The Refinement technique is now called Reflection, and has moved to
   `docs/techniques/reflection.md`. Its instructions now say that it
   repeats: after each change, the agent looks back at the whole of the
@@ -55,8 +50,6 @@ New practices:
   its document leaves out may change without notice. The State Your
   Compatibility Policy practice covers what can change from one release
   to the next.
-- The practices are reworded in a new style. No requirement or
-  recommendation changes in meaning or number.
 
 ### Removed
 
