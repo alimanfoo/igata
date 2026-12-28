@@ -8,6 +8,8 @@
    and link to the template.
 3. Instruct coding agents to follow the conventions, and to use the
    template.
+4. Instruct coding agents never to merge a pull request to the default
+   branch without explicit authorisation from a person.
 
 ## Recommendations
 
@@ -19,14 +21,18 @@
    - Which issues it addresses, and which of them it resolves.
 4. In the conventions, require at least that:
    - Each pull request to the default branch is reviewed by a coding
-     agent other than its author, and then approved by a person, before
-     it is merged.
+     agent other than its author, before a person reviews it.
    - The description of a pull request is updated when a later commit
      changes what it does.
+5. If several people work on the project, configure the repository's
+   host to require that each pull request to the default branch is
+   approved by a person other than the one on whose behalf it was
+   opened.
 
 ## Sources
 
-- GitHub Docs, "Creating a pull request template for your repository".
+- GitHub Docs, "Creating a pull request template for your repository",
+  and "Available rules for rulesets": required approvals.
 - Google, "Engineering Practices Documentation": the description of a
   change, and code review.
 - LLVM, "AI Tool Use Policy": review by a person of what a coding agent

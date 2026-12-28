@@ -7,8 +7,9 @@ What has changed in each release of Igata.
 ### Added
 
 - The Define Pull Request Conventions practice: keep a template for pull
-  requests, and state the project's conventions for them in one
-  document.
+  requests, state the project's conventions for them in one document,
+  and let no coding agent merge one to the default branch without a
+  person's authorisation.
 
 ### Removed
 
