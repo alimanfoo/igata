@@ -22,6 +22,9 @@
 4. In the conventions, require at least that:
    - Each pull request to the default branch is reviewed by a coding
      agent other than its author, before a person reviews it.
+   - The author posts the coding agent's review, word for word, as a
+     comment on the pull request, and says how each finding was
+     addressed, or why it was not.
    - If a later commit changes what a pull request does, its description
      is updated.
 5. If several people work on the project, configure the repository's
