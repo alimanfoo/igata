@@ -7,8 +7,8 @@ What has changed in each release of Igata.
 ### Removed
 
 - The State Your Principles practice's requirement 2, to say when a
-  change departs from a principle, and why. Principles guide a project's
-  choices rather than rule them, so it is seldom clear that a change
+  change departs from a principle, and why. Principles are general, and
+  are weighed against each other, so it is seldom clear that a change
   departs from one.
 
 ## 0.6.0 - 2026-12-28
