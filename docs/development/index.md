@@ -10,3 +10,4 @@
 - [Release](release.md)
 - [Checks](checks.md)
 - [Issue types](issue-types.md)
+- [Pull requests](pull-requests.md)

@@ -1,0 +1,28 @@
+# Pull requests
+
+Every change to Igata is made through a pull request to main. These
+conventions apply to each one.
+
+## Description
+
+Write the description from the
+[template](https://github.com/alimanfoo/igata/blob/main/.github/pull_request_template.md).
+GitHub does not fill it in for a pull request opened through its API, so
+a coding agent that uses the API must copy it.
+
+If a later commit changes what the pull request does, update the
+description.
+
+## Review
+
+1. When the work is finished and its checks pass, have a coding agent
+   other than the author review the pull request. This may be a subagent
+   of the author's session, if it starts without that session's context.
+2. Post the review on the pull request, word for word. The author says
+   there how each finding was addressed, or why it was not.
+3. Then ask a person to review the pull request.
+
+## Merging
+
+A coding agent never merges a pull request to main without explicit
+authorisation from a person.

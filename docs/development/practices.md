@@ -95,6 +95,15 @@ give the issue the type's label. This follows the
 [Use Issue Types and Templates](../practices/use-issue-types-and-templates.md)
 practice.
 
+## Define Pull Request Conventions
+
+[pull-requests.md](pull-requests.md) states Igata's conventions for how
+a pull request is described, reviewed and merged, and links to the
+template for its description. Follow them in every pull request. This
+follows the
+[Define Pull Request Conventions](../practices/define-pull-request-conventions.md)
+practice.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
