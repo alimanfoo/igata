@@ -23,8 +23,7 @@
    - Each pull request stays a draft until the work is finished and its
      checks pass.
    - Only then is a pull request to the default branch reviewed, first
-     by a coding agent other than the one that made the change, and then
-     by a person.
+     by an independent coding agent, and then by a person.
    - The coding agent's review is posted on the pull request, word for
      word, and whoever made the change says there how each finding was
      addressed, or why it was not.
