@@ -21,6 +21,12 @@ What has changed in each release of Igata.
   are weighed against each other, so it is seldom clear that a change
   departs from one.
 
+### Fixed
+
+- The documentation site gives each recommendation its right number
+  where one has a list of its own. In 0.6.0, it numbered those of Use
+  Issue Types and Templates from 1 to 12, when there are 6.
+
 ## 0.6.0 - 2026-12-28
 
 ### Added
@@ -94,16 +100,16 @@ New practices:
   on the documentation site have changed. Links at an earlier release's
   tag still work; when a project moves them to this release, they take
   the new file names. The new names are:
-  - Practices is now State Your Development Practices.
-  - Documentation is now Define Documentation Conventions.
-  - Purpose is now State Your Purpose.
-  - Product is now Define Your Product.
-  - Behaviour is now Describe Product Behaviour.
-  - Principles is now State Your Principles.
-  - Vocabulary is now Keep a Vocabulary.
-  - Agent boot sequence is now Define an Agent Boot Sequence.
-  - Release is now Document Your Release Process.
-  - Changelog is now Keep a Changelog.
+    - Practices is now State Your Development Practices.
+    - Documentation is now Define Documentation Conventions.
+    - Purpose is now State Your Purpose.
+    - Product is now Define Your Product.
+    - Behaviour is now Describe Product Behaviour.
+    - Principles is now State Your Principles.
+    - Vocabulary is now Keep a Vocabulary.
+    - Agent boot sequence is now Define an Agent Boot Sequence.
+    - Release is now Document Your Release Process.
+    - Changelog is now Keep a Changelog.
 
 ## 0.4.0 - 2026-12-23
 
