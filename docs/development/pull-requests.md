@@ -18,7 +18,8 @@ description.
    the work is finished. Keep the pull request a draft until step 4.
 2. Have an
    [independent coding agent](vocabulary.md#independent-coding-agent)
-   review it, following the [review guide](pull-request-review.md).
+   review it. The agent follows the
+   [review guide](pull-request-review.md).
 3. Post the review on the pull request, word for word, with an answer to
    each finding, in the
    [form that the practice gives](../practices/define-pull-request-conventions.md#recommendations).
