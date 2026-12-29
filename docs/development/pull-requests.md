@@ -7,8 +7,8 @@ conventions apply to each one.
 
 Write the description from the
 [template](https://github.com/alimanfoo/igata/blob/main/.github/pull_request_template.md).
-GitHub does not fill it in for a pull request opened through its API, so
-a coding agent that uses the API must copy it.
+A coding agent must open the template itself, because GitHub does not
+show it when a pull request is opened through the API.
 
 If a later commit changes what the pull request does, update the
 description.
