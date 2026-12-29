@@ -23,9 +23,12 @@
    - Maintenance: is the product's behaviour unchanged?
 4. Ask the reviewer to judge the change itself, and not the pull
    request's description of it.
-5. Ask the reviewer to report every finding for which there is evidence,
-   however minor, except what the automated checks will catch. Whoever
-   made the change decides which findings are worth acting on.
+5. Ask the reviewer to report the most important findings first, and
+   limit their number. Each finding should say what goes wrong, and give
+   the evidence.
+6. Ask the reviewer to leave out what the automated checks will catch.
+7. Leave it to whoever made the change to decide which findings are
+   worth acting on.
 
 ## Sources
 
