@@ -16,14 +16,14 @@ description.
 ## Review
 
 1. Keep the pull request a draft until the work is finished and its
-   checks pass, then mark it as ready for review. A coding agent that is
-   working with a person first agrees with them that it is ready.
-2. Only then, have an
+   checks pass, then mark it as ready for review. If a coding agent is
+   working with a person, the two must first agree that it is ready.
+2. Have an
    [independent coding agent](vocabulary.md#independent-coding-agent)
    review it.
-3. Post the review on the pull request, word for word, with a response
-   to each finding from whoever made the change. Put both in one
-   comment, in the [form below](#form-of-a-review).
+3. Post the review on the pull request, word for word. In the same
+   comment, whoever made the change responds to each finding. The
+   [form](#form-of-a-review) is given below.
 4. Ask a person to review the pull request.
 
 ### Form of a review
@@ -48,5 +48,5 @@ If the review has no findings, the comment says so.
 
 ## Merging
 
-A coding agent never merges a pull request to main without explicit
+A coding agent must not merge a pull request to main without explicit
 authorisation from a person.

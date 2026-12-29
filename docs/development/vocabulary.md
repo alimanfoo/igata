@@ -17,9 +17,8 @@ that it holds.
 
 ## independent coding agent
 
-A coding agent that does not hold the context of the session that made a
-change, and so can review the change afresh. It may be a subagent of
-that session.
+A coding agent that reviews a change without the context of the session
+that made it. It may be a subagent of that session.
 
 ## agent boot sequence
 

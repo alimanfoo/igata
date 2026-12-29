@@ -97,10 +97,9 @@ practice.
 
 ## Define Pull Request Conventions
 
-[pull-requests.md](pull-requests.md) states Igata's conventions for how
-a pull request is described, reviewed and merged, and links to the
-template for its description. Follow them in every pull request. This
-follows the
+Describe, review and merge each pull request as
+[pull-requests.md](pull-requests.md) says, and write its description
+from the template that the document links to. This follows the
 [Define Pull Request Conventions](../practices/define-pull-request-conventions.md)
 practice.
 
