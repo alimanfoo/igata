@@ -23,14 +23,15 @@
    request to the default branch, in this order:
    1. The work is finished and its checks pass. The pull request is
       still a draft.
-   2. An independent coding agent reviews it.
+   2. An independent coding agent reviews it: one that does not have the
+      context of the session that made the change.
    3. The review is posted on the pull request, word for word, and
       whoever made the change says there how each finding was addressed,
       or why it was not. One comment can hold the review and the
-      answers: it quotes each finding, then says whether the finding was
-      accepted, rejected or deferred, and why.
-   4. The pull request is marked as ready for review, and a person
-      reviews it.
+      answers: it quotes each finding, then marks it as accepted, with
+      what was changed, or as rejected or deferred, with the reason.
+   4. If the checks still pass, the pull request is marked as ready for
+      review, and a person reviews it.
 5. In the conventions, require that the description of a pull request is
    updated if a later commit changes what the pull request does.
 6. If several people work on the project, configure the repository's

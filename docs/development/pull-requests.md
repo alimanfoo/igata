@@ -5,8 +5,8 @@ conventions apply to each one.
 
 ## Description
 
-Write the description from the
-[template](https://github.com/alimanfoo/igata/blob/main/.github/pull_request_template.md).
+Write the description from the template,
+[`.github/pull_request_template.md`](https://github.com/alimanfoo/igata/blob/main/.github/pull_request_template.md?plain=1).
 A coding agent must open the template itself, because GitHub does not
 show it when a pull request is opened through the API.
 
@@ -24,8 +24,8 @@ description.
 3. Post the review on the pull request, word for word. In the same
    comment, whoever made the change responds to each finding. The
    [form](#form-of-a-review) is given below.
-4. Mark the pull request as ready for review, and ask a person to review
-   it.
+4. Make sure that the checks still pass. Then mark the pull request as
+   ready for review, and ask a person to review it.
 
 ### Form of a review
 
