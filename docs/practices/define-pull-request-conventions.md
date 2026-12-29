@@ -22,13 +22,13 @@
 4. In the conventions, require at least that:
    - Each pull request stays a draft until the work is finished and its
      checks pass.
-   - After that, a pull request to the default branch is reviewed by an
-     independent coding agent, and then by a person.
+   - A pull request to the default branch is reviewed only after that,
+     by an independent coding agent and then by a person.
    - The coding agent's review is posted on the pull request, word for
      word, and whoever made the change says there how each finding was
-     addressed, or why it was not. One comment can hold both: it quotes
-     each finding, and says whether it was accepted, rejected or
-     deferred, and why.
+     addressed, or why it was not. One comment can hold the review and
+     the answers: it quotes each finding, then says whether the finding
+     was accepted, rejected or deferred, and why.
    - If a later commit changes what a pull request does, its description
      is updated.
 5. If several people work on the project, configure the repository's

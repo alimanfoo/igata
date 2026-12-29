@@ -97,9 +97,9 @@ practice.
 
 ## Define Pull Request Conventions
 
-Describe, review and merge each pull request as
-[pull-requests.md](pull-requests.md) says, and write its description
-from the template that the document links to. This follows the
+Follow the conventions in [pull-requests.md](pull-requests.md) for every
+pull request, and write its description from the template. This follows
+the
 [Define Pull Request Conventions](../practices/define-pull-request-conventions.md)
 practice.
 
