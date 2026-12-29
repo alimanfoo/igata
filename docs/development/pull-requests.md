@@ -16,8 +16,8 @@ description.
 ## Review
 
 1. Finish the work, and make sure that its checks pass. If a coding
-   agent is working with a person, the two must agree that the work is
-   finished. Keep the pull request a draft until step 4.
+   agent is working interactively with a person, the two must agree that
+   the work is finished. Keep the pull request a draft until step 4.
 2. Have an
    [independent coding agent](vocabulary.md#independent-coding-agent)
    review it.
