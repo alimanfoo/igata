@@ -7,6 +7,9 @@
 2. Instruct coding agents to follow the document when they review a pull
    request.
 
+A review with a focus of its own, such as coherence or security, need
+not follow the document, if another review does.
+
 ## Recommendations
 
 1. Keep the document at `docs/development/pull-request-review.md`.
