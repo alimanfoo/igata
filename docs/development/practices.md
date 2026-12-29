@@ -103,6 +103,14 @@ the
 [Define Pull Request Conventions](../practices/define-pull-request-conventions.md)
 practice.
 
+## Keep a Pull Request Review Guide
+
+When reviewing a pull request, follow
+[pull-request-review.md](pull-request-review.md), which states what to
+look for. This follows the
+[Keep a Pull Request Review Guide](../practices/keep-a-pull-request-review-guide.md)
+practice.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each

@@ -41,7 +41,7 @@
    the review has no findings, the comment says so.
 
     ```markdown
-    ## Independent review
+    ## Independent agent review
 
     > The first finding, word for word.
 
