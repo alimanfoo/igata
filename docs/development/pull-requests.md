@@ -25,8 +25,8 @@ description.
 4. Mark the pull request as ready for review, and ask a person to review
    it.
 
-A trivial correction, such as a typing error or a broken link, needs no
-independent review.
+Steps 2 and 3 may be left out where a review would cost more than it
+gives, such as for a typing error or a broken link.
 
 ## Merging
 
