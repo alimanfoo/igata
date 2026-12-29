@@ -24,8 +24,8 @@
 4. Ask the reviewer to judge the change itself, and not the pull
    request's description of it.
 5. Ask the reviewer to report every finding for which there is evidence,
-   however minor. Whoever made the change decides which are worth acting
-   on.
+   however minor, except what the automated checks will catch. Whoever
+   made the change decides which findings are worth acting on.
 
 ## Sources
 
