@@ -10,6 +10,9 @@ What has changed in each release of Igata.
   requests, state the project's conventions for them in one document,
   and let no coding agent merge one to the default branch without a
   person's authorisation.
+- The Keep a Pull Request Review Guide practice: state in one document
+  what a reviewer should look for in a pull request, for coding agents
+  to follow when they review one.
 
 ### Removed
 

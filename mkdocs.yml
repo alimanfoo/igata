@@ -57,6 +57,7 @@ nav:
           - practices/make-changes-visible.md
           - practices/use-issue-types-and-templates.md
           - practices/define-pull-request-conventions.md
+          - practices/keep-a-pull-request-review-guide.md
       - Techniques:
           - techniques/meditation-on-principles.md
           - techniques/one-piece-flow.md

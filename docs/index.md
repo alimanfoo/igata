@@ -32,6 +32,7 @@ poets compose one poem.
 - [Make Changes Visible](practices/make-changes-visible.md)
 - [Use Issue Types and Templates](practices/use-issue-types-and-templates.md)
 - [Define Pull Request Conventions](practices/define-pull-request-conventions.md)
+- [Keep a Pull Request Review Guide](practices/keep-a-pull-request-review-guide.md)
 
 ## Techniques
 
