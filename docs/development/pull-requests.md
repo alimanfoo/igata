@@ -38,7 +38,7 @@ independent review.
 
 > The second finding, word for word.
 
-**Rejected.** Why it does not hold.
+**Rejected.** Why nothing was changed.
 
 > The third finding, word for word.
 
