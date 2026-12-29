@@ -19,6 +19,10 @@ What has changed in each release of Igata.
 - The Use Issue Types and Templates practice no longer requires a type
   or a template for a sub-issue, because those of its parent issue cover
   it.
+- The Use Issue Types and Templates practice now recommends that bug
+  reports cite the description of the product's behaviour when they say
+  what should happen, rather than say separately which described
+  behaviour is contradicted.
 
 ### Removed
 
