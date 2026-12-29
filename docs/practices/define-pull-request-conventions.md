@@ -35,8 +35,10 @@
     gives, such as for a trivial correction or an automated update of a
     dependency.
 
-5. Post the review and the answers in one comment, in this form. If the
-   review has no findings, the comment says so.
+5. In the conventions, require that the review and the answers are
+   posted in one comment, in the form below. Each finding is accepted,
+   with what was changed, or rejected or deferred, with the reason. If
+   the review has no findings, the comment says so.
 
     ```markdown
     ## Independent review
