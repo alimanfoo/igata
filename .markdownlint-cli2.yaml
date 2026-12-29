@@ -1,6 +1,9 @@
 config:
   # Prettier owns prose wrapping.
   MD013: false
+  # Match the indentation that Prettier gives a nested list.
+  MD007:
+    indent: 4
   # A changelog repeats its kinds of change, such as Added, under each
   # release.
   MD024:

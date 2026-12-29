@@ -1,7 +1,8 @@
 ---
 name: Maintenance task
 about:
-  Describe work on the upkeep of Igata's documents, site or repository.
+    Describe work on the upkeep of Igata's documents, site or
+    repository.
 title: ""
 labels: maintenance
 ---

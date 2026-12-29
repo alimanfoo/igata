@@ -13,8 +13,8 @@ A release of Igata is a GitHub release, which creates its tag.
    the release's section of the changelog, saved as `notes.md`, followed
    by the list of pull requests that GitHub generates:
 
-   ```sh
-   gh release create vX.Y.Z --target main --title vX.Y.Z --notes-file notes.md --generate-notes
-   ```
+    ```sh
+    gh release create vX.Y.Z --target main --title vX.Y.Z --notes-file notes.md --generate-notes
+    ```
 
 Publishing the release publishes the documentation site.
