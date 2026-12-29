@@ -25,8 +25,8 @@ independent coding agent follows it when it
 ## How to review
 
 - Judge the change itself, and not the pull request's description of it.
-- Report the most important findings first. Say why each one matters,
-  and give the evidence.
+- Number the findings, the most important first. Say why each one
+  matters, and give the evidence.
 - Leave out what the [checks](checks.md) will catch.
 - Do not edit anything. Whoever made the change decides which findings
   are worth acting on.

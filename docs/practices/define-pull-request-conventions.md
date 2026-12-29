@@ -43,15 +43,15 @@
     ```markdown
     ## Independent agent review
 
-    > The first finding, word for word.
+    > 1. The first finding, word for word.
 
     **Accepted.** What was changed, and in which commit.
 
-    > The second finding, word for word.
+    > 2. The second finding, word for word.
 
     **Rejected.** Why nothing was changed.
 
-    > The third finding, word for word.
+    > 3. The third finding, word for word.
 
     **Deferred.** Why it is left for later.
     ```
