@@ -1,8 +1,8 @@
 ---
 name: Enhancement proposal
 about:
-  Propose a change to what Igata offers its users, such as a new
-  practice or technique.
+    Propose a change to what Igata offers its users, such as a new
+    practice or technique.
 title: ""
 labels: enhancement
 ---

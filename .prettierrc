@@ -1,2 +1,4 @@
 proseWrap: always
 printWidth: 72
+# The documentation site nests a list only when it is indented by four spaces.
+tabWidth: 4

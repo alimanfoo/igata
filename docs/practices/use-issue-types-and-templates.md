@@ -17,18 +17,18 @@
 2. Keep the templates where the repository's host looks for them, such
    as `.github/ISSUE_TEMPLATE/` on GitHub.
 3. Define at least these three types:
-   - Bug report: describes a possible defect, in which the product does
-     not behave as it is meant to.
-   - Enhancement proposal: describes a proposed change to the product's
-     behaviour, or an addition to it.
-   - Maintenance task: describes work on the upkeep of the project,
-     which leaves the product's behaviour as it is.
+    - Bug report: describes a possible defect, in which the product does
+      not behave as it is meant to.
+    - Enhancement proposal: describes a proposed change to the product's
+      behaviour, or an addition to it.
+    - Maintenance task: describes work on the upkeep of the project,
+      which leaves the product's behaviour as it is.
 4. In each template, ask for at least:
-   - Bug report: what happens, what should happen instead, how to
-     reproduce it, and the version and environment in which it happens.
-   - Enhancement proposal: what problem it would solve, and how the
-     product should behave.
-   - Maintenance task: what work is needed, and why it is worth doing.
+    - Bug report: what happens, what should happen instead, how to
+      reproduce it, and the version and environment in which it happens.
+    - Enhancement proposal: what problem it would solve, and how the
+      product should behave.
+    - Maintenance task: what work is needed, and why it is worth doing.
 5. If the project describes its product's behaviour, ask in the bug
    report template which of the described behaviours is contradicted, if
    any.

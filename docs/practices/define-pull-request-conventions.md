@@ -17,23 +17,23 @@
 2. Keep the template where the repository's host looks for it, such as
    `.github/pull_request_template.md` on GitHub.
 3. In the template, ask for at least:
-   - What the change does, and why.
-   - Which issues it addresses, and which of them it resolves.
+    - What the change does, and why.
+    - Which issues it addresses, and which of them it resolves.
 4. In the conventions, require at least these steps for each pull
    request to the default branch, in this order:
-   1. The work is finished and its checks pass. The pull request is
-      still a draft.
-   2. An independent coding agent reviews it: one that does not have the
-      context of the session that made the change.
-   3. The review is posted on the pull request, word for word, with an
-      answer to each finding: accepted, with what was changed, or
-      rejected or deferred, with the reason.
-   4. The pull request is marked as ready for review, and a person
-      reviews it.
+    1. The work is finished and its checks pass. The pull request is
+       still a draft.
+    2. An independent coding agent reviews it: one that does not have
+       the context of the session that made the change.
+    3. The review is posted on the pull request, word for word, with an
+       answer to each finding: accepted, with what was changed, or
+       rejected or deferred, with the reason.
+    4. The pull request is marked as ready for review, and a person
+       reviews it.
 
-   Steps 2 and 3 may be left out where a review would cost more than it
-   gives, such as for a trivial correction or an automated update of a
-   dependency.
+    Steps 2 and 3 may be left out where a review would cost more than it
+    gives, such as for a trivial correction or an automated update of a
+    dependency.
 
 5. In the conventions, require that the description of a pull request is
    updated if a later commit changes what the pull request does.

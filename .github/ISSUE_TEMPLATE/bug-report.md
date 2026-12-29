@@ -1,8 +1,8 @@
 ---
 name: Bug report
 about:
-  Describe a possible defect in Igata's practices, techniques or
-  documentation site.
+    Describe a possible defect in Igata's practices, techniques or
+    documentation site.
 title: ""
 labels: bug
 ---
