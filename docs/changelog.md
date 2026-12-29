@@ -14,6 +14,12 @@ What has changed in each release of Igata.
   what a reviewer should look for in a pull request, for coding agents
   to follow when they review one.
 
+### Changed
+
+- The Use Issue Types and Templates practice no longer requires a type
+  or a template for a sub-issue, because those of its parent issue cover
+  it.
+
 ### Removed
 
 - The State Your Principles practice's requirement 2, to say when a
