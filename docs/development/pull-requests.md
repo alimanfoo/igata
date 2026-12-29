@@ -15,13 +15,15 @@ description.
 
 ## Review
 
-1. When the work is finished and its checks pass, have a coding agent
-   other than the author review the pull request. This may be a subagent
-   of the author's session, if it starts without that session's context.
-2. Post the review on the pull request, word for word. The author says
+1. Keep the pull request a draft until the work is finished and its
+   checks pass. Agree with a person that it is ready, then mark it as
+   ready for review.
+2. Only then, have a coding agent other than the author review it. This
+   may be a subagent of the author's session, if it starts without that
+   session's context.
+3. Post the review on the pull request, word for word. The author says
    there how each finding was addressed, or why it was not.
-3. Then mark the pull request as ready for review, and ask a person to
-   review it.
+4. Ask a person to review the pull request.
 
 ## Merging
 
