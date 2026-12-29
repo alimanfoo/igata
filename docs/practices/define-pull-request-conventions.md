@@ -23,10 +23,11 @@
    - Each pull request stays a draft until the work is finished and its
      checks pass.
    - Only then is a pull request to the default branch reviewed, first
-     by a coding agent other than its author, and then by a person.
+     by a coding agent other than the one that made the change, and then
+     by a person.
    - The coding agent's review is posted on the pull request, word for
-     word, and the author says there how each finding was addressed, or
-     why it was not.
+     word, and whoever made the change says there how each finding was
+     addressed, or why it was not.
    - If a later commit changes what a pull request does, its description
      is updated.
 5. If several people work on the project, configure the repository's
