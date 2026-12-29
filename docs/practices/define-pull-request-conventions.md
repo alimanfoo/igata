@@ -19,19 +19,21 @@
 3. In the template, ask for at least:
    - What the change does, and why.
    - Which issues it addresses, and which of them it resolves.
-4. In the conventions, require at least that:
-   - Each pull request stays a draft until the work is finished and its
-     checks pass.
-   - A pull request to the default branch is reviewed only after it is
-     marked ready, by an independent coding agent and then by a person.
-   - The coding agent's review is posted on the pull request, word for
-     word, and whoever made the change says there how each finding was
-     addressed, or why it was not. One comment can hold the review and
-     the answers: it quotes each finding, then says whether the finding
-     was accepted, rejected or deferred, and why.
-   - If a later commit changes what a pull request does, its description
-     is updated.
-5. If several people work on the project, configure the repository's
+4. In the conventions, require at least these steps for each pull
+   request to the default branch, in this order:
+   1. The work is finished and its checks pass. The pull request is
+      still a draft.
+   2. An independent coding agent reviews it.
+   3. The review is posted on the pull request, word for word, and
+      whoever made the change says there how each finding was addressed,
+      or why it was not. One comment can hold the review and the
+      answers: it quotes each finding, then says whether the finding was
+      accepted, rejected or deferred, and why.
+   4. The pull request is marked as ready for review, and a person
+      reviews it.
+5. In the conventions, require that the description of a pull request is
+   updated if a later commit changes what the pull request does.
+6. If several people work on the project, configure the repository's
    host to require that each pull request to the default branch is
    approved by a person other than the one on whose behalf it was
    opened.
