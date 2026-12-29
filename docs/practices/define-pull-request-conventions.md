@@ -21,13 +21,13 @@
     - Which issues it addresses, and which of them it resolves.
 4. In the conventions, require at least these steps for each pull
    request to the default branch, in this order:
-    1. The work is finished and its checks pass. The pull request is
-       still a draft.
+    1. The work is finished and its checks pass. If a coding agent is
+       working interactively with a person, the two agree that the work
+       is finished. The pull request is still a draft.
     2. An independent coding agent reviews it: one that does not have
        the context of the session that made the change.
     3. The review is posted on the pull request, word for word, with an
-       answer to each finding: accepted, with what was changed, or
-       rejected or deferred, with the reason.
+       answer to each finding.
     4. The pull request is marked as ready for review, and a person
        reviews it.
 
@@ -35,9 +35,30 @@
     gives, such as for a trivial correction or an automated update of a
     dependency.
 
-5. In the conventions, require that the description of a pull request is
+5. In the conventions, require that the review and the answers are
+   posted in one comment, in the form below. Each finding is accepted,
+   with what was changed, or rejected or deferred, with the reason. If
+   the review has no findings, the comment says so.
+
+    ```markdown
+    ## Independent review
+
+    > The first finding, word for word.
+
+    **Accepted.** What was changed, and in which commit.
+
+    > The second finding, word for word.
+
+    **Rejected.** Why nothing was changed.
+
+    > The third finding, word for word.
+
+    **Deferred.** Why it is left for later.
+    ```
+
+6. In the conventions, require that the description of a pull request is
    updated if a later commit changes what the pull request does.
-6. If several people work on the project, configure the repository's
+7. If several people work on the project, configure the repository's
    host to require that each pull request to the default branch is
    approved by a person other than the one on whose behalf it was
    opened.

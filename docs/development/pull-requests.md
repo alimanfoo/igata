@@ -20,32 +20,13 @@ description.
    [independent coding agent](vocabulary.md#independent-coding-agent)
    review it.
 3. Post the review on the pull request, word for word, with an answer to
-   each finding, in the [form below](#form-of-a-review).
+   each finding, in the
+   [form that the practice gives](../practices/define-pull-request-conventions.md#recommendations).
 4. Mark the pull request as ready for review, and ask a person to review
    it.
 
-A trivial correction, such as a typing error or a broken link, needs no
-independent review.
-
-### Form of a review
-
-```markdown
-## Independent review
-
-> The first finding, word for word.
-
-**Accepted.** What was changed, and in which commit.
-
-> The second finding, word for word.
-
-**Rejected.** Why nothing was changed.
-
-> The third finding, word for word.
-
-**Deferred.** Why it is left for later.
-```
-
-If the review has no findings, the comment says so.
+Steps 2 and 3 may be left out where a review would cost more than it
+gives, such as for a typing error or a broken link.
 
 ## Merging
 
