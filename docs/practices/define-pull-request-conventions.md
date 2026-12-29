@@ -22,8 +22,8 @@
 4. In the conventions, require at least that:
    - Each pull request stays a draft until the work is finished and its
      checks pass.
-   - A pull request to the default branch is reviewed only after that,
-     by an independent coding agent and then by a person.
+   - A pull request to the default branch is reviewed only after it is
+     marked ready, by an independent coding agent and then by a person.
    - The coding agent's review is posted on the pull request, word for
      word, and whoever made the change says there how each finding was
      addressed, or why it was not. One comment can hold the review and
