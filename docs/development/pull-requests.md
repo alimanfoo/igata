@@ -16,8 +16,8 @@ description.
 ## Review
 
 1. Keep the pull request a draft until the work is finished and its
-   checks pass. Agree with a person that it is ready, then mark it as
-   ready for review.
+   checks pass, then mark it as ready for review. If a person is working
+   with the author, the two of them first agree that it is ready.
 2. Only then, have a coding agent other than the author review it. This
    may be a subagent of the author's session, if it starts without that
    session's context.
