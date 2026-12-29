@@ -14,12 +14,11 @@
    - Does the change do what its issue asks, and no more?
    - Is it correct?
    - Could something simpler do the same?
-   - Are the maintained documents still accurate?
+   - Are the maintained documents still accurate and complete?
    - Has whatever the change replaces been removed?
 3. Include questions for each type of change, such as:
    - Bug: is there a test that fails without the fix and passes with it?
-   - Enhancement: do tests cover the new behaviour, and does it agree
-     with the documented behaviour?
+   - Enhancement: do tests cover the new behaviour?
    - Maintenance: is the product's behaviour unchanged?
 4. Ask the reviewer to judge the change itself, and not the pull
    request's description of it.
