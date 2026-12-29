@@ -21,9 +21,30 @@ description.
 2. Only then, have an
    [independent coding agent](vocabulary.md#independent-coding-agent)
    review it.
-3. Post the review on the pull request, word for word. Whoever made the
-   change says there how each finding was addressed, or why it was not.
+3. Post the review on the pull request, word for word, with a response
+   to each finding from whoever made the change. Put both in one
+   comment, in the [form below](#form-of-a-review).
 4. Ask a person to review the pull request.
+
+### Form of a review
+
+```markdown
+## Independent review
+
+> The first finding, word for word.
+
+**Accepted.** What was changed, and in which commit.
+
+> The second finding, word for word.
+
+**Rejected.** Why it does not hold.
+
+> The third finding, word for word.
+
+**Deferred.** Why it is left for later, and the issue that records it.
+```
+
+If the review has no findings, the comment says so.
 
 ## Merging
 

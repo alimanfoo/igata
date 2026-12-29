@@ -26,7 +26,9 @@
      by an independent coding agent, and then by a person.
    - The coding agent's review is posted on the pull request, word for
      word, and whoever made the change says there how each finding was
-     addressed, or why it was not.
+     addressed, or why it was not. One comment can hold both, with each
+     finding quoted, then marked as accepted, rejected or deferred, with
+     the reason.
    - If a later commit changes what a pull request does, its description
      is updated.
 5. If several people work on the project, configure the repository's
