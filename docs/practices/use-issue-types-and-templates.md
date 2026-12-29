@@ -32,9 +32,8 @@ parent issue cover it.
     - Enhancement proposal: what problem it would solve, and how the
       product should behave.
     - Maintenance task: what work is needed, and why it is worth doing.
-5. If the project describes its product's behaviour, ask in the bug
-   report template which of the described behaviours is contradicted, if
-   any.
+5. If the project describes its product's behaviour, have bug reports
+   cite the description when they say what should happen.
 6. Have each template apply its type to the issue, such as by a label.
 
 ## Sources
