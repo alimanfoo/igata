@@ -20,9 +20,10 @@
    - What the change does, and why.
    - Which issues it addresses, and which of them it resolves.
 4. In the conventions, require at least that:
-   - Each pull request stays a draft until it is ready for review.
-   - Once a pull request to the default branch is ready, a coding agent
-     other than its author reviews it, before a person does.
+   - Each pull request stays a draft until the work is finished and its
+     checks pass.
+   - Only then is a pull request to the default branch reviewed, first
+     by a coding agent other than its author, and then by a person.
    - The coding agent's review is posted on the pull request, word for
      word, and the author says there how each finding was addressed, or
      why it was not.
