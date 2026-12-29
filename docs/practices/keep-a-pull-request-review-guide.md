@@ -26,9 +26,9 @@ not follow the document, if another review does.
     - Maintenance: is the product's behaviour unchanged?
 4. Ask the reviewer to judge the change itself, and not the pull
    request's description of it.
-5. Ask the reviewer to report the most important findings first. Each
-   finding should say why it matters, and give the evidence. The guide
-   may limit how many are reported.
+5. Ask the reviewer to number the findings, the most important first.
+   Each finding should say why it matters, and give the evidence. The
+   guide may limit how many are reported.
 6. Ask the reviewer to leave out what the automated checks will catch.
 7. Leave it to whoever made the change to decide which findings are
    worth acting on.
