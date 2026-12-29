@@ -11,6 +11,9 @@
 4. Instruct coding agents to give each issue that they file one of the
    types in the document, and to use the template for that type.
 
+A sub-issue needs no type or template of its own, because those of its
+parent issue cover it.
+
 ## Recommendations
 
 1. Keep the document at `docs/development/issue-types.md`.
