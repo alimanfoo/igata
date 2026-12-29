@@ -41,7 +41,7 @@ description.
 
 > The third finding, word for word.
 
-**Deferred.** Why it is left for later, and the issue that records it.
+**Deferred.** Why it is left for later.
 ```
 
 If the review has no findings, the comment says so.
