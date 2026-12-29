@@ -20,7 +20,8 @@ description.
    of the author's session, if it starts without that session's context.
 2. Post the review on the pull request, word for word. The author says
    there how each finding was addressed, or why it was not.
-3. Then ask a person to review the pull request.
+3. Then mark the pull request as ready for review, and ask a person to
+   review it.
 
 ## Merging
 
