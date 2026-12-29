@@ -15,6 +15,11 @@ carry out a project's work, such as Claude Code or Codex.
 One run of a coding agent, from its start to its end, with the context
 that it holds.
 
+## independent coding agent
+
+A coding agent that reviews a change without the context of the session
+that made it. It may be a subagent of that session.
+
 ## agent boot sequence
 
 The steps that a coding agent takes before it answers anyone or does any

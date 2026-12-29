@@ -95,6 +95,14 @@ give the issue the type's label. This follows the
 [Use Issue Types and Templates](../practices/use-issue-types-and-templates.md)
 practice.
 
+## Define Pull Request Conventions
+
+Follow the conventions in [pull-requests.md](pull-requests.md) for every
+pull request, and write its description from the template. This follows
+the
+[Define Pull Request Conventions](../practices/define-pull-request-conventions.md)
+practice.
+
 ## Growth
 
 Igata grows from use. A project that adapts a practice records each
