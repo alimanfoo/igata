@@ -12,13 +12,15 @@ What has changed in each release of Igata.
 
 ### Changed
 
-- The Measure Quality practice now requires metrics that are repeatable,
-  and leaves what can only be judged to the Audit Your Project practice.
-  The quality standard states when or how often each metric is measured,
-  in place of the recommendation to measure before each release. Each
-  measurement is recorded with its date and commit, and the document of
-  quality measurements becomes a recommended overview of the latest
-  ones. The practice also suggests some metrics to consider.
+- The Measure Quality practice:
+    - requires metrics that are repeatable, and leaves what can only be
+      judged to the Audit Your Project practice.
+    - requires the quality standard to state where each metric's
+      measurements are recorded, and when or how often they are taken.
+      It no longer recommends measuring before each release.
+    - requires each measurement to be recorded with its date and commit,
+      and recommends an overview of the latest ones.
+    - suggests some metrics to consider.
 
 ## 0.7.0 - 2026-12-30
 

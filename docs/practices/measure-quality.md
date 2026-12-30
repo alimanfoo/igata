@@ -4,11 +4,13 @@
 
 1. Keep a quality standard: one document that defines quality metrics to
    suit the type of product, following current best practice for that
-   type. For each metric, state how it is measured, when or how often,
-   and what its target is.
+   type.
 2. Choose metrics that are repeatable: measuring the same version of the
-   product again gives much the same result.
-3. Record each measurement, with its date and the commit that was
+   product again, under the same conditions, gives much the same result.
+3. For each metric, state in the quality standard how it is measured,
+   when or how often, what its target is, and where its measurements are
+   recorded.
+4. Record each measurement, with its date and the commit that was
    measured.
 
 A quality that can be judged but not measured repeatably is better
@@ -23,8 +25,9 @@ audited, as in the [Audit Your Project](audit-your-project.md) practice.
       duplicated code.
     - Performance: response time, and memory use.
 3. Keep an overview of the latest measurements at
-   `docs/development/quality-measurements.md`, with links to where they
-   are recorded, and update it regularly.
+   `docs/development/quality-measurements.md`, with the date and commit
+   of each, and a link to any that is recorded elsewhere. Update it
+   regularly.
 4. If a metric does not meet its target, keep an issue open for it.
 
 ## Sources
