@@ -2,7 +2,7 @@
 
 What has changed in each release of Igata.
 
-## Unreleased
+## 0.7.0 - 2026-12-30
 
 ### Added
 
