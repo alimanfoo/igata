@@ -31,7 +31,7 @@ An audit of a large project may examine one part of it at a time.
 4. In the instructions, say what evidence a finding needs, what to leave
    out, and whether the auditor may fix what it finds.
 5. Conclude each audit with a pull request that adds its report, and any
-   small fixes that the instructions allow.
+   fixes that the instructions allow.
 6. If a finding is deferred, file an issue for it, and link to the issue
    from the report.
 7. If a finding is rejected because the project departs from the
