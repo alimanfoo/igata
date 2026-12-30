@@ -8,7 +8,7 @@ What has changed in each release of Igata.
 
 - The Audit Your Project practice: define a programme of audits that
   examine the whole project, give each one written instructions, and
-  record its result and the decision made on each finding.
+  record its findings and what was decided about each.
 
 ## 0.7.0 - 2026-12-30
 
