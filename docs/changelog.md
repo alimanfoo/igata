@@ -9,6 +9,9 @@ What has changed in each release of Igata.
 - The Audit Your Project practice: define a programme of audits that
   examine the whole project, give each one written instructions, and
   record its findings and what was decided about each.
+- The Keep a Coding Style Guide practice: state the project's
+  conventions for writing code in one guide, build it on any established
+  guide for the language, and follow it in all new and changed code.
 
 ### Changed
 
