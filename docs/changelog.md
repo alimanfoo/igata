@@ -10,6 +10,14 @@ What has changed in each release of Igata.
   examine the whole project, give each one written instructions, and
   record its findings and what was decided about each.
 
+### Changed
+
+- The Measure Quality practice now requires metrics that are repeatable,
+  and measurements that are taken regularly. It no longer recommends
+  measuring before each release, and it suggests some metrics to choose
+  from. What can be judged but not measured repeatably is left to the
+  Audit Your Project practice.
+
 ## 0.7.0 - 2026-12-30
 
 ### Added
