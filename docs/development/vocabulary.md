@@ -65,6 +65,15 @@ An execution of a product, or of one of its components, under specified
 conditions, to evaluate whether it behaves as expected. Source:
 ISO/IEC/IEEE 24765, test.
 
+## audit
+
+An examination of a whole project against stated criteria, which
+produces findings.
+
+## audit programme
+
+The set of audits that a project conducts.
+
 ## quality metric
 
 A quantitative measure of the degree to which a product possesses a

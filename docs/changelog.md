@@ -2,6 +2,14 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Added
+
+- The Audit Your Project practice: define a programme of audits that
+  examine the whole project, give each one written instructions, and
+  record its findings and what was decided about each.
+
 ## 0.7.0 - 2026-12-30
 
 ### Added

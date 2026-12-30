@@ -26,6 +26,7 @@ poets compose one poem.
 - [Add Automated Checks](practices/add-automated-checks.md)
 - [Test Your Product](practices/test-your-product.md)
 - [Measure Quality](practices/measure-quality.md)
+- [Audit Your Project](practices/audit-your-project.md)
 - [Document Your Architecture](practices/document-your-architecture.md)
 - [State Your Compatibility Policy](practices/state-your-compatibility-policy.md)
 - [Keep a Navigation Index](practices/keep-a-navigation-index.md)
