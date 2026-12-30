@@ -30,7 +30,9 @@
    out, and whether the auditor may fix what it finds.
 5. Conclude each audit with a pull request that adds its report, and any
    fixes that the instructions allow.
-6. If a finding is rejected because the project departs from the
+6. If a finding is deferred, file an issue for it, and link to the issue
+   from the report.
+7. If a finding is rejected because the project departs from the
    criteria on purpose, say so where the next audit will read it, such
    as in the criteria or beside the code.
 
