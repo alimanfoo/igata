@@ -19,6 +19,10 @@ What has changed in each release of Igata.
 - The Use Issue Types and Templates practice no longer requires a type
   or a template for a sub-issue, because those of its parent issue cover
   it.
+- The Measure Quality practice now calls its documents the quality
+  standard and the quality measurements, and recommends file names to
+  match: `quality-standard.md` and `quality-measurements.md`, in place
+  of `quality.md` and `measurements.md`.
 
 ### Removed
 

@@ -2,16 +2,18 @@
 
 ## Requirements
 
-1. Define, in one document, quality metrics that suit the type of
-   product, following current best practice for that type. For each
-   metric, state how it is measured and what its target is.
+1. Keep a quality standard: one document that defines quality metrics to
+   suit the type of product, following current best practice for that
+   type. For each metric, state how it is measured and what its target
+   is.
 2. State when the metrics are measured.
-3. Record the latest measurements.
+3. Record the latest quality measurements.
 
 ## Recommendations
 
-1. Keep the definitions at `docs/development/quality.md`, and the latest
-   measurements at `docs/development/measurements.md`.
+1. Keep the quality standard at `docs/development/quality-standard.md`,
+   and the quality measurements at
+   `docs/development/quality-measurements.md`.
 2. Measure at least before each release.
 3. If a metric does not meet its target, keep an issue open for it.
 

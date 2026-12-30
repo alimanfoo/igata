@@ -70,6 +70,11 @@ ISO/IEC/IEEE 24765, test.
 A quantitative measure of the degree to which a product possesses a
 given quality attribute. Source: ISO/IEC/IEEE 24765, quality metric.
 
+## quality standard
+
+The document that defines a product's quality metrics, and the target
+for each.
+
 ## purpose
 
 The problem that a project addresses, and what it aims to achieve. Its
