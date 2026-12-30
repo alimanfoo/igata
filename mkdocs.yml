@@ -51,6 +51,7 @@ nav:
           - practices/add-automated-checks.md
           - practices/test-your-product.md
           - practices/measure-quality.md
+          - practices/audit-your-project.md
           - practices/document-your-architecture.md
           - practices/state-your-compatibility-policy.md
           - practices/keep-a-navigation-index.md
