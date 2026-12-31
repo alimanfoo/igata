@@ -6,10 +6,10 @@
    writing code, such as how things are named, how code is documented,
    and which features of the language are used or avoided.
 2. If a language that the project uses has an established style guide,
-   follow it. Name it in the project's guide, and state there only what
+   base the project's guide on it. Name it there, and state only what
    the project adds to it or changes.
-3. Follow the project's guide in all new and changed code, even where
-   the code around it does not. Instruct coding agents to do the same.
+3. Instruct coding agents to follow the project's guide in all new and
+   changed code, even where the code around it does not.
 
 ## Recommendations
 

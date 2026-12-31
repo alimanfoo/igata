@@ -10,8 +10,8 @@ What has changed in each release of Igata.
   examine the whole project, give each one written instructions, and
   record its findings and what was decided about each.
 - The Keep a Coding Style Guide practice: state the project's
-  conventions for writing code in one guide, build it on any established
-  guide for the language, and follow it in all new and changed code.
+  conventions for writing code in one guide, base it on any established
+  guide for the language, and instruct coding agents to follow it.
 
 ### Changed
 
