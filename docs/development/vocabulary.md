@@ -103,6 +103,10 @@ Documentation for those who develop a project's product.
 
 The document that guides those who write a project's documentation.
 
+## coding style guide
+
+The document that states a project's conventions for writing code.
+
 ## vocabulary
 
 The document that defines the concepts of a project's domain and the

@@ -28,6 +28,7 @@ poets compose one poem.
 - [Measure Quality](practices/measure-quality.md)
 - [Audit Your Project](practices/audit-your-project.md)
 - [Document Your Architecture](practices/document-your-architecture.md)
+- [Keep a Coding Style Guide](practices/keep-a-coding-style-guide.md)
 - [State Your Compatibility Policy](practices/state-your-compatibility-policy.md)
 - [Keep a Navigation Index](practices/keep-a-navigation-index.md)
 - [Make Changes Visible](practices/make-changes-visible.md)

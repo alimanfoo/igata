@@ -53,6 +53,7 @@ nav:
           - practices/measure-quality.md
           - practices/audit-your-project.md
           - practices/document-your-architecture.md
+          - practices/keep-a-coding-style-guide.md
           - practices/state-your-compatibility-policy.md
           - practices/keep-a-navigation-index.md
           - practices/make-changes-visible.md

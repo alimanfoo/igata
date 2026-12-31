@@ -22,6 +22,7 @@ An audit of a large project may examine one part of it at a time.
     - Semantic consistency, against the vocabulary.
     - Documentation, against the product as it is, and the documentation
       conventions.
+    - Coding style, against the coding style guide.
     - Architecture, against the documented architecture.
     - Duplication and other code smells, against an established
       catalogue.
