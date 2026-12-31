@@ -2,6 +2,14 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Changed
+
+- The Keep a Pull Request Review Guide practice recommends that a
+  reviewer ask whether anything that a change leaves unused has been
+  removed, as well as whatever the change replaces.
+
 ## 0.8.0 - 2026-12-31
 
 ### Added

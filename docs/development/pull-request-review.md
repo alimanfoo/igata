@@ -12,7 +12,7 @@ independent coding agent follows it when it
 3. Could something simpler do the same?
 4. Is every document still accurate and complete, including the
    changelog?
-5. Has whatever the change replaces been removed?
+5. Has whatever the change replaces or leaves unused been removed?
 6. Does the prose follow the [documentation guide](documentation.md)?
 
 ## Questions for each type of change

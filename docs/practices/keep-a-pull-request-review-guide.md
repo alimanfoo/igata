@@ -18,7 +18,7 @@ not follow the document, if another review does.
     - Is it correct?
     - Could something simpler do the same?
     - Are the maintained documents still accurate and complete?
-    - Has whatever the change replaces been removed?
+    - Has whatever the change replaces or leaves unused been removed?
 3. Include questions for each type of change, such as:
     - Bug: is there a test that fails without the fix and passes with
       it?
@@ -36,5 +36,6 @@ not follow the document, if another review does.
 ## Sources
 
 - Google, "What to look for in a code review".
+- Martin Fowler, _Refactoring_, second edition, 2018: dead code.
 - pandas, `pandas-review`: a guide that coding agents follow to review a
   pull request.
