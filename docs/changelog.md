@@ -9,6 +9,8 @@ What has changed in each release of Igata.
 - The Keep a Pull Request Review Guide practice recommends that a
   reviewer ask whether anything that a change leaves unused has been
   removed, as well as whatever the change replaces.
+- The Keep a Vocabulary practice requires a project to instruct coding
+  agents to add or change a term only with a person's agreement.
 
 ## 0.8.0 - 2026-12-31
 

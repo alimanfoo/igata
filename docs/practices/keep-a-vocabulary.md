@@ -13,6 +13,8 @@
    replaces it.
 5. Use the vocabulary's terms, and not the deprecated ones, in the
    project's code, documents and issues.
+6. Instruct coding agents to add or change a term only with a person's
+   agreement.
 
 The vocabulary may also state the relations between its concepts, and
 any rules that apply to them.
