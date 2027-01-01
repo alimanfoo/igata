@@ -22,6 +22,8 @@ apply to them.
 2. Keep user documentation in `docs/`, outside `docs/development/`, and
    developer documentation in `docs/development/`.
 3. Link from the README to the beginning of each kind.
+4. Where possible, enforce the conventions with automated checks, such
+   as a formatter, a linter and a check for broken links.
 
 ## Sources
 

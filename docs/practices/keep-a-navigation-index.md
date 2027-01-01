@@ -13,6 +13,8 @@
 2. If the project has an agent boot sequence, include steps that update
    the index, and that load any instructions, skills or tools needed to
    use it.
+3. Update the index in a commit hook as well, so that it stays current
+   during a session.
 
 ## Sources
 
