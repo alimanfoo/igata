@@ -16,3 +16,11 @@ take these steps:
    so that the [checks](docs/development/checks.md) run on each commit.
 
 After your context is compacted, take the steps again before you go on.
+
+## Standing instructions
+
+- Always follow the [one-piece flow](docs/techniques/one-piece-flow.md)
+  technique in conversation.
+- Do not comment on a notification from a hook or from GitHub, or on a
+  scheduled wake-up, unless you act on it. Such comments distract from
+  the conversation.
