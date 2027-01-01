@@ -5,7 +5,9 @@
 1. Define, in one document, the outcomes that triage can give an issue,
    and how each is represented on the repository's host.
 2. In the document, state the criteria by which issues are judged.
-3. Instruct coding agents to give an issue an outcome only with a
+3. Instruct coding agents to follow the document when they triage an
+   issue.
+4. Instruct coding agents to give an issue an outcome only with a
    person's agreement.
 
 ## Recommendations
@@ -32,8 +34,7 @@
    project as it is now, and look for other issues that cover it. If its
    type is wrong, have them correct it.
 5. As well as applying the outcome's label or closing the issue, post a
-   comment on the issue that gives the reason and anything else that was
-   settled.
+   comment that gives the reason and anything else that was settled.
 
 ## Sources
 
