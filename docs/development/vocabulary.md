@@ -1,5 +1,7 @@
 # Vocabulary
 
+A coding agent may add or change a term only with a person's agreement.
+
 Requirement, recommendation and permission have their meanings in the
 ISO/IEC Directives, Part 2.
 
