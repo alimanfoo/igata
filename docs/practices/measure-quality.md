@@ -14,7 +14,7 @@
    measured.
 
 A quality that can be judged but not measured repeatably is better
-audited, as in the [Audit Your Project](audit-your-project.md) practice.
+audited, as in the [Audit the Project](audit-the-project.md) practice.
 
 ## Recommendations
 

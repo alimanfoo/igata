@@ -1,4 +1,4 @@
-# Document Your Release Process
+# Document the Release Process
 
 ## Requirements
 

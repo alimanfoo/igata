@@ -1,4 +1,4 @@
-# State Your Development Practices
+# State Development Practices
 
 ## Requirements
 

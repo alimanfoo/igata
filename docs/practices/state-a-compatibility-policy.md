@@ -1,4 +1,4 @@
-# State Your Compatibility Policy
+# State a Compatibility Policy
 
 ## Requirements
 
