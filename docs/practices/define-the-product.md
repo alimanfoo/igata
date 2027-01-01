@@ -1,4 +1,4 @@
-# Define Your Product
+# Define the Product
 
 ## Requirements
 

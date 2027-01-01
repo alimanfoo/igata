@@ -1,4 +1,4 @@
-# State Your Principles
+# State Principles
 
 ## Requirements
 

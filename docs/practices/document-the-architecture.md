@@ -1,4 +1,4 @@
-# Document Your Architecture
+# Document the Architecture
 
 ## Requirements
 

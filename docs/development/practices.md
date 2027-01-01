@@ -1,7 +1,7 @@
 # Development practices
 
 Every change to Igata follows these practices. This document is Igata's
-[statement of practices](../practices/state-your-development-practices.md).
+[statement of practices](../practices/state-development-practices.md).
 Igata takes each practice listed here as it stands at the same commit,
 and adopts it with all of its recommendations.
 
@@ -12,17 +12,17 @@ Igata's documentation. It follows the
 [Define Documentation Conventions](../practices/define-documentation-conventions.md)
 practice.
 
-## State Your Purpose
+## State the Purpose
 
 [purpose.md](purpose.md) states the problem that Igata addresses, and
 what it aims to achieve. It follows the
-[State Your Purpose](../practices/state-your-purpose.md) practice.
+[State the Purpose](../practices/state-the-purpose.md) practice.
 
-## Define Your Product
+## Define the Product
 
 [product.md](product.md) states what Igata makes, for whom, and which
 parts of the repository make it. It follows the
-[Define Your Product](../practices/define-your-product.md) practice.
+[Define the Product](../practices/define-the-product.md) practice.
 
 ## Describe Product Behaviour
 
@@ -31,11 +31,11 @@ users. It follows the
 [Describe Product Behaviour](../practices/describe-product-behaviour.md)
 practice.
 
-## State Your Principles
+## State Principles
 
 [principles.md](principles.md) states the principles that guide Igata's
 choices. It follows the
-[State Your Principles](../practices/state-your-principles.md) practice.
+[State Principles](../practices/state-principles.md) practice.
 
 ## Keep a Vocabulary
 
@@ -50,11 +50,11 @@ each session, and again after its context is compacted. It follows the
 [Define an Agent Boot Sequence](../practices/define-an-agent-boot-sequence.md)
 practice.
 
-## Document Your Release Process
+## Document the Release Process
 
 [release.md](release.md) states how a release of Igata is made. It
 follows the
-[Document Your Release Process](../practices/document-your-release-process.md)
+[Document the Release Process](../practices/document-the-release-process.md)
 practice.
 
 ## Keep a Changelog

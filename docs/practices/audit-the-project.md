@@ -1,4 +1,4 @@
-# Audit Your Project
+# Audit the Project
 
 ## Requirements
 

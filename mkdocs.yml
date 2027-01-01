@@ -38,23 +38,23 @@ nav:
   - User documentation:
       - index.md
       - Practices:
-          - practices/state-your-development-practices.md
+          - practices/state-development-practices.md
           - practices/define-documentation-conventions.md
-          - practices/state-your-purpose.md
-          - practices/define-your-product.md
+          - practices/state-the-purpose.md
+          - practices/define-the-product.md
           - practices/describe-product-behaviour.md
-          - practices/state-your-principles.md
+          - practices/state-principles.md
           - practices/keep-a-vocabulary.md
           - practices/define-an-agent-boot-sequence.md
-          - practices/document-your-release-process.md
+          - practices/document-the-release-process.md
           - practices/keep-a-changelog.md
           - practices/add-automated-checks.md
-          - practices/test-your-product.md
+          - practices/test-the-product.md
           - practices/measure-quality.md
-          - practices/audit-your-project.md
-          - practices/document-your-architecture.md
+          - practices/audit-the-project.md
+          - practices/document-the-architecture.md
           - practices/keep-a-coding-style-guide.md
-          - practices/state-your-compatibility-policy.md
+          - practices/state-a-compatibility-policy.md
           - practices/keep-a-navigation-index.md
           - practices/make-changes-visible.md
           - practices/use-issue-types-and-templates.md

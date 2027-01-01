@@ -21,6 +21,18 @@ What has changed in each release of Igata.
   checks that enforce the conventions.
 - The Keep a Navigation Index practice recommends a commit hook that
   updates the index.
+- Nine practices have new names, without the word "Your":
+    - State Your Development Practices is now State Development
+      Practices.
+    - State Your Purpose is now State the Purpose.
+    - Define Your Product is now Define the Product.
+    - State Your Principles is now State Principles.
+    - Document Your Release Process is now Document the Release Process.
+    - Test Your Product is now Test the Product.
+    - Audit Your Project is now Audit the Project.
+    - Document Your Architecture is now Document the Architecture.
+    - State Your Compatibility Policy is now State a Compatibility
+      Policy.
 
 ## 0.8.0 - 2026-12-31
 

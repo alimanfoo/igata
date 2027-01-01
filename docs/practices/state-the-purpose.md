@@ -1,4 +1,4 @@
-# State Your Purpose
+# State the Purpose
 
 ## Requirements
 
