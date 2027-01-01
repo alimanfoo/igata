@@ -4,6 +4,12 @@ What has changed in each release of Igata.
 
 ## Unreleased
 
+### Added
+
+- The Triage Issues practice: define the outcomes that triage can give
+  an issue and the criteria by which issues are judged, and let no
+  coding agent give an issue an outcome without a person's agreement.
+
 ### Changed
 
 - The Keep a Pull Request Review Guide practice recommends that a
