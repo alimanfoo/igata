@@ -58,6 +58,7 @@ nav:
           - practices/keep-a-navigation-index.md
           - practices/make-changes-visible.md
           - practices/use-issue-types-and-templates.md
+          - practices/triage-issues.md
           - practices/define-pull-request-conventions.md
           - practices/keep-a-pull-request-review-guide.md
       - Techniques:

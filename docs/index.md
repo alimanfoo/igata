@@ -33,6 +33,7 @@ poets compose one poem.
 - [Keep a Navigation Index](practices/keep-a-navigation-index.md)
 - [Make Changes Visible](practices/make-changes-visible.md)
 - [Use Issue Types and Templates](practices/use-issue-types-and-templates.md)
+- [Triage Issues](practices/triage-issues.md)
 - [Define Pull Request Conventions](practices/define-pull-request-conventions.md)
 - [Keep a Pull Request Review Guide](practices/keep-a-pull-request-review-guide.md)
 
