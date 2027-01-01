@@ -11,6 +11,10 @@ What has changed in each release of Igata.
   removed, as well as whatever the change replaces.
 - The Keep a Vocabulary practice requires a project to instruct coding
   agents to add or change a term only with a person's agreement.
+- The Define Documentation Conventions practice recommends automated
+  checks that enforce the conventions.
+- The Keep a Navigation Index practice recommends a commit hook that
+  updates the index.
 
 ## 0.8.0 - 2026-12-31
 
