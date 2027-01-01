@@ -23,18 +23,20 @@
       outside the project.
     - Closed: the issue will not be acted on, for instance because it
       duplicates another.
-3. Include at least these criteria:
-    - Bug report: does the product contradict the description of its
-      behaviour?
+3. Include at least these criteria, one for each
+   [type of issue](use-issue-types-and-templates.md#recommendations):
+    - Bug report: does the product fail to behave as it is meant to? If
+      its behaviour is described, judge by the description.
     - Enhancement proposal: does it serve the project's purpose, and
       agree with its principles?
     - Maintenance task: is it worth doing, and does it leave the
       product's behaviour as it is?
-4. Have whoever triages an issue first verify its claims against the
-   project as it is now, and look for other issues that cover it. If its
-   type is wrong, have them correct it.
-5. As well as applying the outcome's label or closing the issue, post a
-   comment that gives the reason and anything else that was settled.
+4. In the document, require these steps before an issue is judged:
+   verify its claims against the project as it is now, correct its type
+   if that is wrong, and look for other issues that cover it.
+5. In the document, require a comment on each issue that is triaged,
+   which gives the reason for its outcome and anything else that was
+   settled.
 
 ## Sources
 
