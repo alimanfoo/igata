@@ -40,8 +40,7 @@ choices. It follows the
 ## Keep a Vocabulary
 
 [vocabulary.md](vocabulary.md) defines Igata's concepts and the terms
-for them. A coding agent may add or change a term only with a person's
-agreement. This follows the
+for them. It follows the
 [Keep a Vocabulary](../practices/keep-a-vocabulary.md) practice.
 
 ## Define an Agent Boot Sequence
