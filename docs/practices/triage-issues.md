@@ -26,7 +26,7 @@
 3. Include at least these criteria, one for each
    [type of issue](use-issue-types-and-templates.md#recommendations):
     - Bug report: does the product fail to behave as it is meant to? If
-      its behaviour is described, judge by the description.
+      its behaviour is documented, judge by the documentation.
     - Enhancement proposal: does it serve the project's purpose, and
       agree with its principles?
     - Maintenance task: is it worth doing, and does it leave the
