@@ -8,8 +8,8 @@
 2. Choose metrics that are repeatable: measuring the same version of the
    product again, under the same conditions, gives much the same result.
 3. For each metric, state in the quality standard how it is measured,
-   when or how often, what its target is, and where its measurements are
-   recorded.
+   what its target is, and where its measurements are recorded. State
+   when or how often it is measured.
 4. Record each measurement, with its date and the commit that was
    measured.
 
@@ -19,6 +19,8 @@ audited, as in the [Audit the Project](audit-the-project.md) practice.
 ## Recommendations
 
 1. Keep the quality standard at `docs/development/quality-standard.md`.
+   If a metric is not measured automatically, state when it is measured
+   in the [maintenance schedule](schedule-routine-maintenance.md).
 2. Consider metrics such as:
     - Tests: branch coverage, and mutation score.
     - Maintainability: cyclomatic complexity, and the proportion of

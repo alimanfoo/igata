@@ -27,6 +27,7 @@ poets compose one poem.
 - [Test the Product](practices/test-the-product.md)
 - [Measure Quality](practices/measure-quality.md)
 - [Audit the Project](practices/audit-the-project.md)
+- [Schedule Routine Maintenance](practices/schedule-routine-maintenance.md)
 - [Document the Architecture](practices/document-the-architecture.md)
 - [Keep a Coding Style Guide](practices/keep-a-coding-style-guide.md)
 - [State a Compatibility Policy](practices/state-a-compatibility-policy.md)

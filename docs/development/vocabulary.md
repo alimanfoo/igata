@@ -86,6 +86,11 @@ given quality attribute. Source: ISO/IEC/IEEE 24765, quality metric.
 The document that defines a product's quality metrics, and the target
 for each.
 
+## maintenance schedule
+
+The document that lists a project's routine maintenance, and when each
+task is done.
+
 ## purpose
 
 The problem that a project addresses, and what it aims to achieve. Its
