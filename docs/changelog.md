@@ -13,13 +13,14 @@ What has changed in each release of Igata.
 
 ### Changed
 
-- The Audit the Project practice no longer requires the audit programme
-  to state when each audit is conducted and who decides to start it. It
-  recommends the maintenance schedule for this.
-- The Measure Quality practice no longer requires the quality standard
-  to state when or how often each metric is measured. For a metric that
-  is not measured automatically, it recommends the maintenance schedule
-  for this.
+- The Audit the Project practice still requires a project to state when
+  each audit is conducted, but not in the audit programme. It recommends
+  the maintenance schedule instead. It asks who or what starts each
+  audit, rather than who decides to start it.
+- The Measure Quality practice still requires a project to state when
+  each metric is measured, but not in the quality standard. It
+  recommends the maintenance schedule for a metric that is not measured
+  automatically.
 
 ## 0.9.0 - 2027-01-01
 

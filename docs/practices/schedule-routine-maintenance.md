@@ -20,7 +20,7 @@
       automatically.
     - Outside references: check that what the project names but does not
       control, such as a model or a service, is still current.
-3. Use a scheduled task to start a coding agent regularly. Have it do
+3. Have a coding agent start automatically at regular intervals, and do
    the tasks that are due, except those that a person must start.
 4. Allow each task only one open pull request at a time. In the
    document, say whether a new run replaces a pull request that is still
@@ -28,7 +28,6 @@
 
 ## Sources
 
-- ISO/IEC/IEEE 14764:2022: the software maintenance process.
 - Open edX, "Ongoing Maintainer's Tasks".
 - GitHub Agentic Workflows, "Automated repository maintenance".
 - Don Syme and others, "The Impact of Automated Repository Maintenance

@@ -4,7 +4,7 @@
 
 1. In one document, define an audit programme: the set of audits that
    examine the whole project, and the focus of each. State when or how
-   often each audit is conducted, and who decides to start it.
+   often each audit is conducted, and who or what starts it.
 2. Give each audit written instructions, such as a methodology or a
    prompt, and link to them from the audit programme. In the
    instructions, state the audit's criteria: what the project is judged
@@ -18,8 +18,8 @@ An audit of a large project may examine one part of it at a time.
 
 1. Keep the audit programme at `docs/development/audit-programme.md`,
    and the latest report of each audit in `docs/development/audits/`.
-   State when each audit is conducted, and who decides to start it, in
-   the [maintenance schedule](schedule-routine-maintenance.md).
+   State when each audit is conducted, and who or what starts it, in the
+   [maintenance schedule](schedule-routine-maintenance.md).
 2. Choose audits that suit the project, such as:
     - Semantic consistency, against the vocabulary.
     - Documentation, against the product as it is, and the documentation
