@@ -2,6 +2,25 @@
 
 What has changed in each release of Igata.
 
+## Unreleased
+
+### Added
+
+- The Schedule Routine Maintenance practice: list in one document the
+  work that a project has to do repeatedly, when each task is done and
+  who or what starts it, and make sure that anyone can find out when it
+  was last done.
+
+### Changed
+
+- The Audit the Project practice no longer requires the audit programme
+  to state when each audit is conducted and who decides to start it. It
+  recommends the maintenance schedule for this.
+- The Measure Quality practice no longer requires the quality standard
+  to state when or how often each metric is measured. For a metric that
+  is not measured automatically, it recommends the maintenance schedule
+  for this.
+
 ## 0.9.0 - 2027-01-01
 
 ### Added
